@@ -51,6 +51,7 @@ describe('repository hygiene', () => {
       'CLAUDE.md',
       // The public distribution's own front page and policies (ADR 0063).
       'CONTRIBUTING.md',
+      'LICENSE',
       'README.md',
       'SECURITY.md',
       'eslint.config.mjs',
