@@ -1,0 +1,42 @@
+{
+  "path": "/ueber-uns",
+  "locale": "de",
+  "title": "Über uns",
+  "seoTitle": "Über uns – Lichtwerk Fotostudio",
+  "seoDescription": null,
+  "navOrder": 3,
+  "blocks": [
+    {
+      "type": "hero",
+      "id": "hero",
+      "heading": "Über uns",
+      "text": "Wir sind zu zweit und nehmen uns Zeit, bevor wir die Kamera in die Hand nehmen.",
+      "actions": []
+    },
+    {
+      "type": "rich-text",
+      "id": "text-1",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Die Beispielstädter Zeitung schrieb: „Für 500 Euro bekommt man hier mehr als anderswo.“",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "problems": [],
+  "words": 31
+}

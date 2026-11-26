@@ -1,0 +1,58 @@
+{
+  "create": {
+    "title": "Create your studio",
+    "heading": "Create your studio",
+    "intro": "A few facts we can't guess. You can change all of them later, except the address.",
+    "yourName": "Your name",
+    "name": "Studio name",
+    "slug": "Studio address",
+    "slugHint": "Your admin will live at /studio/{slug}",
+    "locale": "Language of the studio",
+    "timeZone": "Time zone",
+    "currency": "Currency",
+    "choose": "Please choose",
+    "submit": "Create studio"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "heading": "Welcome to {studio}",
+    "intro": "Where your day starts: this month at a glance, and the studio's setup.",
+    "profile": {
+      "title": "Studio profile",
+      "body": "Name, language, time zone and currency.",
+      "action": "Open the studio profile"
+    },
+    "team": {
+      "title": "Team",
+      "body": "See who works here and invite colleagues.",
+      "action": "Open the team"
+    }
+  },
+  "profile": {
+    "title": "Studio profile",
+    "heading": "Studio profile",
+    "intro": "These settings apply to the whole studio.",
+    "address": "Studio address",
+    "addressHint": "The address cannot be changed here.",
+    "readOnly": "Only an owner can change these settings.",
+    "saved": "Studio profile saved."
+  },
+  "health": {
+    "intro": "Run your whole studio from one place. Studio websites, the CRM and the client portal arrive phase by phase.",
+    "signIn": "Sign in",
+    "ready": "All systems ready",
+    "attention": "Something needs attention",
+    "environment": "Environment",
+    "sideEffects": "Side effects",
+    "sandboxed": "Sandboxed",
+    "live": "Live",
+    "database": "Database",
+    "connected": "Connected",
+    "unreachable": "Unreachable",
+    "wrongEnvironment": "Refused: it belongs to another environment",
+    "schema": "Schema",
+    "upToDate": "Up to date ({applied} of {expected} migrations applied)",
+    "outOfStep": "Out of step ({applied} of {expected} migrations applied)",
+    "unknown": "Unknown"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "page": {
+    "title": "Fragebögen",
+    "heading": "Fragebögen",
+    "intro": "Fragen, die deine Kundinnen und Kunden vor einem Shooting in ihrem Portal beantworten.",
+    "new": "Neuer Fragebogen",
+    "none": "Noch keine Fragebögen.",
+    "questions": "{count, plural, one {# Frage} other {# Fragen}}"
+  },
+  "kinds": {
+    "short": "Kurze Antwort",
+    "long": "Lange Antwort",
+    "choice": "Eine Auswahl",
+    "choices": "Mehrere Auswahlen",
+    "date": "Ein Tag",
+    "yes-no": "Ja oder nein"
+  },
+  "editor": {
+    "title": "Titel",
+    "intro": "Ein paar Worte für die Kundin oder den Kunden",
+    "introHint": "Steht über den Fragen.",
+    "question": "Frage {number}",
+    "kind": "Art der Antwort",
+    "help": "Hilfetext (optional)",
+    "options": "Auswahlen",
+    "optionsHint": "Eine pro Zeile.",
+    "required": "Eine Antwort ist nötig",
+    "up": "Nach oben",
+    "down": "Nach unten",
+    "remove": "Entfernen",
+    "removed": "Frage entfernt.",
+    "add": "Frage hinzufügen",
+    "save": "Fragebogen speichern",
+    "saved": "Fragebogen gespeichert."
+  },
+  "send": {
+    "heading": "An eine Kundin oder einen Kunden senden",
+    "client": "Kundin oder Kunde",
+    "choose": "Auswählen …",
+    "noClients": "Noch niemand mit E-Mail-Adresse.",
+    "open": "Senden",
+    "title": "Diesen Fragebogen senden?",
+    "text": "Die Kundin oder der Kunde bekommt einen Link, um ihn im Portal zu beantworten, und eine Erinnerung 3 Tage bevor er schließt, falls noch keine Antwort da ist.",
+    "questionnaire": "Fragebogen",
+    "questions": "Fragen",
+    "to": "An",
+    "lastDay": "Offen bis",
+    "approve": "Senden",
+    "done": "Versendet."
+  },
+  "sent": {
+    "heading": "Versendet",
+    "none": "Noch an niemanden versendet.",
+    "waiting": "wartet auf Antworten bis {day}",
+    "answered": "beantwortet am {day}",
+    "reminded": "erinnert"
+  },
+  "answers": {
+    "title": "Antworten",
+    "heading": "Antworten",
+    "none": "Keine Antwort",
+    "yes": "Ja",
+    "no": "Nein"
+  }
+}

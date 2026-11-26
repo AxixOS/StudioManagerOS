@@ -1,0 +1,138 @@
+{
+  "title": "Clients",
+  "heading": "Clients",
+  "intro": "The people {studio} works for, and the companies they belong to.",
+  "links": {
+    "companies": "Companies",
+    "duplicates": "Possible duplicates",
+    "import": "Import a list"
+  },
+  "search": {
+    "label": "Find a client",
+    "submit": "Find",
+    "clear": "Show all"
+  },
+  "empty": "No clients yet. An enquiry becomes a client with one click, or add one by hand.",
+  "nothingFound": "No client matches “{search}”.",
+  "add": "Add a client",
+  "removed": {
+    "heading": "Removed",
+    "restore": "Put back {name}",
+    "restored": "{name} is back."
+  },
+  "fields": {
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email",
+    "phone": "Telephone",
+    "street": "Street and number",
+    "postcode": "Postcode",
+    "city": "Town",
+    "country": "Country",
+    "company": "Company",
+    "noCompany": "No company",
+    "source": "Where they came from",
+    "noSource": "Not known",
+    "notes": "Notes",
+    "notesHint": "Only for the studio. Notes never leave the admin.",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "optional": "{label} (optional)"
+  },
+  "form": {
+    "addTitle": "Add a client",
+    "editTitle": "Change {name}",
+    "saved": "{name} is saved.",
+    "nameHint": "A first name, a last name, or both."
+  },
+  "detail": {
+    "back": "All clients",
+    "edit": "Change",
+    "remove": "Remove",
+    "removed": "{name} was removed.",
+    "enquiries": "Enquiries",
+    "noEnquiries": "No enquiries.",
+    "merges": "Merged into this client",
+    "undoMerge": "Undo the merge with {name}",
+    "unmerged": "{name} is a client of their own again.",
+    "address": "Address"
+  },
+  "companies": {
+    "title": "Companies",
+    "heading": "Companies",
+    "intro": "Several clients can belong to one company, with one VAT number and one address.",
+    "empty": "No companies yet.",
+    "add": "Add a company",
+    "people": "{count, plural, one {# person} other {# people}}",
+    "back": "All companies",
+    "peopleHeading": "People",
+    "noPeople": "Nobody belongs to this company yet.",
+    "edit": "Change",
+    "remove": "Remove",
+    "removed": "{name} was removed. Its people stay clients.",
+    "restored": "{name} is back.",
+    "name": "Name of the company",
+    "vatId": "VAT number",
+    "addTitle": "Add a company",
+    "editTitle": "Change {name}",
+    "saved": "{name} is saved."
+  },
+  "duplicates": {
+    "title": "Possible duplicates",
+    "heading": "Possible duplicates",
+    "intro": "Clients who are probably one person, the most certain first. The first of each group is the one to keep: the one with more enquiries, then the more complete, then the older.",
+    "empty": "No duplicates found.",
+    "score": "{score} out of 100",
+    "reasons": {
+      "sameEmail": "The same email address",
+      "samePhone": "The same telephone number",
+      "sameNameAndTown": "The same name in the same town",
+      "sameSurnameAndStreet": "The same surname at the same street",
+      "similarNameSameTown": "A similar name in the same town"
+    },
+    "keep": "Keep",
+    "merge": "Merge into {into}",
+    "merged": "{name} was merged into {into}.",
+    "enquiries": "{count, plural, =0 {no enquiries} one {# enquiry} other {# enquiries}}"
+  },
+  "import": {
+    "title": "Import clients",
+    "heading": "Import a list of clients",
+    "intro": "Choose a CSV file, as a spreadsheet saves it. The file is read in this browser; only its rows are sent. Nobody is added before you have seen what would happen.",
+    "file": "CSV file",
+    "fileHint": "With headings in the first row, in German or English.",
+    "unreadable": "This file could not be read as a list.",
+    "columns": "Which column holds what",
+    "column": "Column “{heading}”",
+    "ignore": "Leave out",
+    "check": "Check",
+    "counts": "{add, plural, one {# client to add} other {# clients to add}}, {known} already known, {unreadable, plural, one {# row that cannot be read} other {# rows that cannot be read}}.",
+    "line": "Row {line}",
+    "states": {
+      "new": "New",
+      "known": "Already a client: {name}",
+      "repeated": "The same person as a row above",
+      "noName": "No name",
+      "emailInvalid": "Not an email address"
+    },
+    "confirm": "Import",
+    "done": "{count, plural, one {# client was added} other {# clients were added}}.",
+    "undo": "Undo the import",
+    "undone": "The import was taken back: {removed, plural, one {# client removed} other {# clients removed}}{kept, plural, =0 {} other {, # kept because something refers to them}}."
+  },
+  "importFields": {
+    "firstName": "First name",
+    "lastName": "Last name",
+    "fullName": "Full name",
+    "email": "Email",
+    "phone": "Telephone",
+    "street": "Street and number",
+    "postcode": "Postcode",
+    "city": "Town",
+    "country": "Country",
+    "company": "Company",
+    "vatId": "VAT number",
+    "notes": "Notes"
+  }
+}

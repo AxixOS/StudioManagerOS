@@ -1,0 +1,40 @@
+{
+  "page": {
+    "title": "Wartet auf Freigabe",
+    "heading": "Wartet auf Freigabe",
+    "intro": "Alles, was sendet, abbucht, löscht, veröffentlicht oder ausstellt, wartet hier, bis eine Person es freigibt, egal wo es angefragt wurde: hier in der App, vom Assistenten oder von einem mit dem Studio verbundenen KI-Client.",
+    "none": "Nichts wartet.",
+    "notYours": "Wartet auf die Inhaberin oder den Inhaber."
+  },
+  "from": {
+    "doors": {
+      "ui": "In der App",
+      "assistant": "Vom Assistenten",
+      "mcp-studio": "Von einem verbundenen KI-Client",
+      "system": "Von den Abläufen des Studios"
+    },
+    "asked": "Angefragt {at}",
+    "until": "Gültig bis {at}"
+  },
+  "calls": {
+    "heading": "Aufrufe von KI-Clients",
+    "intro": "Die neuesten Aufrufe der beiden MCP-Server des Studios, und was daraus wurde.",
+    "none": "Noch keine Aufrufe.",
+    "server": "Server",
+    "tool": "Werkzeug",
+    "outcome": "Ergebnis",
+    "at": "Wann",
+    "servers": {
+      "studio": "Studio",
+      "public": "Öffentlich"
+    },
+    "outcomes": {
+      "done": "Erledigt",
+      "proposed": "Vorgeschlagen",
+      "refused": "Abgelehnt",
+      "failed": "Fehlgeschlagen",
+      "limited": "Über dem Limit",
+      "open": "Läuft"
+    }
+  }
+}

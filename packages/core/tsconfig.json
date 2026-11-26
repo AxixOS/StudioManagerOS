@@ -1,0 +1,3 @@
+{
+  "extends": "@studio/config/tsconfig/base.json"
+}

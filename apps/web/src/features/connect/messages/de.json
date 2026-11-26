@@ -1,0 +1,20 @@
+{
+  "studio": {
+    "title": "Studio wählen",
+    "heading": "Welches Studio?",
+    "intro": "Du arbeitest für mehr als ein Studio. Die App, die du verbindest, arbeitet in dem Studio, das du wählst, mit deinen Rechten dort.",
+    "none": "Du arbeitest noch für kein Studio, also gibt es nichts zu verbinden."
+  },
+  "consent": {
+    "title": "App verbinden",
+    "heading": "App verbinden",
+    "ask": "„{client}“ möchte für dich in {studio} arbeiten.",
+    "answersTo": "Antworten gehen an",
+    "studio": "Studio",
+    "what": "Die App kann lesen, was du lesen darfst, und vorbereiten, was du tun darfst. Nichts wird gesendet, abgebucht oder veröffentlicht, bevor jemand es in dieser App freigibt.",
+    "claims": "Der Name ist das, was die App über sich sagt; nichts beweist ihn. Prüf, wohin die Antworten gehen.",
+    "allow": "Erlauben",
+    "deny": "Nicht erlauben",
+    "expired": "Diese Anfrage ist abgelaufen oder wurde verändert. Beginne das Verbinden in der App neu."
+  }
+}

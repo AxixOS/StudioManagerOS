@@ -1,0 +1,54 @@
+{
+  "page": {
+    "title": "Aufgaben",
+    "heading": "Aufgaben",
+    "intro": "Was zu tun ist, bis wann und für wen.",
+    "automations": "Automatisierungen"
+  },
+  "add": {
+    "title": "Aufgabe",
+    "due": "Fällig",
+    "assignee": "Für",
+    "nobody": "Alle",
+    "client": "Kundin oder Kunde",
+    "noClient": "Niemand",
+    "submit": "Hinzufügen",
+    "done": "Aufgabe hinzugefügt."
+  },
+  "list": {
+    "open": "Offen",
+    "done": "Erledigt",
+    "none": "Nichts zu tun.",
+    "due": "fällig am {day}",
+    "automatic": "von einer Automatisierung",
+    "finish": "Erledigt",
+    "reopen": "Wieder öffnen",
+    "finishNamed": "„{title}“ als erledigt markieren",
+    "reopenNamed": "„{title}“ wieder öffnen"
+  },
+  "automation": {
+    "title": "Automatisierungen",
+    "heading": "Automatisierungen",
+    "intro": "Wenn etwas passiert, kommt eine Aufgabe dazu: einmal, und nur für diese Art von Ereignis.",
+    "name": "Name",
+    "trigger": "Wenn",
+    "taskTitle": "Aufgabe",
+    "dueInDays": "Fällig in Tagen",
+    "save": "Automatisierung speichern",
+    "saved": "Automatisierung gespeichert.",
+    "none": "Noch keine Automatisierungen.",
+    "rule": "{trigger}: „{title}“ hinzufügen, fällig in {days, plural, one {# Tag} other {# Tagen}}",
+    "on": "ein",
+    "off": "aus",
+    "switchOn": "Einschalten",
+    "switchOff": "Ausschalten"
+  },
+  "triggers": {
+    "enquiry-received": "Eine Anfrage eingeht",
+    "booking-confirmed": "Eine Buchung bestätigt ist",
+    "contract-executed": "Ein Vertrag von beiden unterschrieben ist"
+  },
+  "client": {
+    "heading": "Aufgaben"
+  }
+}

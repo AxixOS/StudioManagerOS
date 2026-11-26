@@ -1,0 +1,64 @@
+{
+  "title": "Umzug aus dem alten System",
+  "intro": "Holt dieses Studio aus dem alten System: die Seiten seiner Website, Kundinnen und Kunden, Anfragen, Rechnungen, Gutscheine, Termine, Blogbeiträge und Galerien. Zuerst wird gezählt, was da ist; geschrieben wird erst, wenn du den Import genau davon freigibst.",
+  "survey": "Zählen, was das alte System hat",
+  "surveyAgain": "Neu zählen",
+  "import": "Alles importieren",
+  "table": "Was das alte System hat und was herübergekommen ist",
+  "columns": {
+    "kind": "Was",
+    "source": "Im alten System",
+    "imported": "Importiert",
+    "skipped": "Ausgelassen",
+    "why": "Warum"
+  },
+  "status": {
+    "surveying": "Es wird gezählt, was das alte System hat…",
+    "surveyed": "Gezählt. Lies die Zahlen, dann importiere.",
+    "importing": "Der Import läuft… diese Seite zeigt das Ergebnis, sobald er fertig ist.",
+    "done": "Der Import ist fertig.",
+    "failed": "Das hat nicht geklappt."
+  },
+  "failures": {
+    "no_source": "Für die Jobs-App ist keine Kopie der alten Datenbank eingerichtet.",
+    "no_pack": "Das Inhaltspaket der alten Website fehlt.",
+    "source_unreadable": "Die Kopie der alten Datenbank ließ sich nicht lesen.",
+    "import_failed": "Der Import hat angehalten. Zähle neu und importiere noch einmal: Was herübergekommen ist, bleibt, nichts kommt doppelt."
+  },
+  "skips": {
+    "not_paid": "nicht bezahlt",
+    "totals_differ": "Summen gehen nicht auf",
+    "credit_note_without_original": "Korrektur ohne ihre Rechnung",
+    "no_client": "ohne Kundin oder Kunde",
+    "client_not_imported": "die Kundin oder der Kunde kam nicht mit",
+    "not_a_photograph": "kein Foto",
+    "path_taken": "Adresse schon vergeben",
+    "path_invalid": "Adresse nicht verwendbar",
+    "page_invalid": "Seite nicht verwendbar",
+    "invalid_row": "Zeile nicht lesbar"
+  },
+  "incomplete": "Nicht jede Zeile ist erfasst.",
+  "confirm": {
+    "title": "Aus dem alten System importieren?",
+    "description": "Alles Gezählte kommt so herüber, wie es im alten System war. Alte Rechnungen behalten ihre Nummern; niemand bekommt eine E-Mail. Die Seiten warten, bis du die Website veröffentlichst.",
+    "approve": "Importieren"
+  },
+  "started": "Der Import hat begonnen.",
+  "next": "Die Seiten und Beiträge warten als Entwürfe. Sieh sie dir über einen Vorschaulink an und prüfe sie; veröffentliche die Website beim Umzug.",
+  "toWebsite": "Oder die Seiten einzeln ansehen",
+  "kinds": {
+    "pages": "Seiten der alten Website",
+    "site": "Fußzeile der alten Website",
+    "clients": "Kundinnen und Kunden",
+    "leads": "Anfragen",
+    "voucher-products": "Gutscheinprodukte",
+    "coupons": "Rabattcodes",
+    "voucher-sales": "Verkaufte Gutscheine",
+    "invoices": "Rechnungen und Angebote",
+    "appointments": "Termine",
+    "posts": "Blogbeiträge",
+    "galleries": "Galerien",
+    "gallery-images": "Galeriefotos"
+  },
+  "nextHeading": "Die Website veröffentlichen"
+}

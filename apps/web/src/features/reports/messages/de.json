@@ -1,0 +1,92 @@
+{
+  "page": {
+    "title": "Berichte",
+    "intro": "Die Zahlen des Studios für einen Zeitraum. Jede wird nur auf eine Art gezählt, und darunter steht, wie."
+  },
+  "period": {
+    "from": "Von",
+    "to": "Bis",
+    "show": "Anzeigen",
+    "quick": "Schnellauswahl",
+    "thisMonth": "Dieser Monat",
+    "lastMonth": "Letzter Monat",
+    "thisYear": "Dieses Jahr"
+  },
+  "figures": {
+    "invoiced": "Verrechnet (netto)",
+    "invoicedHelp": "Netto der im Zeitraum ausgestellten Rechnungen, abzüglich netto der darin ausgestellten Korrekturen.",
+    "received": "Eingegangen",
+    "receivedHelp": "Im Zeitraum eingegangene, nicht stornierte Zahlungen, abzüglich der darin erstatteten Beträge.",
+    "open": "Offen",
+    "openHelp": "Was am Ende des Zeitraums auf allen bis dahin ausgestellten Rechnungen noch offen ist.",
+    "enquiries": "Anfragen",
+    "enquiriesHelp": "Im Zeitraum eingegangene Anfragen.",
+    "conversion": "Abschlussquote",
+    "conversionHelp": "Der Anteil der im Zeitraum eingegangenen Anfragen, aus denen ein Kunde wurde.",
+    "bookings": "Buchungen",
+    "bookingsHelp": "Termine, die im Zeitraum beginnen und nicht abgesagt wurden.",
+    "none": "Noch keine"
+  },
+  "sources": {
+    "title": "Anfragen nach Quelle",
+    "empty": "In diesem Zeitraum kam keine Anfrage.",
+    "source": "Quelle",
+    "enquiries": "Anfragen",
+    "converted": "Kunden geworden",
+    "conversion": "Abschlussquote",
+    "noSource": "Ohne Quelle"
+  },
+  "clients": {
+    "title": "Top-Kunden",
+    "help": "Nach dem, was sie bisher insgesamt bezahlt haben.",
+    "empty": "Noch hat niemand eine Rechnung bezahlt.",
+    "paid": "{amount} · {count, plural, one {# Rechnung} other {# Rechnungen}}"
+  },
+  "accounting": {
+    "title": "Buchhaltungsexport",
+    "intro": "Die in einem Zeitraum ausgestellten Rechnungen und Korrekturen für die Buchhaltung: als BMD-Buchungen zum Importieren oder als einfache Tabelle.",
+    "bmd": "BMD-Buchungen herunterladen",
+    "csv": "Als CSV herunterladen",
+    "accounts": "Konten in den BMD-Buchungen",
+    "draft": "Das sind übliche Vorgaben. Lass sie vor dem ersten Import von deiner Steuerberatung bestätigen.",
+    "clients": "Kunden (Debitoren)",
+    "revenue": "Erlöse mit {rate} %",
+    "otherRate": "Erlöse mit anderem Steuersatz"
+  },
+  "data": {
+    "pageTitle": "Studiodaten",
+    "intro": "Alles, was das Studio speichert, in einer Datei: Kunden, Anfragen, Termine, Belege, Zahlungen, Galerien, Verträge, E-Mails und Seiten. Passwörter, Schlüssel und Tokens sind nie darin.",
+    "open": "Alle Daten exportieren",
+    "title": "Alle Daten des Studios exportieren?",
+    "text": "Eine Datei mit allem, was das Studio speichert, wird geschrieben. Nur wer das Studio besitzt, kann sie herunterladen.",
+    "days": "Herunterladbar für (Tage)",
+    "approve": "Exportieren",
+    "done": "Die Datei wird geschrieben. Öffne diese Seite gleich noch einmal.",
+    "list": "Exportiert",
+    "empty": "Noch nichts exportiert.",
+    "building": "Wird geschrieben",
+    "failed": "Konnte nicht geschrieben werden. Frag noch einmal an.",
+    "until": "Herunterladbar bis {day}",
+    "expired": "Nicht mehr herunterladbar",
+    "download": "Herunterladen ({size})"
+  },
+  "client": {
+    "title": "Daten dieses Kunden",
+    "help": "Auf Wunsch des Kunden: alles, was das Studio über ihn speichert, oder seine Löschung. Beim Löschen bleiben ausgestellte Rechnungen, Korrekturen, Zahlungen und unterschriebene Verträge, die das Gesetz aufzubewahren verlangt.",
+    "download": "Daten herunterladen",
+    "erased": "Auf eigenen Wunsch gelöscht am {day}. Rechnungen und Zahlungen bleiben, wie es das Gesetz verlangt."
+  },
+  "erase": {
+    "open": "Kunden löschen",
+    "title": "Diesen Kunden löschen?",
+    "text": "Kontaktdaten, die Worte der Anfragen und E-Mails, der Zugang zum Portal und die Antworten werden endgültig gelöscht. Ausgestellte Rechnungen, Korrekturen, Zahlungen und unterschriebene Verträge bleiben.",
+    "name": "Kunde",
+    "email": "E-Mail",
+    "approve": "Löschen",
+    "done": "Der Kunde ist gelöscht."
+  },
+  "dashboard": {
+    "title": "Dieser Monat",
+    "all": "Alle Berichte"
+  }
+}

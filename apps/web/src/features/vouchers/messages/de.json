@@ -1,0 +1,81 @@
+{
+  "page": {
+    "title": "Gutscheine",
+    "heading": "Gutscheine",
+    "intro": "Was das Studio auf seiner Website als Gutschein verkauft, die Rabattcodes und die verkauften Gutscheine. Ein Gutschein-Block auf einer Seite bietet an, was im Verkauf ist."
+  },
+  "product": {
+    "heading": "Gutscheinprodukte",
+    "none": "Noch keine Gutscheinprodukte.",
+    "add": "Gutscheinprodukt hinzufügen",
+    "addTitle": "Ein neues Gutscheinprodukt",
+    "editTitle": "Gutscheinprodukt ändern",
+    "edit": "Ändern",
+    "remove": "Entfernen",
+    "removed": "Das Produkt ist entfernt.",
+    "restored": "Das Produkt ist wieder da.",
+    "saved": "Das Gutscheinprodukt ist gespeichert.",
+    "kind": "Art",
+    "kinds": {
+      "value": "Ein Betrag",
+      "session": "Ein Shooting"
+    },
+    "name": "Name",
+    "description": "Beschreibung (optional)",
+    "price": "Preis in {currency}, inkl. USt",
+    "rate": "Steuersatz",
+    "amounts": "Beträge in {currency}",
+    "amountsHint": "Ein Betrag pro Zeile. Die kaufende Person wählt einen davon.",
+    "validity": "Wie viele Monate gültig (optional)",
+    "validityHint": "Leer lassen für kein Ablaufdatum. Eine kurze Frist wie zwei Jahre hält vor österreichischen Gerichten womöglich nicht (OGH 7 Ob 22/12d).",
+    "onSale": "Auf der Website im Verkauf",
+    "onSaleShort": "im Verkauf",
+    "offSale": "nicht im Verkauf",
+    "noEnd": "ohne Ablaufdatum",
+    "months": "{months} Monate gültig"
+  },
+  "coupon": {
+    "heading": "Rabattcodes",
+    "none": "Noch keine Rabattcodes.",
+    "used": "{uses} von {max} verwendet",
+    "until": "bis {day}",
+    "code": "Code",
+    "kind": "Zieht ab",
+    "kinds": {
+      "percent": "Einen Prozentsatz",
+      "amount": "Einen Betrag in {currency}"
+    },
+    "value": "Wie viel",
+    "maxUses": "Wie oft er verwendet werden kann (optional)",
+    "validUntil": "Gültig bis (optional)",
+    "add": "Rabattcode hinzufügen",
+    "added": "Der Rabattcode ist hinzugefügt."
+  },
+  "sold": {
+    "heading": "Verkaufte Gutscheine",
+    "none": "Noch keine Gutscheine verkauft.",
+    "left": "{left} von {value} übrig",
+    "states": {
+      "usable": "einlösbar",
+      "spent": "eingelöst",
+      "voided": "zurückgegeben",
+      "expired": "abgelaufen"
+    },
+    "refund": "Geld zurückgeben",
+    "refundTitle": "Der kaufenden Person das Geld zurückgeben?",
+    "refundText": "Stripe bucht das Bezahlte auf die Karte zurück, von der es kam, und der Gutschein ist nicht mehr einlösbar. Das lässt sich hier nicht rückgängig machen.",
+    "code": "Gutschein",
+    "approve": "Freigeben & zurückgeben",
+    "refunding": "Das Geld ist auf dem Rückweg."
+  },
+  "redeem": {
+    "open": "Gutschein einlösen",
+    "title": "Gutschein einlösen",
+    "code": "Gutscheincode",
+    "check": "Code prüfen",
+    "spend": "Einlösen",
+    "left": "{left} übrig",
+    "notUsable": "Er ist nicht einlösbar.",
+    "done": "Der Gutschein hat {amount} bezahlt."
+  }
+}

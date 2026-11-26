@@ -1,0 +1,92 @@
+{
+  "page": {
+    "title": "Reports",
+    "intro": "The studio's figures for a period. Each one is counted one way only, and how is written under it."
+  },
+  "period": {
+    "from": "From",
+    "to": "To",
+    "show": "Show",
+    "quick": "Quick choices",
+    "thisMonth": "This month",
+    "lastMonth": "Last month",
+    "thisYear": "This year"
+  },
+  "figures": {
+    "invoiced": "Invoiced (net)",
+    "invoicedHelp": "The net of invoices issued in the period, less the net of credit notes issued in it.",
+    "received": "Received",
+    "receivedHelp": "Payments received in the period and not reversed, less refunds made in it.",
+    "open": "Open",
+    "openHelp": "What is still owed at the end of the period on every invoice issued by then.",
+    "enquiries": "Enquiries",
+    "enquiriesHelp": "Enquiries received in the period.",
+    "conversion": "Conversion",
+    "conversionHelp": "Of the enquiries received in the period, the share that became a client.",
+    "bookings": "Bookings",
+    "bookingsHelp": "Appointments that start in the period and were not cancelled.",
+    "none": "None yet"
+  },
+  "sources": {
+    "title": "Enquiries by source",
+    "empty": "No enquiries came in during this period.",
+    "source": "Source",
+    "enquiries": "Enquiries",
+    "converted": "Became clients",
+    "conversion": "Conversion",
+    "noSource": "No source"
+  },
+  "clients": {
+    "title": "Top clients",
+    "help": "By what they have paid, of all time.",
+    "empty": "Nobody has paid an invoice yet.",
+    "paid": "{amount} · {count, plural, one {# invoice} other {# invoices}}"
+  },
+  "accounting": {
+    "title": "Accounting export",
+    "intro": "The invoices and credit notes issued in a period, for the accountant: BMD postings to import, or a plain table.",
+    "bmd": "Download BMD postings",
+    "csv": "Download as CSV",
+    "accounts": "Accounts in the BMD postings",
+    "draft": "These are common defaults. Have your accountant confirm them before the first import.",
+    "clients": "Clients (debtors)",
+    "revenue": "Revenue at {rate} %",
+    "otherRate": "Revenue at any other rate"
+  },
+  "data": {
+    "pageTitle": "Studio data",
+    "intro": "Everything the studio keeps, in one file: clients, enquiries, bookings, documents, payments, galleries, contracts, emails and pages. Passwords, keys and tokens are never in it.",
+    "open": "Write out all data",
+    "title": "Write out all of the studio's data?",
+    "text": "A file with everything the studio keeps is written. Only the owner can download it.",
+    "days": "Downloadable for (days)",
+    "approve": "Write it out",
+    "done": "The file is being written. Open this page again in a moment.",
+    "list": "Written out",
+    "empty": "Nothing written out yet.",
+    "building": "Being written",
+    "failed": "Could not be written. Ask again.",
+    "until": "Downloadable until {day}",
+    "expired": "No longer downloadable",
+    "download": "Download ({size})"
+  },
+  "client": {
+    "title": "Their data",
+    "help": "On a client's request: everything the studio keeps about them, or their erasure. Erasing keeps issued invoices, credit notes, payments and signed contracts, which the law keeps.",
+    "download": "Download their data",
+    "erased": "Erased on their request on {day}. Their invoices and payments stay, as the law requires."
+  },
+  "erase": {
+    "open": "Erase this client",
+    "title": "Erase this client?",
+    "text": "Their details, the words of their enquiries and emails, their portal access and their answers are erased for good. Issued invoices, credit notes, payments and signed contracts stay.",
+    "name": "Client",
+    "email": "Email",
+    "approve": "Erase",
+    "done": "The client is erased."
+  },
+  "dashboard": {
+    "title": "This month",
+    "all": "All reports"
+  }
+}

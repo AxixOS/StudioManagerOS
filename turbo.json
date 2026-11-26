@@ -1,0 +1,45 @@
+{
+  "$schema": "./node_modules/turbo/schema.json",
+  "ui": "stream",
+  "globalDependencies": ["eslint.config.mjs", ".prettierrc.json"],
+  "globalPassThroughEnv": [
+    "CI",
+    "SCREENS_DIR",
+    "NEXT_TELEMETRY_DISABLED",
+    "MAILPIT_BIN",
+    "LOCALAPPDATA",
+    "SMOKE_VERBOSE",
+    "AI_MODEL"
+  ],
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**", "!.next/dev/**"]
+    },
+    "lint": {
+      "dependsOn": ["^lint"]
+    },
+    "typecheck": {
+      "dependsOn": ["^typecheck"]
+    },
+    "test": {
+      "dependsOn": ["^test"]
+    },
+    "smoke": {
+      "cache": false,
+      "dependsOn": ["@studio/web#build"]
+    },
+    "smoke:headed": {
+      "cache": false,
+      "dependsOn": ["@studio/web#build"]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true,
+      "passThroughEnv": ["MIGRATION_PACK_DIR", "MIGRATION_PRIVATE_DIR"]
+    },
+    "@studio/repo-checks#test": {
+      "cache": false
+    }
+  }
+}

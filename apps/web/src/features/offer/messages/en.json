@@ -1,0 +1,51 @@
+{
+  "title": "Services & prices",
+  "heading": "Services & prices",
+  "intro": "What {studio} offers, with a price where you state one. This is the studio’s one price list.",
+  "add": "Add a service",
+  "readOnly": "Only an owner or a team member can change this list.",
+  "fromSite": {
+    "notice": "{count, plural, one {# entry was read from your old website and has not been changed since.} other {# entries were read from your old website and have not been changed since.}} Names and prices are as your website states them; nothing was guessed. Saving an entry marks it as looked at.",
+    "badge": "From your website"
+  },
+  "list": {
+    "heading": "What you offer",
+    "none": "Nothing is on the list yet.",
+    "service": "Service",
+    "price": "Price",
+    "noPrice": "No price stated",
+    "from": "from {price}",
+    "edit": "Edit",
+    "editLabel": "Edit {service}",
+    "remove": "Remove",
+    "removeLabel": "Remove {service}",
+    "removed": "{service} was taken off the list.",
+    "restored": "{service} is back on the list."
+  },
+  "removed": {
+    "heading": "Taken off the list",
+    "intro": "These are kept and can be put back.",
+    "restore": "Put back",
+    "restoreLabel": "Put {service} back"
+  },
+  "form": {
+    "addTitle": "Add a service",
+    "editTitle": "Change this service",
+    "name": "Name",
+    "description": "Description",
+    "descriptionHint": "Optional. One or two sentences.",
+    "priceKind": "Price",
+    "kinds": {
+      "none": "No price stated",
+      "fixed": "A fixed price",
+      "from": "A lowest price (“from”)"
+    },
+    "amount": "Amount in {currency}",
+    "amountHint": "For example 290 or 290,50",
+    "saved": "{service} is saved."
+  },
+  "sources": {
+    "heading": "Where enquiries come from",
+    "intro": "A starting list for noting where an enquiry came from."
+  }
+}

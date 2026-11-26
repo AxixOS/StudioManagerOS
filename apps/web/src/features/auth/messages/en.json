@@ -1,0 +1,56 @@
+{
+  "signIn": {
+    "title": "Sign in",
+    "heading": "Sign in to {product}",
+    "intro": "Enter your email address and we'll send you a link. There is no password.",
+    "email": "Email address",
+    "submit": "Email me a sign-in link",
+    "sent": {
+      "heading": "Check your inbox",
+      "body": "If {email} can receive mail, a sign-in link is on its way. It works once and expires in {minutes} minutes.",
+      "again": "Use a different address"
+    },
+    "passkey": {
+      "divider": "or",
+      "button": "Sign in with a passkey",
+      "failed": "The passkey sign-in didn't work. Try again, or use the email link."
+    },
+    "linkError": "This sign-in link has expired or was already used. Please ask for a new one.",
+    "preview": {
+      "notice": "This is a preview: no email leaves it. Your sign-in link is waiting in the sandbox inbox.",
+      "link": "Open the sandbox inbox"
+    }
+  },
+  "start": {
+    "title": "Your studios",
+    "heading": "Choose a studio",
+    "create": "Create another studio"
+  },
+  "account": {
+    "title": "Account",
+    "heading": "Your account",
+    "signedInAs": "Signed in as {email}",
+    "back": "Back to your studios",
+    "name": {
+      "label": "Your name",
+      "saved": "Name saved."
+    },
+    "passkeys": {
+      "heading": "Passkeys",
+      "intro": "Sign in with your fingerprint, your face or your device PIN instead of an email link.",
+      "none": "No passkeys yet.",
+      "add": "Add a passkey",
+      "added": "Passkey added.",
+      "failed": "The passkey could not be added.",
+      "addedOn": "Added on {date}",
+      "remove": "Remove",
+      "removeLabel": "Remove the passkey added on {date}",
+      "removed": "Passkey removed.",
+      "confirm": {
+        "title": "Remove this passkey?",
+        "description": "This cannot be undone. You can still sign in with an email link.",
+        "approve": "Remove passkey"
+      }
+    }
+  }
+}

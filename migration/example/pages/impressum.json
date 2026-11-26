@@ -1,0 +1,19 @@
+{
+  "path": "/impressum",
+  "locale": "de",
+  "title": "Impressum",
+  "seoTitle": "Impressum",
+  "seoDescription": null,
+  "navOrder": null,
+  "blocks": [
+    {
+      "type": "hero",
+      "id": "hero",
+      "heading": "Impressum",
+      "text": "Lichtwerk Fotostudio, Beispielstadt.",
+      "actions": []
+    }
+  ],
+  "problems": [],
+  "words": 4
+}

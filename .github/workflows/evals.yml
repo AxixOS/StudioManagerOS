@@ -1,0 +1,61 @@
+name: Evals
+
+# Changing a prompt means running its evals (non-negotiable 8, ADR 0061). This
+# runs them whenever a prompt, the copy brief, a stand-in, a guard or the evals
+# change: against Claude when the repository has the secret ANTHROPIC_API_KEY,
+# which Matt adds himself, and against the stand-in until then. A run against
+# Claude stops once it has spent EVALS_MAX_MICRO_USD, and fails if it did.
+on:
+  push:
+    paths:
+      - 'packages/ai/src/**'
+      - 'packages/core/src/onboarding/domain/**'
+      - 'packages/core/src/writing/domain/**'
+      - '.github/workflows/evals.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: evals-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  COREPACK_ENABLE_DOWNLOAD_PROMPT: '0'
+  # Two US dollars: a full run against Claude costs well under one.
+  EVALS_MAX_MICRO_USD: '2000000'
+
+jobs:
+  evals:
+    name: model evals
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      # Actions are pinned to a commit, not a tag: a tag can be moved.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .node-version
+
+      - name: Enable pnpm through Corepack
+        run: |
+          npm install --global corepack@0.36.0
+          corepack enable
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Run the evals
+        env:
+          # Empty when the secret does not exist: then the stand-in answers.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -n "${ANTHROPIC_API_KEY}" ]; then
+            export AI_MODEL=anthropic
+          else
+            unset ANTHROPIC_API_KEY
+            echo "::warning title=Evals against the stand-in::The secret ANTHROPIC_API_KEY is not set, so the stand-in answered. The run against Claude is still owed."
+          fi
+          pnpm --filter @studio/ai evals

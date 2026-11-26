@@ -1,0 +1,82 @@
+{
+  "page": {
+    "title": "Galerien",
+    "heading": "Galerien",
+    "intro": "Fotos für eine Kundin oder einen Kunden: hier hochgeladen, per E-Mail mit einem Link ins Portal des Studios geschickt und 90 Tage offen, wenn kein Tag gewählt ist. Wer schaut, hat eigene Favoriten.",
+    "none": "Noch keine Galerien.",
+    "photos": "{count, plural, one {# Foto} other {# Fotos}}",
+    "until": "offen bis {day}",
+    "selections": "{count, plural, one {# Auswahl geschickt} other {# Auswahlen geschickt}}",
+    "back": "Alle Galerien"
+  },
+  "state": {
+    "draft": "noch nicht geschickt",
+    "open": "offen",
+    "closed": "geschlossen"
+  },
+  "new": {
+    "client": "Kundin oder Kunde",
+    "choose": "Auswählen",
+    "title": "Titel",
+    "create": "Galerie anlegen",
+    "noClients": "Eine Galerie gehört zu einer Kundin oder einem Kunden. Lege zuerst einen Eintrag an."
+  },
+  "photos": {
+    "heading": "Fotos",
+    "none": "Noch keine Fotos.",
+    "processing": "Wird vorbereitet",
+    "failed": "Nicht lesbar",
+    "remove": "Entfernen",
+    "removeNamed": "{name} entfernen",
+    "removed": "{name} ist aus der Galerie genommen.",
+    "favourites": "{count, plural, one {Favorit von # Person} other {Favorit von # Personen}}"
+  },
+  "viewers": {
+    "heading": "Wer schauen darf",
+    "none": "Noch niemand. Beim Schicken kommt die Kundin oder der Kunde dazu.",
+    "client": "Kundin oder Kunde",
+    "guest": "Gast des Studios",
+    "guestOfClient": "Gast der Kundin oder des Kunden",
+    "notSent": "bekommt die E-Mail beim nächsten Schicken",
+    "signsInThemselves": "meldet sich mit der eigenen Adresse an",
+    "sent": "E-Mail am {day}",
+    "favourites": "{count, plural, =0 {noch keine Favoriten} one {# Favorit} other {# Favoriten}}",
+    "submitted": "hat am {day} eine Auswahl von {count} geschickt",
+    "reopen": "Auswahl wieder öffnen",
+    "reopened": "Die Auswahl kann wieder geändert werden.",
+    "remove": "Nicht mehr teilen",
+    "removeNamed": "Nicht mehr mit {email} teilen",
+    "removed": "Diese Person kann die Galerie nicht mehr ansehen.",
+    "guestEmail": "E-Mail-Adresse eines Gastes",
+    "guestHint": "Die E-Mail mit einem eigenen Link kommt beim nächsten Schicken.",
+    "add": "Gast hinzufügen",
+    "added": "Der Gast ist hinzugefügt."
+  },
+  "settings": {
+    "heading": "Einstellungen",
+    "title": "Titel",
+    "lastDay": "Letzter offener Tag",
+    "lastDayHint": "Leer: 90 Tage ab dem ersten Schicken.",
+    "watermark": "Fotos mit dem Namen des Studios darüber zeigen (Proofs)",
+    "downloads": "Downloads",
+    "noDownloads": "Proofs mit Wasserzeichen lassen sich nicht herunterladen.",
+    "original": "Die Originaldateien",
+    "web": "Eine Webgröße (2400 Pixel, JPEG)",
+    "none": "Keine Downloads",
+    "selecting": "Die Kundin oder der Kunde darf eine Auswahl von Favoriten schicken",
+    "max": "Höchstens so viele Fotos in einer Auswahl (optional)",
+    "save": "Einstellungen speichern",
+    "saved": "Die Einstellungen sind gespeichert."
+  },
+  "send": {
+    "open": "Galerie schicken",
+    "title": "Galerie schicken?",
+    "text": "Alle hier Genannten bekommen eine E-Mail mit einem Link ins Portal, der einmal und sieben Tage lang funktioniert. Ein später hinzugefügter Gast bekommt die E-Mail beim nächsten Schicken.",
+    "gallery": "Galerie",
+    "photos": "Fotos",
+    "to": "An",
+    "until": "Offen bis",
+    "approve": "Schicken",
+    "done": "Die Galerie ist unterwegs."
+  }
+}

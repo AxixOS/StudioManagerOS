@@ -1,0 +1,151 @@
+# StudioManagerOS on your own server (ADR 0065):
+#
+#   cp deploy/self-host/env.template deploy/self-host/.env   # then fill it in
+#   docker compose -f deploy/self-host/compose.yaml up -d --build
+#
+# See docs/self-hosting.md. Every value comes from `.env` beside this file.
+name: studiomanageros
+
+x-app: &app
+  build:
+    context: ../..
+    dockerfile: deploy/self-host/Dockerfile
+  image: studiomanageros:self-hosted
+  restart: unless-stopped
+  environment: &app-env
+    APP_ENV: production
+    DEPLOYMENT: self-hosted
+    SIDE_EFFECTS: live
+    DATABASE_URL: postgres://app_user:${APP_USER_PASSWORD:?}@postgres:5432/studio
+    APP_URL: https://${APP_HOST:?}
+    AUTH_SECRET: ${AUTH_SECRET:?}
+    SITES_DOMAIN: ${SITES_DOMAIN:?}
+    EMAIL_FROM: ${EMAIL_FROM:?}
+    RESEND_API_KEY: ${RESEND_API_KEY:?}
+    INNGEST_BASE_URL: http://inngest:8288
+    INNGEST_EVENT_KEY: ${INNGEST_EVENT_KEY:?}
+    INNGEST_SIGNING_KEY: ${INNGEST_SIGNING_KEY:?}
+    JOBS_PUBLIC_URL: https://${APP_HOST:?}
+    STORAGE_ENDPOINT: https://${FILES_HOST:?}
+    STORAGE_REGION: auto
+    STORAGE_ACCESS_KEY_ID: ${STORE_KEY_ID:?}
+    STORAGE_SECRET_ACCESS_KEY: ${STORE_SECRET:?}
+    STORAGE_BUCKET_ORIGINALS: originals-production
+    STORAGE_BUCKET_DERIVATIVES: derivatives-production
+    MEDIA_URL: https://${FILES_HOST:?}/derivatives-production
+    AI_MODEL: anthropic
+    ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:?}
+    STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-}
+    STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-}
+    GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+    GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+
+services:
+  postgres:
+    image: postgres:18-bookworm
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+      MIGRATOR_PASSWORD: ${MIGRATOR_PASSWORD:?}
+      APP_USER_PASSWORD: ${APP_USER_PASSWORD:?}
+    volumes:
+      - ./postgres-init.sh:/docker-entrypoint-initdb.d/10-roles.sh:ro
+      - postgres:/var/lib/postgresql
+    healthcheck:
+      # Over TCP: the first start runs its setup on a server that refuses network connections.
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'postgres', '-d', 'studio']
+      interval: 2s
+      retries: 60
+
+  migrate:
+    <<: *app
+    command: ['migrate']
+    restart: 'no'
+    environment:
+      APP_ENV: production
+      DATABASE_MIGRATOR_URL: postgres://migrator:${MIGRATOR_PASSWORD:?}@postgres:5432/studio
+    depends_on:
+      postgres: { condition: service_healthy }
+
+  web:
+    <<: *app
+    command: ['web']
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      inngest: { condition: service_started }
+
+  jobs:
+    <<: *app
+    command: ['jobs']
+    environment:
+      <<: *app-env
+      JOBS_PORT: '3010'
+      JOBS_HOST: 0.0.0.0
+    # The Inngest server learns the functions from here when it starts: it waits for this.
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3010/healthz').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      interval: 2s
+      retries: 60
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  store:
+    <<: *app
+    command: ['store']
+    environment:
+      APP_ENV: production
+      STORE_PORT: '25439'
+      STORE_DATA_DIR: /data
+      STORE_ALLOWED_ORIGINS: https://${APP_HOST:?}
+      STORAGE_ACCESS_KEY_ID: ${STORE_KEY_ID:?}
+      STORAGE_SECRET_ACCESS_KEY: ${STORE_SECRET:?}
+    volumes:
+      - files:/data
+
+  inngest:
+    image: inngest/inngest:v1.52.0
+    restart: unless-stopped
+    command:
+      - inngest
+      - start
+      - --event-key
+      - ${INNGEST_EVENT_KEY:?}
+      - --signing-key
+      - ${INNGEST_SIGNING_KEY:?}
+      - --postgres-uri
+      - postgres://migrator:${MIGRATOR_PASSWORD:?}@postgres:5432/inngest
+      - --sdk-url
+      - http://jobs:3010/api/inngest
+    # Started after the jobs app answers, so its first sync finds every function: an event
+    # that arrives before a function is known starts nothing, and is not run later.
+    depends_on:
+      postgres: { condition: service_healthy }
+      jobs: { condition: service_healthy }
+
+  caddy:
+    image: caddy:2.10
+    restart: unless-stopped
+    ports:
+      - '80:80'
+      - '443:443'
+    environment:
+      APP_HOST: ${APP_HOST:?}
+      FILES_HOST: ${FILES_HOST:?}
+      SITE_HOSTS: ${SITE_HOSTS:?}
+      ACME_EMAIL: ${ACME_EMAIL:?}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy:/data
+    networks:
+      default:
+        # The applications reach the files at the address a browser uses, through Caddy.
+        aliases: ['${FILES_HOST:?}']
+
+volumes:
+  postgres:
+  files:
+  caddy:

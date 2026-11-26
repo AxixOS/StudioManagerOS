@@ -1,0 +1,138 @@
+{
+  "title": "Kund:innen",
+  "heading": "Kund:innen",
+  "intro": "Die Menschen, für die {studio} arbeitet, und die Firmen, zu denen sie gehören.",
+  "links": {
+    "companies": "Firmen",
+    "duplicates": "Mögliche Doppelte",
+    "import": "Liste importieren"
+  },
+  "search": {
+    "label": "Kund:in finden",
+    "submit": "Finden",
+    "clear": "Alle zeigen"
+  },
+  "empty": "Noch keine Kund:innen. Eine Anfrage wird mit einem Klick zur Kund:in, oder du legst eine von Hand an.",
+  "nothingFound": "Niemand passt zu „{search}“.",
+  "add": "Kund:in anlegen",
+  "removed": {
+    "heading": "Entfernt",
+    "restore": "{name} zurückholen",
+    "restored": "{name} ist zurück."
+  },
+  "fields": {
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "street": "Straße und Nummer",
+    "postcode": "PLZ",
+    "city": "Ort",
+    "country": "Land",
+    "company": "Firma",
+    "noCompany": "Keine Firma",
+    "source": "Woher sie kam",
+    "noSource": "Nicht bekannt",
+    "notes": "Notizen",
+    "notesHint": "Nur für das Studio. Notizen verlassen den Adminbereich nie.",
+    "status": "Status",
+    "active": "Aktiv",
+    "inactive": "Inaktiv",
+    "optional": "{label} (optional)"
+  },
+  "form": {
+    "addTitle": "Kund:in anlegen",
+    "editTitle": "{name} ändern",
+    "saved": "{name} ist gespeichert.",
+    "nameHint": "Ein Vorname, ein Nachname oder beides."
+  },
+  "detail": {
+    "back": "Alle Kund:innen",
+    "edit": "Ändern",
+    "remove": "Entfernen",
+    "removed": "{name} wurde entfernt.",
+    "enquiries": "Anfragen",
+    "noEnquiries": "Keine Anfragen.",
+    "merges": "In diese Kund:in zusammengeführt",
+    "undoMerge": "Zusammenführung mit {name} rückgängig machen",
+    "unmerged": "{name} ist wieder eigenständig.",
+    "address": "Adresse"
+  },
+  "companies": {
+    "title": "Firmen",
+    "heading": "Firmen",
+    "intro": "Mehrere Kund:innen können zu einer Firma gehören, mit einer UID-Nummer und einer Adresse.",
+    "empty": "Noch keine Firmen.",
+    "add": "Firma anlegen",
+    "people": "{count, plural, one {# Person} other {# Personen}}",
+    "back": "Alle Firmen",
+    "peopleHeading": "Personen",
+    "noPeople": "Noch gehört niemand zu dieser Firma.",
+    "edit": "Ändern",
+    "remove": "Entfernen",
+    "removed": "{name} wurde entfernt. Die Personen bleiben Kund:innen.",
+    "restored": "{name} ist zurück.",
+    "name": "Name der Firma",
+    "vatId": "UID-Nummer",
+    "addTitle": "Firma anlegen",
+    "editTitle": "{name} ändern",
+    "saved": "{name} ist gespeichert."
+  },
+  "duplicates": {
+    "title": "Mögliche Doppelte",
+    "heading": "Mögliche Doppelte",
+    "intro": "Kund:innen, die wahrscheinlich dieselbe Person sind, die sichersten zuerst. Die erste jeder Gruppe wird behalten: die mit mehr Anfragen, dann die vollständigere, dann die ältere.",
+    "empty": "Keine Doppelten gefunden.",
+    "score": "{score} von 100",
+    "reasons": {
+      "sameEmail": "Dieselbe E-Mail-Adresse",
+      "samePhone": "Dieselbe Telefonnummer",
+      "sameNameAndTown": "Derselbe Name im selben Ort",
+      "sameSurnameAndStreet": "Derselbe Nachname in derselben Straße",
+      "similarNameSameTown": "Ein ähnlicher Name im selben Ort"
+    },
+    "keep": "Behalten",
+    "merge": "In {into} zusammenführen",
+    "merged": "{name} wurde in {into} zusammengeführt.",
+    "enquiries": "{count, plural, =0 {keine Anfragen} one {# Anfrage} other {# Anfragen}}"
+  },
+  "import": {
+    "title": "Kund:innen importieren",
+    "heading": "Eine Liste von Kund:innen importieren",
+    "intro": "Wähle eine CSV-Datei, wie eine Tabellenkalkulation sie speichert. Die Datei wird in diesem Browser gelesen; nur ihre Zeilen werden geschickt. Niemand wird angelegt, bevor du gesehen hast, was passieren würde.",
+    "file": "CSV-Datei",
+    "fileHint": "Mit Überschriften in der ersten Zeile, auf Deutsch oder Englisch.",
+    "unreadable": "Diese Datei ließ sich nicht als Liste lesen.",
+    "columns": "Welche Spalte was enthält",
+    "column": "Spalte „{heading}“",
+    "ignore": "Weglassen",
+    "check": "Prüfen",
+    "counts": "{add, plural, one {# Kund:in anzulegen} other {# Kund:innen anzulegen}}, {known} schon bekannt, {unreadable, plural, one {# Zeile nicht lesbar} other {# Zeilen nicht lesbar}}.",
+    "line": "Zeile {line}",
+    "states": {
+      "new": "Neu",
+      "known": "Schon Kund:in: {name}",
+      "repeated": "Dieselbe Person wie weiter oben",
+      "noName": "Kein Name",
+      "emailInvalid": "Keine E-Mail-Adresse"
+    },
+    "confirm": "Importieren",
+    "done": "{count, plural, one {# Kund:in wurde angelegt} other {# Kund:innen wurden angelegt}}.",
+    "undo": "Import rückgängig machen",
+    "undone": "Der Import wurde zurückgenommen: {removed, plural, one {# Kund:in entfernt} other {# Kund:innen entfernt}}{kept, plural, =0 {} other {, # behalten, weil etwas auf sie verweist}}."
+  },
+  "importFields": {
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "fullName": "Ganzer Name",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "street": "Straße und Nummer",
+    "postcode": "PLZ",
+    "city": "Ort",
+    "country": "Land",
+    "company": "Firma",
+    "vatId": "UID-Nummer",
+    "notes": "Notizen"
+  }
+}

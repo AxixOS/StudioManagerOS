@@ -1,0 +1,47 @@
+@import 'tailwindcss';
+@import '@studio/ui/styles.css';
+
+/* The UI kit lives in a workspace package, outside this app's folder. */
+@source '../../../../../packages/ui/src';
+
+/*
+ * The page editor on a narrow screen. A part of a grid or a row, and a group of
+ * fields, refuses by default to get narrower than what it holds, and one long
+ * word or one wide table then makes the whole page scroll sideways. Inside the
+ * editor every part may shrink, so a field that is added later cannot bring
+ * that back. What is long wraps or scrolls inside its own box.
+ */
+.page-editor :where(div, section, fieldset, ol, ul, li, p, h2) {
+  min-width: 0;
+}
+.page-editor .site-editor-text {
+  overflow-wrap: anywhere;
+}
+
+/*
+ * Formatted text while it is being typed in the page editor. The reset above
+ * takes the look of lists and headings away, and a person has to see what they
+ * are making. The public page has its own styles in the site's stylesheet.
+ */
+.site-editor-text :where(p, ul, ol, h2, h3) + :where(p, ul, ol, h2, h3) {
+  margin-top: 0.5rem;
+}
+.site-editor-text ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.site-editor-text ol {
+  list-style: decimal;
+  padding-left: 1.25rem;
+}
+.site-editor-text h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+.site-editor-text h3 {
+  font-weight: 600;
+}
+.site-editor-text a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

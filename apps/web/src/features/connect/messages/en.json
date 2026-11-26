@@ -1,0 +1,20 @@
+{
+  "studio": {
+    "title": "Choose a studio",
+    "heading": "Which studio?",
+    "intro": "You work for more than one studio. The app you are connecting acts in the one you choose, with your rights there.",
+    "none": "You do not work for a studio yet, so there is nothing to connect."
+  },
+  "consent": {
+    "title": "Connect an app",
+    "heading": "Connect an app",
+    "ask": "“{client}” asks to work in {studio} for you.",
+    "answersTo": "Answers go to",
+    "studio": "Studio",
+    "what": "It can read what you may read, and prepare what you may do. Nothing is sent, charged or published until somebody approves it in this app.",
+    "claims": "The name is what the app calls itself; nothing proves it. Check where the answers go.",
+    "allow": "Allow",
+    "deny": "Do not allow",
+    "expired": "This request has expired or was changed. Start connecting again from the app."
+  }
+}

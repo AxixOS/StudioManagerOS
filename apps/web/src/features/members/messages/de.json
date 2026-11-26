@@ -1,0 +1,71 @@
+{
+  "title": "Team",
+  "heading": "Team",
+  "intro": "Die Menschen, die für {studio} arbeiten.",
+  "list": {
+    "heading": "Mitglieder",
+    "name": "Name",
+    "email": "E-Mail",
+    "role": "Rolle",
+    "you": "Du",
+    "noName": "Noch kein Name"
+  },
+  "invitations": {
+    "heading": "Offene Einladungen",
+    "none": "Keine offenen Einladungen.",
+    "status": "Status",
+    "sent": "Gesendet",
+    "sending": "Unterwegs",
+    "expired": "Abgelaufen",
+    "validUntil": "Gültig bis {date}",
+    "withdraw": "Zurückziehen",
+    "withdrawLabel": "Die Einladung für {email} zurückziehen",
+    "withdrawn": "Einladung für {email} zurückgezogen.",
+    "restored": "Die Einladung für {email} ist wieder offen."
+  },
+  "invite": {
+    "open": "Kolleg:in einladen",
+    "heading": "Kolleg:in einladen",
+    "intro": "Die Person erhält eine E-Mail mit einem Link. Du siehst vor dem Versand genau, was gesendet wird.",
+    "email": "E-Mail-Adresse",
+    "role": "Rolle",
+    "submit": "Weiter",
+    "sent": "Einladung an {email} gesendet.",
+    "dismissed": "Es wurde nichts gesendet.",
+    "confirm": {
+      "title": "Diese Einladung senden?",
+      "description": "Bisher wurde nichts gesendet. Genau das wird verschickt.",
+      "approve": "Freigeben & senden",
+      "recipient": "An",
+      "role": "Rolle",
+      "studio": "Studio",
+      "validDays": "Gültig für",
+      "days": "{days} Tage"
+    }
+  },
+  "join": {
+    "title": "Einladung",
+    "heading": "{studio} beitreten",
+    "body": "Du wurdest eingeladen, bei {studio} als {role} mitzuarbeiten.",
+    "signedInAs": "Du bist als {email} angemeldet.",
+    "yourName": "Dein Name",
+    "accept": "Einladung annehmen",
+    "unavailable": {
+      "heading": "Diese Einladung ist nicht verfügbar",
+      "body": "Vielleicht ist sie abgelaufen oder wurde zurückgezogen, oder sie ging an eine andere Adresse als {email}."
+    }
+  },
+  "sandbox": {
+    "title": "Sandbox-Postausgang",
+    "heading": "Sandbox-Postausgang",
+    "intro": "E-Mails, die dieses Studio verschickt hätte. Diese Umgebung fängt sie ab, statt sie zu senden. Nichts davon hat ein echtes Postfach erreicht.",
+    "none": "Bisher wurde nichts abgefangen.",
+    "to": "An",
+    "subject": "Betreff",
+    "captured": "Abgefangen",
+    "platformHeading": "Sandbox-Posteingang",
+    "platformIntro": "Anmelde-E-Mails, die diese Vorschau abgefangen hat, statt sie zu senden. Nichts davon hat ein echtes Postfach erreicht.",
+    "again": "Erneut prüfen",
+    "back": "Zurück zur Anmeldung"
+  }
+}

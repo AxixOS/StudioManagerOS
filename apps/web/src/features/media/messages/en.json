@@ -1,0 +1,81 @@
+{
+  "title": "Photographs",
+  "heading": "Photographs",
+  "intro": "The photographs {studio} shows on its website. Each one is kept as it was uploaded, and made into the sizes a phone and a large screen need.",
+  "upload": {
+    "heading": "Add photographs",
+    "choose": "Choose photographs",
+    "hint": "JPEG, PNG or WebP, up to {megabytes} MB each. You can also drop them here.",
+    "list": "Uploads",
+    "waiting": "Waiting",
+    "sending": "Sending, {percent}%",
+    "uploaded": "Uploaded",
+    "failed": "Could not be sent. Please try again.",
+    "progress": "Upload of {name}"
+  },
+  "library": {
+    "heading": "Library",
+    "none": "No photographs yet. Add the first ones above.",
+    "processing": "Making its sizes…",
+    "refused": "Not accepted",
+    "dimensions": "{width} × {height} px",
+    "descriptionOf": "What {name} shows",
+    "descriptionHint": "A few words for people who cannot see the picture. A photograph needs them before it can go on a page.",
+    "placeholder": "What does it show?",
+    "save": "Save",
+    "saved": "Description saved.",
+    "select": "Select {name}",
+    "selected": "{count, plural, =0 {Nothing selected} one {# photograph selected} other {# photographs selected}}",
+    "remove": "Remove",
+    "removeLabel": "Remove {name}",
+    "removed": "{name} was removed.",
+    "restored": "{name} is back in the library.",
+    "inUse": "{name} is shown on {pages}. Take it off the page first.",
+    "more": "Show older photographs",
+    "suggested": "Suggested:",
+    "useSuggestion": "Use this description",
+    "useSuggestionLabel": "Use the suggested description for {name}"
+  },
+  "failures": {
+    "missing_file": "The file did not arrive. Please upload it again.",
+    "size_mismatch": "The file arrived incomplete. Please upload it again.",
+    "not_an_image": "This file is not a photograph, or it is damaged.",
+    "unsupported_format": "This kind of picture is not accepted. Use JPEG, PNG or WebP.",
+    "too_many_pixels": "This picture has more pixels than can be processed.",
+    "not_processed": "Something went wrong on our side while making its sizes. Please upload it again."
+  },
+  "removed": {
+    "heading": "Recently removed",
+    "intro": "These photographs can still be put back. A week after it was removed, a photograph is erased for good, with every size made of it.",
+    "until": "Can be put back until {date}",
+    "restore": "Put back",
+    "restoreLabel": "Put {name} back",
+    "erase": "Erase now",
+    "eraseLabel": "Erase {name} now",
+    "erasing": "{name} is being erased for good.",
+    "kept": "Nothing was erased.",
+    "confirm": {
+      "title": "Erase this photograph for good?",
+      "description": "The original and every size made of it are erased from storage. This cannot be undone.",
+      "approve": "Erase for good"
+    },
+    "facts": {
+      "file": "Photograph",
+      "removed": "Removed on",
+      "otherwise": "Otherwise erased on"
+    }
+  },
+  "add": {
+    "open": "Add to a gallery",
+    "heading": "Add to a gallery",
+    "intro": "The photographs go into a new draft of the page. Nothing changes on the website until that draft is published.",
+    "none": "No page has a gallery yet.",
+    "choose": "Gallery",
+    "gallery": "{page} ({path}), {pictures, plural, one {# picture} other {# pictures}}",
+    "needsDescription": "Describe every selected photograph first.",
+    "submit": "Add as a draft",
+    "done": "{count, plural, one {# photograph is} other {# photographs are}} in a new draft of “{page}”.",
+    "publish": "Publish it under Pages and look",
+    "doneInEditor": "{count, plural, one {# photograph has} other {# photographs have}} joined the changes that wait in the editor of “{page}”."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Move from the old system",
+  "intro": "Brings this studio over from the old system: the pages of its website, its clients, enquiries, invoices, vouchers, appointments, blog posts and galleries. First it counts what is there; nothing is written until you approve the import of exactly that.",
+  "survey": "Count what the old system holds",
+  "surveyAgain": "Count again",
+  "import": "Import all of it",
+  "table": "What the old system holds, and what came over",
+  "columns": {
+    "kind": "What",
+    "source": "In the old system",
+    "imported": "Imported",
+    "skipped": "Skipped",
+    "why": "Why"
+  },
+  "status": {
+    "surveying": "Counting what the old system holds…",
+    "surveyed": "Counted. Read the numbers, then import.",
+    "importing": "Importing… this page shows the result when it is done.",
+    "done": "The import is done.",
+    "failed": "This did not work."
+  },
+  "failures": {
+    "no_source": "No copy of the old database is set up for the jobs app.",
+    "no_pack": "The content pack of the old site is missing.",
+    "source_unreadable": "The copy of the old database could not be read.",
+    "import_failed": "The import stopped. Count again and import again: what came over stays, nothing comes twice."
+  },
+  "skips": {
+    "not_paid": "not paid",
+    "totals_differ": "totals do not add up",
+    "credit_note_without_original": "credit note without its invoice",
+    "no_client": "without a client",
+    "client_not_imported": "its client did not come over",
+    "not_a_photograph": "not a photograph",
+    "path_taken": "address already taken",
+    "path_invalid": "address not usable",
+    "page_invalid": "page not usable",
+    "invalid_row": "row not readable"
+  },
+  "incomplete": "Not every row is accounted for.",
+  "confirm": {
+    "title": "Import from the old system?",
+    "description": "Everything counted comes over as it was in the old system. Old invoices keep their numbers; nobody is emailed. The pages wait until you publish the site.",
+    "approve": "Import"
+  },
+  "started": "The import has started.",
+  "next": "The pages and posts wait as drafts. Look at them through a preview link and check them; publish the site at the cut-over.",
+  "toWebsite": "Or look at the pages one by one",
+  "kinds": {
+    "pages": "Pages of the old site",
+    "site": "Footer of the old site",
+    "clients": "Clients",
+    "leads": "Enquiries",
+    "voucher-products": "Voucher products",
+    "coupons": "Coupons",
+    "voucher-sales": "Vouchers sold",
+    "invoices": "Invoices and quotes",
+    "appointments": "Appointments",
+    "posts": "Blog posts",
+    "galleries": "Galleries",
+    "gallery-images": "Gallery photographs"
+  },
+  "nextHeading": "Publish the site"
+}

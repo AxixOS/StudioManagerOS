@@ -1,0 +1,19 @@
+{
+  "path": "/kontakt",
+  "locale": "de",
+  "title": "Kontakt",
+  "seoTitle": "Kontakt – Lichtwerk Fotostudio",
+  "seoDescription": null,
+  "navOrder": 4,
+  "blocks": [
+    {
+      "type": "hero",
+      "id": "hero",
+      "heading": "Kontakt",
+      "text": "Schreib uns an hallo@lichtwerk.example oder ruf an: +49 30 23125 441.",
+      "actions": []
+    }
+  ],
+  "problems": [],
+  "words": 12
+}

@@ -1,0 +1,131 @@
+{
+  "page": {
+    "title": "Messages",
+    "heading": "Messages",
+    "intro": "What clients wrote back, and the emails the studio sends by itself.",
+    "templates": "Templates",
+    "sequences": "Sequences",
+    "domain": "Sending domain"
+  },
+  "inbox": {
+    "heading": "Inbox",
+    "none": "Nothing has come in yet.",
+    "unfiled": "Not matched to a client."
+  },
+  "templates": {
+    "title": "Email templates",
+    "heading": "Email templates",
+    "new": "New template",
+    "none": "No templates yet.",
+    "unknownFields": "Fields that do not exist: {fields}. An email from this template is never sent."
+  },
+  "template": {
+    "name": "Name",
+    "locale": "Language",
+    "kind": "Kind",
+    "subject": "Subject",
+    "body": "Text",
+    "bodyHint": "A blank line starts a new paragraph. Fields are written in brackets.",
+    "fields": "Fields:",
+    "save": "Save the template",
+    "saved": "Template saved."
+  },
+  "locales": {
+    "en": "English",
+    "de": "German"
+  },
+  "kinds": {
+    "service": "About a booking (always sent)",
+    "marketing": "Marketing (existing clients who have not unsubscribed)"
+  },
+  "sequences": {
+    "title": "Sequences",
+    "heading": "Sequences",
+    "intro": "Emails that go out by themselves after a booking or an enquiry, once you switch a sequence on.",
+    "new": "New sequence",
+    "none": "No sequences yet.",
+    "noTemplates": "A sequence sends templates. Write a template first."
+  },
+  "sequence": {
+    "name": "Name",
+    "trigger": "Starts when",
+    "step": "Step {number}: template",
+    "amount": "How many",
+    "unit": "Unit",
+    "anchor": "When",
+    "remove": "Remove",
+    "add": "Add a step",
+    "save": "Save the sequence",
+    "saved": "Sequence saved.",
+    "savedOff": "Sequence saved. Its steps changed, so it is off until it is switched on again.",
+    "on": "On: its emails go out.",
+    "off": "Off: nothing goes out.",
+    "switchOn": "Switch on",
+    "switchOff": "Switch off",
+    "switchedOff": "Switched off."
+  },
+  "triggers": {
+    "booking-confirmed": "A booking is confirmed",
+    "enquiry-received": "An enquiry arrives"
+  },
+  "units": {
+    "minutes": "minutes",
+    "hours": "hours",
+    "days": "days"
+  },
+  "anchors": {
+    "after-trigger": "after it starts",
+    "before-session": "before the session",
+    "after-session": "after the session"
+  },
+  "enable": {
+    "title": "Switch this sequence on?",
+    "text": "From now on, every step goes out by itself to everybody it enrols. Marketing steps go only to existing clients who have not unsubscribed.",
+    "sequence": "Sequence",
+    "steps": "Steps",
+    "marketing": "Of them marketing",
+    "approve": "Switch on",
+    "done": "The sequence is on."
+  },
+  "sends": {
+    "heading": "Sent and planned",
+    "none": "Nothing sent yet."
+  },
+  "outcomes": {
+    "waiting": "waiting",
+    "sent": "sent",
+    "approval-withdrawn": "not sent: the sequence was switched off",
+    "booking-cancelled": "not sent: the booking was cancelled",
+    "not-a-client": "not sent: marketing goes to existing clients only",
+    "unsubscribed": "not sent: unsubscribed",
+    "no-address": "not sent: no email address",
+    "missing-field": "not sent: a field had no value",
+    "template-gone": "not sent: the template was archived"
+  },
+  "domain": {
+    "title": "Sending domain",
+    "heading": "Sending domain",
+    "intro": "Send the studio's emails from its own domain. Until it is verified, they come from the platform's address with the studio's name.",
+    "label": "Domain",
+    "hint": "For example studio.example, without www.",
+    "add": "Add the domain",
+    "added": "Added. The records will appear in a moment.",
+    "states": {
+      "requested": "Waiting for the email provider about {domain}.",
+      "pending": "Set these records at your domain provider, then check again: {domain}.",
+      "verified": "{domain} is verified: emails come from it.",
+      "failed": "{domain} could not be verified. Check the records."
+    },
+    "type": "Type",
+    "name": "Name",
+    "value": "Value",
+    "check": "Check again",
+    "checking": "Asked. Reload in a moment."
+  },
+  "thread": {
+    "heading": "Emails",
+    "none": "No emails with this client yet.",
+    "in": "From the client",
+    "out": "From the studio"
+  }
+}

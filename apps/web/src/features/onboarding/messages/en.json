@@ -1,0 +1,108 @@
+{
+  "title": "Bring over your website",
+  "heading": "Bring over your website",
+  "intro": "Give the address of the website {studio} has now. It is read once, the way a visitor would read it, and a draft of the new site is written from what it says.",
+  "address": {
+    "heading": "Your current website",
+    "promise": "At most {pages} pages are read, and none that the site asks robots to leave alone. The draft holds your services, only the prices your site states, your own sentences and your photographs. Nothing is public until you approve it.",
+    "label": "Address of your website",
+    "hint": "For example www.your-studio.com",
+    "submit": "Read my website",
+    "attempts": "{used} of {max} attempts used.",
+    "usedUp": "All {max} attempts are used, so no further website can be read for this studio.",
+    "noBudget": "The budget for reading this studio’s website is used up, so nothing more can be read.",
+    "ownerOrTeam": "Only an owner or a team member of the studio can have a website read."
+  },
+  "feed": {
+    "heading": "Progress",
+    "label": "What has happened so far",
+    "source": "Website: {address}",
+    "working": "Working. This page looks again every two seconds; you can leave it and come back.",
+    "lines": {
+      "reading": "Opening {host}.",
+      "read": "{pages, plural, one {Read # page} other {Read # pages}}{skipped, plural, =0 {} one {, and left # unread: the site asks robots to keep out of it, or it did not load} other {, and left # unread: the site asks robots to keep out of them, or they did not load}}.{scripted, plural, =0 {} one { On # page a script fills in part of the content in the browser. Our reader runs no scripts, so what stands there could not be read.} other { On # pages a script fills in part of the content in the browser. Our reader runs no scripts, so what stands there could not be read.}}{reviews, plural, =0 {} other { Your clients’ reviews were left out: they are their words, not the studio’s.}}",
+      "services": "{total, plural, =0 {Found no services named on the pages.} one {Found # service: {names}. {priced, plural, =0 {The site states no price for it.} other {The site states a price for it.}}} other {Found # services: {names}{more, plural, =0 {} other {, and # more}}. {priced, plural, =0 {The site states a price for none of them.} one {The site states a price for # of them.} other {The site states a price for # of them.}}}}",
+      "leftOut": "Not taken over, because your pages do not state it: {services, plural, one {# service} other {# services}}, {prices, plural, one {# price} other {# prices}}, {details, plural, one {# other detail} other {# other details}}.",
+      "rating": "Google shows {value} stars from {count, plural, one {# review} other {# reviews}} for this website.",
+      "pictures": "{found, plural, =0 {Found no photographs on the pages.} one {Found # photograph on the pages} other {Found # photographs on the pages}}{found, plural, =0 {} other {, and brought {kept} into your library. {described, plural, =0 {None came with a description, so none is on a page yet.} one {# came with a description and can be on a page.} other {# came with a description and can be on a page.}}}}",
+      "draft": "{pages, plural, one {Wrote # page as a draft} other {Wrote # pages as drafts}}{services, plural, =0 {} one {, and put # service on your list} other {, and put # services on your list}}. Nothing is public yet.",
+      "failed": "Stopped: something of ours broke.",
+      "descriptions": "{asked, plural, one {Drafted a description for {drafted} of # photograph that came without one.} other {Drafted a description for {drafted} of # photographs that came without one.}} They are suggestions in your library: none is used until you take it or write your own.",
+      "descriptionsStopped": "Drafted a description for {drafted} of {asked} photographs, then stopped: what onboarding may spend is used up. Describe the others in your library yourself."
+    },
+    "noRating": {
+      "not_looked_up": "Google rating: not looked up, so none is shown.",
+      "not_found": "Google rating: Google names no business with this website, so none is shown."
+    },
+    "copy": {
+      "written": "Wrote the opening words anew, from the facts on your pages only.",
+      "invented": "A new wording claimed something your pages do not say, so all of it was thrown away. The draft uses your own sentences.",
+      "refused": "No new wording was written. The draft uses your own sentences.",
+      "over_budget": "The budget is used up, so no new wording was written. The draft uses your own sentences."
+    }
+  },
+  "refusals": {
+    "heading": "No draft was written",
+    "what": {
+      "not_public": "This address is not on the public internet.",
+      "unreachable": "The website did not answer.",
+      "turned_away": "The website answered, and turned our reader away.",
+      "robots": "The website asks robots not to read it, and our reader keeps to that.",
+      "not_a_website": "What answered at this address is not a web page.",
+      "script_built": "The pages are put together by scripts in the browser, and our reader does not run scripts.",
+      "too_little": "The pages could be read, and there is too little text on them to build from.",
+      "over_budget": "The budget for reading this studio’s website is used up."
+    },
+    "next": {
+      "not_public": "Only a website that anybody can open is read. Please check the address.",
+      "unreachable": "Either the name does not exist, nothing listens there, or it took too long. Please check the address, or try again later.",
+      "turned_away": "It answered “not you”: a sign-in, a block, or a check for robots. Our reader says honestly what it is and does not pretend to be a browser, so this site cannot be read.",
+      "robots": "Its robots.txt closes the site to readers like ours. If it is your site, you can allow our reader there and try again.",
+      "not_a_website": "It may be a file to download or a picture. Please give the address of the homepage.",
+      "script_built": "Without the scripts there is almost no text to read. This site cannot be brought over by reading it.",
+      "too_little": "A draft needs at least a few sentences about what the studio offers. Nothing was invented to fill the gap.",
+      "over_budget": "Nothing more can be read for this studio. What was drafted before stays as it is."
+    }
+  },
+  "failed": {
+    "heading": "Something of ours broke",
+    "body": "The reading stopped part of the way through and no draft was written. Your website and your pages here are unchanged. You can try again."
+  },
+  "result": {
+    "heading": "Your draft",
+    "intro": "This is what was written from {address}. It is a draft: visitors see none of it.",
+    "introLive": "This is what was written from {address}. It has been published.",
+    "pagesRead": "Pages read",
+    "services": "Services found",
+    "prices": "Stated prices taken over",
+    "pictures": "Photographs on the draft pages",
+    "leftOut": "Left out, because your pages do not state it",
+    "rating": "Google rating",
+    "ratingValue": "{value} stars from {count, plural, one {# review} other {# reviews}}",
+    "noRating": "none shown",
+    "pages": "Pages written",
+    "noPrices": "A service whose price your site does not state has no price in the draft. None was guessed.",
+    "noPictures": "No photograph is on the draft yet. A photograph goes on a page only with words that say what it shows, and your site gave none of them such words.",
+    "toPhotographs": "Describe your photographs",
+    "preview": {
+      "make": "Make a preview link",
+      "open": "Open the preview",
+      "note": "Anybody who has this link sees the drafts on your studio’s address until {day}. A new link ends this one.",
+      "ownerOrTeam": "Only an owner or a team member can make a preview link."
+    },
+    "publish": {
+      "button": "Publish the site",
+      "ownerOnly": "Only an owner of the studio can publish the site.",
+      "title": "Publish the whole site?",
+      "description": "Every visitor sees these pages at once. Nothing has been published yet.",
+      "site": "Website",
+      "count": "Pages",
+      "addresses": "Addresses",
+      "approve": "Approve & publish",
+      "done": "{pages, plural, one {# page is live.} other {# pages are live.}}"
+    },
+    "live": "Everything in this draft is live.",
+    "view": "View website",
+    "toServices": "Look through your services and prices"
+  }
+}

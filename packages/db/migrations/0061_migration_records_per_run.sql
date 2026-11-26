@@ -1,0 +1,2 @@
+ALTER TABLE "migration_records" DROP CONSTRAINT "migration_records_once";--> statement-breakpoint
+ALTER TABLE "migration_records" ADD CONSTRAINT "migration_records_once_per_run" UNIQUE("studio_id","run_id","source_table","source_id");

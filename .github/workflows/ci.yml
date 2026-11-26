@@ -1,0 +1,68 @@
+name: CI
+
+# The gate (non-negotiable 3): every push runs the same `pnpm verify` a developer runs locally.
+on:
+  push:
+  workflow_dispatch:
+
+# One run per branch. A newer push cancels the older run.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  TURBO_TELEMETRY_DISABLED: '1'
+  NEXT_TELEMETRY_DISABLED: '1'
+  COREPACK_ENABLE_DOWNLOAD_PROMPT: '0'
+  # The mail catcher the smoke suite sends to (ADR 0016). Pinned to a release and its checksum.
+  MAILPIT_VERSION: '1.33.0'
+  MAILPIT_SHA256: d0ec50080cbf3e7c1fa2cda2ee68125d7894175811084b1f8f47c6cfc6f487c8
+
+jobs:
+  verify:
+    name: pnpm verify
+    runs-on: ubuntu-24.04
+    # The whole suite took 26 minutes here by Phase 19, and main's run after it was cut off at 30;
+    # Phase 20 adds two moves of a studio. A limit is there to stop a stuck run, not a full one.
+    timeout-minutes: 45
+    steps:
+      # Actions are pinned to a commit, not a tag: a tag can be moved.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .node-version
+
+      - name: Enable pnpm through Corepack
+        run: |
+          npm install --global corepack@0.36.0
+          corepack enable
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Install Mailpit
+        run: |
+          curl --fail --silent --show-error --location --output mailpit.tar.gz             "https://github.com/axllent/mailpit/releases/download/v${MAILPIT_VERSION}/mailpit-linux-amd64.tar.gz"
+          echo "${MAILPIT_SHA256}  mailpit.tar.gz" | sha256sum --check
+          mkdir -p "${RUNNER_TEMP}/mailpit"
+          tar -xzf mailpit.tar.gz -C "${RUNNER_TEMP}/mailpit" mailpit
+          rm mailpit.tar.gz
+          echo "MAILPIT_BIN=${RUNNER_TEMP}/mailpit/mailpit" >> "${GITHUB_ENV}"
+
+      - name: Lint, typecheck, unit, integration, build and smoke
+        run: pnpm verify
+
+      - name: Upload the smoke report and screenshots
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: smoke-${{ github.sha }}
+          path: |
+            tests/smoke/playwright-report/
+            tests/smoke/test-results/
+          retention-days: 14
+          if-no-files-found: ignore

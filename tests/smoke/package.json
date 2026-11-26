@@ -1,0 +1,28 @@
+{
+  "name": "@studio/smoke",
+  "version": "0.0.0",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "smoke": "playwright test",
+    "smoke:headed": "playwright test --config playwright.headed.config.ts",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@playwright/test": "^1.65.0",
+    "@studio/config": "workspace:*",
+    "@studio/core": "workspace:*",
+    "@studio/db": "workspace:*",
+    "@studio/jobs": "workspace:*",
+    "@studio/storage": "workspace:*",
+    "@types/node": "^26.6.6",
+    "chrome-launcher": "^1.2.3",
+    "lighthouse": "^13.6.0",
+    "sharp": "^0.35.5",
+    "unpdf": "^2.2.1"
+  }
+}

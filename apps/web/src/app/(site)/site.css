@@ -1,0 +1,9 @@
+/*
+ * The stylesheet of studios' public sites. It is separate from the admin's:
+ * a public page loads only this, and only the classes its blocks use.
+ * `source(none)` stops Tailwind from also collecting the admin's classes.
+ */
+@import 'tailwindcss' source(none);
+@import '@studio/site-blocks/styles.css';
+
+@source '../../../../../packages/site-blocks/src';

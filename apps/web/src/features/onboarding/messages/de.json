@@ -1,0 +1,108 @@
+{
+  "title": "Website übernehmen",
+  "heading": "Website übernehmen",
+  "intro": "Gib die Adresse der Website an, die {studio} jetzt hat. Die Website wird einmal gelesen, so wie ein Besucher sie liest, und aus dem, was dort steht, entsteht ein Entwurf der neuen Website.",
+  "address": {
+    "heading": "Deine jetzige Website",
+    "promise": "Gelesen werden höchstens {pages} Seiten, und keine, die die Website für Robots sperrt. Im Entwurf stehen deine Leistungen, nur die Preise, die deine Website nennt, deine eigenen Sätze und deine Fotos. Öffentlich wird nichts, bevor du es freigibst.",
+    "label": "Adresse deiner Website",
+    "hint": "Zum Beispiel www.dein-studio.de",
+    "submit": "Meine Website lesen",
+    "attempts": "{used} von {max} Versuchen verbraucht.",
+    "usedUp": "Alle {max} Versuche sind verbraucht. Für dieses Studio kann keine weitere Website gelesen werden.",
+    "noBudget": "Das Budget für das Lesen der Website dieses Studios ist aufgebraucht. Es kann nichts mehr gelesen werden.",
+    "ownerOrTeam": "Nur Inhaber:innen und Teammitglieder des Studios können eine Website lesen lassen."
+  },
+  "feed": {
+    "heading": "Fortschritt",
+    "label": "Was bisher geschehen ist",
+    "source": "Website: {address}",
+    "working": "In Arbeit. Diese Seite sieht alle zwei Sekunden nach; du kannst sie verlassen und später wiederkommen.",
+    "lines": {
+      "reading": "{host} wird geöffnet.",
+      "read": "{pages, plural, one {# Seite gelesen} other {# Seiten gelesen}}{skipped, plural, =0 {} one {, # nicht gelesen: Die Website sperrt sie für Robots, oder sie ließ sich nicht laden} other {, # nicht gelesen: Die Website sperrt sie für Robots, oder sie ließen sich nicht laden}}.{scripted, plural, =0 {} one { Auf # Seite füllt erst ein Skript im Browser einen Teil des Inhalts. Unser Leser führt keine Skripte aus und konnte nicht lesen, was dort steht.} other { Auf # Seiten füllt erst ein Skript im Browser einen Teil des Inhalts. Unser Leser führt keine Skripte aus und konnte nicht lesen, was dort steht.}}{reviews, plural, =0 {} other { Die Bewertungen deiner Kunden wurden weggelassen: Es sind ihre Worte, nicht die des Studios.}}",
+      "services": "{total, plural, =0 {Auf den Seiten ist keine Leistung genannt.} one {# Leistung gefunden: {names}. {priced, plural, =0 {Die Website nennt dafür keinen Preis.} other {Die Website nennt dafür einen Preis.}}} other {# Leistungen gefunden: {names}{more, plural, =0 {} other { und # weitere}}.{priced, plural, =0 {Die Website nennt für keine davon einen Preis.} one {Die Website nennt für # davon einen Preis.} other {Die Website nennt für # davon einen Preis.}}}}",
+      "leftOut": "Nicht übernommen, weil es auf deinen Seiten so nicht steht: {services, plural, one {# Leistung} other {# Leistungen}}, {prices, plural, one {# Preis} other {# Preise}}, {details, plural, one {# weitere Angabe} other {# weitere Angaben}}.",
+      "rating": "Google zeigt für diese Website {value} Sterne aus {count, plural, one {# Bewertung} other {# Bewertungen}}.",
+      "pictures": "{found, plural, =0 {Auf den Seiten wurden keine Fotos gefunden.} one {# Foto auf den Seiten gefunden} other {# Fotos auf den Seiten gefunden}}{found, plural, =0 {} other {, {kept} in deine Bibliothek geholt. {described, plural, =0 {Keines hatte eine Beschreibung, deshalb steht noch keines auf einer Seite.} one {# hatte eine Beschreibung und kann auf einer Seite stehen.} other {# hatten eine Beschreibung und können auf einer Seite stehen.}}}}",
+      "draft": "{pages, plural, one {# Seite als Entwurf geschrieben} other {# Seiten als Entwürfe geschrieben}}{services, plural, =0 {} one {, # Leistung in deine Liste eingetragen} other {, # Leistungen in deine Liste eingetragen}}. Öffentlich ist noch nichts.",
+      "failed": "Abgebrochen: Bei uns ist etwas kaputtgegangen.",
+      "descriptions": "{asked, plural, one {Für {drafted} von # Foto ohne Beschreibung wurde eine Beschreibung vorgeschlagen.} other {Für {drafted} von # Fotos ohne Beschreibung wurde eine Beschreibung vorgeschlagen.}} Die Vorschläge stehen in deiner Bibliothek: keiner wird verwendet, bevor du ihn übernimmst oder eine eigene schreibst.",
+      "descriptionsStopped": "Für {drafted} von {asked} Fotos wurde eine Beschreibung vorgeschlagen, dann wurde aufgehört: Was das Onboarding ausgeben darf, ist aufgebraucht. Beschreibe die übrigen selbst in deiner Bibliothek."
+    },
+    "noRating": {
+      "not_looked_up": "Google-Bewertung: nicht nachgesehen, deshalb wird keine gezeigt.",
+      "not_found": "Google-Bewertung: Google kennt kein Unternehmen mit dieser Website, deshalb wird keine gezeigt."
+    },
+    "copy": {
+      "written": "Die einleitenden Worte wurden neu geschrieben, nur aus den Angaben auf deinen Seiten.",
+      "invented": "Ein neuer Text behauptete etwas, das auf deinen Seiten nicht steht. Er wurde ganz verworfen, der Entwurf verwendet deine eigenen Sätze.",
+      "refused": "Es wurde kein neuer Text geschrieben. Der Entwurf verwendet deine eigenen Sätze.",
+      "over_budget": "Das Budget ist aufgebraucht, deshalb wurde kein neuer Text geschrieben. Der Entwurf verwendet deine eigenen Sätze."
+    }
+  },
+  "refusals": {
+    "heading": "Es wurde kein Entwurf geschrieben",
+    "what": {
+      "not_public": "Diese Adresse liegt nicht im öffentlichen Internet.",
+      "unreachable": "Die Website hat nicht geantwortet.",
+      "turned_away": "Die Website hat geantwortet und unseren Leser abgewiesen.",
+      "robots": "Die Website bittet Robots, sie nicht zu lesen, und unser Leser hält sich daran.",
+      "not_a_website": "Unter dieser Adresse antwortet keine Webseite.",
+      "script_built": "Die Seiten werden erst im Browser von Skripten zusammengesetzt, und unser Leser führt keine Skripte aus.",
+      "too_little": "Die Seiten ließen sich lesen, aber es steht zu wenig Text darauf, um daraus etwas zu bauen.",
+      "over_budget": "Das Budget für das Lesen der Website dieses Studios ist aufgebraucht."
+    },
+    "next": {
+      "not_public": "Gelesen wird nur eine Website, die jeder öffnen kann. Bitte prüfe die Adresse.",
+      "unreachable": "Entweder gibt es den Namen nicht, dort antwortet nichts, oder es hat zu lange gedauert. Bitte prüfe die Adresse oder versuche es später noch einmal.",
+      "turned_away": "Die Antwort war „du nicht“: eine Anmeldung, eine Sperre oder eine Prüfung auf Robots. Unser Leser sagt ehrlich, was er ist, und gibt sich nicht als Browser aus. Diese Website kann deshalb nicht gelesen werden.",
+      "robots": "Die Datei robots.txt sperrt die Website für Leser wie unseren. Wenn es deine Website ist, kannst du unseren Leser dort erlauben und es noch einmal versuchen.",
+      "not_a_website": "Vielleicht ist es eine Datei zum Herunterladen oder ein Bild. Bitte gib die Adresse der Startseite an.",
+      "script_built": "Ohne die Skripte steht dort fast kein Text. Diese Website lässt sich durch Lesen nicht übernehmen.",
+      "too_little": "Ein Entwurf braucht wenigstens ein paar Sätze darüber, was das Studio anbietet. Es wurde nichts erfunden, um die Lücke zu füllen.",
+      "over_budget": "Für dieses Studio kann nichts mehr gelesen werden. Was schon als Entwurf geschrieben wurde, bleibt, wie es ist."
+    }
+  },
+  "failed": {
+    "heading": "Bei uns ist etwas kaputtgegangen",
+    "body": "Das Lesen ist mittendrin abgebrochen, und es wurde kein Entwurf geschrieben. Deine Website und deine Seiten hier sind unverändert. Du kannst es noch einmal versuchen."
+  },
+  "result": {
+    "heading": "Dein Entwurf",
+    "intro": "Das wurde aus {address} geschrieben. Es ist ein Entwurf: Besucher sehen nichts davon.",
+    "introLive": "Das wurde aus {address} geschrieben. Es ist veröffentlicht.",
+    "pagesRead": "Gelesene Seiten",
+    "services": "Gefundene Leistungen",
+    "prices": "Übernommene genannte Preise",
+    "pictures": "Fotos auf den Entwurfsseiten",
+    "leftOut": "Weggelassen, weil es auf deinen Seiten so nicht steht",
+    "rating": "Google-Bewertung",
+    "ratingValue": "{value} Sterne aus {count, plural, one {# Bewertung} other {# Bewertungen}}",
+    "noRating": "keine gezeigt",
+    "pages": "Geschriebene Seiten",
+    "noPrices": "Eine Leistung, deren Preis deine Website nicht nennt, hat im Entwurf keinen Preis. Es wurde keiner geschätzt.",
+    "noPictures": "Auf dem Entwurf steht noch kein Foto. Ein Foto kommt nur mit Worten auf eine Seite, die sagen, was es zeigt, und deine Website gab keinem solche Worte mit.",
+    "toPhotographs": "Fotos beschreiben",
+    "preview": {
+      "make": "Vorschau-Link erstellen",
+      "open": "Vorschau öffnen",
+      "note": "Wer diesen Link hat, sieht die Entwürfe bis {day} unter der Adresse deines Studios. Ein neuer Link beendet diesen.",
+      "ownerOrTeam": "Nur Inhaber:innen und Teammitglieder können einen Vorschau-Link erstellen."
+    },
+    "publish": {
+      "button": "Website veröffentlichen",
+      "ownerOnly": "Nur Inhaber:innen des Studios können die Website veröffentlichen.",
+      "title": "Die ganze Website veröffentlichen?",
+      "description": "Alle Besucher sehen diese Seiten sofort. Bisher wurde nichts veröffentlicht.",
+      "site": "Website",
+      "count": "Seiten",
+      "addresses": "Adressen",
+      "approve": "Freigeben & veröffentlichen",
+      "done": "{pages, plural, one {# Seite ist live.} other {# Seiten sind live.}}"
+    },
+    "live": "Alles aus diesem Entwurf ist live.",
+    "view": "Website ansehen",
+    "toServices": "Sieh deine Leistungen und Preise durch"
+  }
+}

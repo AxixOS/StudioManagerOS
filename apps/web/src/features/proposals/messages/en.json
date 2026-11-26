@@ -1,0 +1,40 @@
+{
+  "page": {
+    "title": "Waiting for approval",
+    "heading": "Waiting for approval",
+    "intro": "Everything that sends, charges, deletes, publishes or issues waits here until a person approves it, wherever it was asked for: here in the app, by the assistant, or by an AI client connected to the studio.",
+    "none": "Nothing is waiting.",
+    "notYours": "Waits for the owner."
+  },
+  "from": {
+    "doors": {
+      "ui": "In the app",
+      "assistant": "By the assistant",
+      "mcp-studio": "By a connected AI client",
+      "system": "By the studio’s jobs"
+    },
+    "asked": "Asked for {at}",
+    "until": "Valid until {at}"
+  },
+  "calls": {
+    "heading": "Calls from AI clients",
+    "intro": "The newest calls to the studio’s two MCP servers, and what came of them.",
+    "none": "No calls yet.",
+    "server": "Server",
+    "tool": "Tool",
+    "outcome": "Outcome",
+    "at": "When",
+    "servers": {
+      "studio": "Studio",
+      "public": "Public"
+    },
+    "outcomes": {
+      "done": "Done",
+      "proposed": "Proposed",
+      "refused": "Refused",
+      "failed": "Failed",
+      "limited": "Over the limit",
+      "open": "Running"
+    }
+  }
+}

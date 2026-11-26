@@ -1,0 +1,180 @@
+{
+  "magicLink": {
+    "subject": "Sign in to {product}",
+    "preview": "Your sign-in link for {product}",
+    "heading": "Sign in to {product}",
+    "body": "Use the button below to sign in. The link works once and expires in {minutes} minutes.",
+    "button": "Sign in",
+    "fallback": "Or paste this address into your browser:",
+    "ignore": "If you didn't ask for this, you can ignore this email. Nobody can sign in without the link."
+  },
+  "invitation": {
+    "subject": "You're invited to {studio} on {product}",
+    "preview": "Join {studio} on {product}",
+    "heading": "Join {studio}",
+    "body": "{hasInviter, select, true {{inviter} invited you} other {You are invited}} to work with {studio} on {product} as {role, select, owner {an owner} staff {a team member} other {an assistant}}.",
+    "steps": "Open the invitation, sign in with this address ({email}) and accept it.",
+    "button": "View invitation",
+    "fallback": "Or paste this address into your browser:",
+    "expires": "The invitation is valid until {date}.",
+    "ignore": "If you don't know {studio}, you can ignore this email."
+  },
+  "lead": {
+    "subject": "New enquiry from {name}",
+    "preview": "{name} wrote to {studio}",
+    "heading": "New enquiry",
+    "body": "{name} wrote to {studio} {form, select, waiting {to join the waiting list} manual {} assistant {through an AI assistant, asking for a time} other {through the contact form}}{hasPage, select, true { on the page {page}} other {}}, on {date}.",
+    "button": "Open the enquiry",
+    "fallback": "Or paste this address into your browser:",
+    "privacy": "What they wrote is in the studio, not in this email."
+  },
+  "booking": {
+    "where": "Where: {where}",
+    "until": "You can change or cancel it yourself until {until}. After that, please get in touch with {studio}.",
+    "change": "To change it, use the link in your confirmation, until {until}.",
+    "tooLate": "To change or cancel it now, please get in touch with {studio}.",
+    "fallback": "Or paste this address into your browser:"
+  },
+  "bookingConfirmed": {
+    "subject": "Booked: {type} on {when}",
+    "preview": "Your booking with {studio}",
+    "heading": "Your booking is confirmed",
+    "body": "{type} with {studio}, on {when}.",
+    "button": "Change or cancel"
+  },
+  "bookingReminder": {
+    "subject": "Tomorrow: {type} with {studio}",
+    "preview": "See you tomorrow",
+    "heading": "See you tomorrow",
+    "body": "{type} with {studio}, on {when}.",
+    "button": "Change or cancel"
+  },
+  "bookingMoved": {
+    "subject": "Moved: {type} to {when}",
+    "preview": "Your booking with {studio} has moved",
+    "heading": "Your booking has moved",
+    "body": "{type} with {studio} is now on {when}.",
+    "button": "Change or cancel"
+  },
+  "bookingCancelled": {
+    "subject": "Cancelled: {type} on {when}",
+    "preview": "Your booking with {studio} is cancelled",
+    "heading": "Your booking is cancelled",
+    "body": "{type} with {studio}, on {when}, is cancelled.",
+    "button": "Book again"
+  },
+  "bookingOwner": {
+    "subject": "New booking: {client}, {type}",
+    "preview": "{client} booked {type}",
+    "heading": "New booking",
+    "body": "{client} booked {type} for {when}.",
+    "button": "Open the calendar"
+  },
+  "invoiceReminder": {
+    "subject": "Reminder: invoice {number} from {studio} is due on {due}",
+    "subjectOverdue": "Overdue: invoice {number} from {studio}",
+    "preview": "{balance} still open on invoice {number}",
+    "heading": "A reminder about invoice {number}",
+    "body": "Invoice {number} from {studio} is due on {due}. {balance} is still open.",
+    "bodyOverdue": "Invoice {number} from {studio} was due on {due}. {balance} is still open.",
+    "payTo": "It can be paid to:",
+    "reference": "Reference: {number}",
+    "paidAlready": "If it has been paid in the meantime, this email can be ignored."
+  },
+  "invoiceSent": {
+    "subject": "Invoice {number} from {studio}",
+    "preview": "{balance} to pay on invoice {number}",
+    "heading": "Invoice {number}",
+    "body": "Hello {client}, here is invoice {number} from {studio}, for {total}.",
+    "open": "{balance} is still open.",
+    "openUntil": "{balance} is still open, due on {due}.",
+    "button": "Read and pay the invoice",
+    "fallback": "Or paste this address into your browser:"
+  },
+  "paymentReceipt": {
+    "subject": "Payment received: invoice {number}",
+    "preview": "{amount} received for invoice {number}",
+    "heading": "Thank you for your payment",
+    "body": "{studio} received {amount} by card on {day}, for invoice {number}.",
+    "settled": "Nothing more is open on this invoice.",
+    "stillOpen": "{balance} is still open on this invoice."
+  },
+  "voucherBuyer": {
+    "subject": "Your voucher from {studio}",
+    "preview": "{product}: your voucher is attached",
+    "heading": "Your voucher",
+    "body": "Thank you, {buyer}. Your voucher from {studio} for {product} is attached as a PDF, ready to print or pass on.",
+    "code": "Its code:",
+    "closing": "Bring the code when you book, or quote it in your enquiry."
+  },
+  "voucherGift": {
+    "subject": "A voucher for you from {buyer}",
+    "preview": "{buyer} gives you a voucher from {studio}",
+    "heading": "A voucher for you",
+    "body": "{buyer} gives you a voucher from {studio}: {product}. It is attached as a PDF.",
+    "code": "Its code:",
+    "closing": "Bring the code when you book, or quote it in your enquiry."
+  },
+  "voucherPlanned": {
+    "subject": "Your gift voucher from {studio} is on its way",
+    "preview": "{recipient} gets it on {day}",
+    "heading": "Your gift is ready",
+    "body": "Thank you, {buyer}. {recipient} gets the voucher for {product} from {studio} by email on {day}, with its PDF.",
+    "code": "Its code:",
+    "closing": "You will find this payment in your card statement as a payment to {studio}."
+  },
+  "portalLink": {
+    "askedSubject": "Your sign-in link for {studio}",
+    "askedPreview": "Sign in to see what {studio} has for you",
+    "askedHeading": "Sign in to {studio}",
+    "askedBody": "Use the button below to see your galleries, invoices and bookings with {studio}.",
+    "askedButton": "Sign in",
+    "gallerySubject": "Your photographs from {studio}: {gallery}",
+    "galleryPreview": "{gallery} is ready to see",
+    "galleryHeading": "{gallery}",
+    "galleryBody": "{studio} has put your photographs online for you.{hasDay, select, true { You can see them until {day}.} other {}}",
+    "galleryButton": "Open the gallery",
+    "reminderSubject": "{gallery} closes on {day}",
+    "reminderPreview": "Your photographs from {studio} are online until {day}",
+    "reminderHeading": "{gallery} closes soon",
+    "reminderBody": "Your photographs from {studio} can be seen and downloaded until {day}. After that the gallery closes.",
+    "reminderButton": "Open the gallery",
+    "contractSubject": "{studio} sends you a contract to sign: {title}",
+    "contractPreview": "Read and sign {title} until {day}",
+    "contractHeading": "{title}",
+    "contractBody": "{studio} has sent you a contract to read and sign. You can sign it until {day}.",
+    "contractButton": "Read and sign",
+    "questionnaireSubject": "A few questions from {studio}: {title}",
+    "questionnairePreview": "Answer {title} until {day}",
+    "questionnaireHeading": "{title}",
+    "questionnaireBody": "{studio} would like to know a few things before your session. You can answer until {day}.",
+    "questionnaireButton": "Answer the questions",
+    "questionnaireReminderSubject": "{title}: open until {day}",
+    "questionnaireReminderPreview": "{studio} is still waiting for your answers",
+    "questionnaireReminderHeading": "{title} closes soon",
+    "questionnaireReminderBody": "{studio} is still waiting for your answers. You can answer until {day}.",
+    "questionnaireReminderButton": "Answer the questions",
+    "fallback": "Or paste this address into your browser:",
+    "once": "The link works once, for {unit, select, minutes {{minutes} minutes} other {{days} days}}. Afterwards you can ask for a new one on the sign-in page.",
+    "ignore": "If you didn't ask for this, you can ignore this email. Nobody can sign in without the link."
+  },
+  "selection": {
+    "subject": "{count, plural, one {# photograph} other {# photographs}} chosen from {gallery}",
+    "preview": "{who} sent their selection",
+    "heading": "A selection from {gallery}",
+    "body": "{who} chose {count, plural, one {# photograph} other {# photographs}} from {gallery} and sent the selection to {studio}.",
+    "button": "Open the gallery",
+    "fallback": "Or paste this address into your browser:"
+  },
+  "contractExecuted": {
+    "subject": "Your signed contract: {title}",
+    "preview": "{title}, signed by you and {studio}",
+    "heading": "{title} is signed",
+    "body": "Hello {client}, you and {studio} have both signed {title}. The signed contract is attached as a PDF, with the record of who signed it and when.",
+    "hash": "The SHA-256 of what was signed: {hash}"
+  },
+  "studioMessage": {
+    "why": "You get this email as a client of {studio}.",
+    "unsubscribe": "Unsubscribe from these emails"
+  }
+}

@@ -1,0 +1,24 @@
+# The self-hosted stack's front door (ADR 0065): HTTPS for the admin, the files and
+# the studios' sites, with certificates from Let's Encrypt. The hosts come from `.env`.
+{
+	email {$ACME_EMAIL}
+	admin off
+}
+
+{$APP_HOST} {
+	# Stripe, the print lab and inbound mail call the jobs app here.
+	handle /webhooks/* {
+		reverse_proxy jobs:3010
+	}
+	handle {
+		reverse_proxy web:3000
+	}
+}
+
+{$FILES_HOST} {
+	reverse_proxy store:25439
+}
+
+{$SITE_HOSTS} {
+	reverse_proxy web:3000
+}

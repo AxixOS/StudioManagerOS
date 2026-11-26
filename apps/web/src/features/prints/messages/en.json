@@ -1,0 +1,78 @@
+{
+  "page": {
+    "title": "Prints",
+    "heading": "Prints",
+    "intro": "Clients order prints of gallery photographs in the studio’s portal and pay first; the studio’s own WHCC account prints and ships them to the client in the United States. Prices are the studio’s own.",
+    "notUsd": "WHCC prints in the United States and is paid in dollars. This studio works in {currency}, so it cannot sell prints until a lab in its own currency is added."
+  },
+  "connect": {
+    "heading": "WHCC account",
+    "none": "No WHCC account is connected yet.",
+    "connecting": "Connecting: the key is being checked and the catalogue read.",
+    "connected": "Connected. The catalogue is read and the lab tells the studio where each order is.",
+    "refused": "WHCC did not accept this key. Check it in WHCC’s Connected Accounts and enter it again.",
+    "unreachable": "WHCC could not be reached. Try connecting again in a moment.",
+    "key": "API key",
+    "keyHint": "From WHCC’s Connected Accounts. It is kept sealed and never shown again.",
+    "connect": "Connect",
+    "again": "Connect with a new key",
+    "saved": "The key is kept; the account is being connected."
+  },
+  "add": {
+    "noCatalogue": "Once the WHCC account is connected, its catalogue appears here.",
+    "product": "Print and size",
+    "name": "Name clients see",
+    "price": "Price in USD",
+    "add": "Sell this print",
+    "saved": "The print is on sale."
+  },
+  "list": {
+    "heading": "Prints on sale",
+    "none": "No prints on sale yet.",
+    "lab": "WHCC charges {price}; double would be {suggested}",
+    "offSale": "not on sale",
+    "price": "Price in USD",
+    "save": "Save",
+    "saved": "The price is saved.",
+    "remove": "Remove",
+    "removeNamed": "Remove {name}",
+    "removed": "{name} is no longer on sale."
+  },
+  "terms": {
+    "heading": "Shipping and tax",
+    "shipping": "Shipping per order, in USD",
+    "tax": "Sales tax on prints, in %",
+    "taxHint": "0 for none. Added on the prints and the shipping, and shown before paying.",
+    "returnAddress": "Return address on the label (optional, US only)",
+    "name": "Name",
+    "addr1": "Street and number",
+    "addr2": "Suite (optional)",
+    "city": "City",
+    "state": "State",
+    "zip": "ZIP code",
+    "save": "Save",
+    "saved": "The terms are saved."
+  },
+  "orders": {
+    "heading": "Print orders",
+    "none": "No print orders yet.",
+    "tracking": "Track: {carrier} {number}",
+    "retry": "Place again",
+    "retryTitle": "Place this order again?",
+    "retryText": "The same order goes to WHCC again, under the same key, so it can never be placed twice. WHCC charges the studio’s card for it.",
+    "print": "Print",
+    "retryApprove": "Place again",
+    "retried": "The order is on its way to WHCC again."
+  },
+  "status": {
+    "awaiting_payment": "waiting for payment",
+    "paid": "paid, going to the lab",
+    "placing": "going to the lab",
+    "placed": "at the lab",
+    "accepted": "being printed",
+    "rejected": "refused by the lab",
+    "shipped": "shipped",
+    "cancelled": "cancelled",
+    "failed": "could not be placed"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "path": "/preise",
+  "locale": "de",
+  "title": "Preise",
+  "seoTitle": "Preise – Lichtwerk Fotostudio",
+  "seoDescription": null,
+  "navOrder": 2,
+  "blocks": [
+    {
+      "type": "hero",
+      "id": "hero",
+      "heading": "Preise",
+      "text": "Alle Preise in Euro, inklusive Umsatzsteuer.",
+      "actions": []
+    },
+    {
+      "type": "rich-text",
+      "id": "text-1",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Familienshooting: 290 €"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Neugeborenen-Shooting ab 340,00 €"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Business-Porträt für Teams ab 1.890 Euro"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Zu jedem Shooting gibt es eine Gutschrift über 30 € auf die Bestellung von Abzügen."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Seit 2014 haben wir mehr als 1.400 Familien fotografiert."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "problems": [],
+  "words": 44
+}

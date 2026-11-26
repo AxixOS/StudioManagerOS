@@ -1,0 +1,323 @@
+{
+  "chrome": {
+    "skipToContent": "Zum Inhalt springen",
+    "menu": "Menü",
+    "languages": "Sprachen",
+    "breadcrumbs": "Navigationspfad",
+    "rights": "© {year} {name}",
+    "legal": "Rechtliches"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "heading": "Diese Seite gibt es nicht",
+    "body": "Vielleicht ist die Adresse falsch geschrieben, oder die Seite ist umgezogen.",
+    "home": "Zur Startseite"
+  },
+  "prices": {
+    "service": "Leistung",
+    "price": "Preis",
+    "from": "ab {price}",
+    "onRequest": "Preis auf Anfrage"
+  },
+  "reviews": {
+    "rating": "{rating} von 5 Sternen",
+    "google": "Google-Bewertung",
+    "direct": "Direkt an das Studio"
+  },
+  "video": {
+    "play": "Video abspielen: {title}",
+    "notice": "Beim Abspielen wird das Video von {provider} geladen."
+  },
+  "post": {
+    "published": "Veröffentlicht am {date}"
+  },
+  "posts": {
+    "none": "Noch keine Beiträge."
+  },
+  "consent": {
+    "label": "Cookie-Hinweis",
+    "text": "Diese Website möchte mit Google Analytics messen, wie sie genutzt wird. Dabei werden Cookies gesetzt und Daten an Google übermittelt. Ohne Zustimmung wird nichts gemessen.",
+    "more": "Mehr in der Datenschutzerklärung",
+    "accept": "Zustimmen",
+    "decline": "Ablehnen",
+    "settings": "Cookie-Einstellungen"
+  },
+  "form": {
+    "name": "Name",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "company": "Firma",
+    "preferredDate": "Wunschtermin",
+    "message": "Nachricht",
+    "note": "Anmerkungen",
+    "optional": "(optional)",
+    "send": "Senden",
+    "sendWaiting": "Auf die Warteliste",
+    "hidden": "Dieses Feld leer lassen",
+    "problems": {
+      "heading": "Einige Angaben brauchen noch einen Blick.",
+      "name_missing": "Ein Name fehlt.",
+      "name_too_long": "Dieser Name ist zu lang.",
+      "email_invalid": "Das sieht nicht nach einer E-Mail-Adresse aus.",
+      "phone_too_long": "Diese Nummer ist zu lang.",
+      "company_too_long": "Dieser Name ist zu lang.",
+      "message_too_long": "Diese Nachricht ist zu lang.",
+      "date_invalid": "Das ist kein Datum."
+    }
+  },
+  "booking": {
+    "nothing": "Online ist derzeit nichts buchbar.",
+    "what": "Angebote",
+    "when": "Tage mit freien Zeiten",
+    "time": "Freie Zeiten",
+    "noDays": "In den nächsten Wochen ist kein Tag frei.",
+    "noTimes": "An diesem Tag ist keine Zeit mehr frei.",
+    "taken": "Diese Zeit wurde eben anderweitig gebucht. Die freien Zeiten stehen wieder da.",
+    "minutes": "{minutes} Minuten",
+    "terms": "Mit der Buchung gelten die",
+    "termsLink": "AGB",
+    "book": "Buchen"
+  },
+  "manage": {
+    "title": "Deine Buchung",
+    "heading": "Buchung",
+    "what": "Was",
+    "when": "Wann",
+    "where": "Wo",
+    "isCancelled": "Abgesagt.",
+    "until": "Verschieben oder absagen geht hier bis {until}.",
+    "tooLate": "Diese Buchung lässt sich hier nicht mehr ändern. Das Studio hilft weiter.",
+    "move": "Auf eine andere Zeit verschieben",
+    "moveButton": "Verschieben",
+    "cancel": "Buchung absagen",
+    "ask": "Diese Buchung absagen? Die Zeit wird für andere frei.",
+    "confirmCancel": "Ja, absagen",
+    "keep": "Behalten",
+    "cancelledNow": "Die Buchung ist abgesagt. Eine Bestätigung kommt per E-Mail.",
+    "movedNow": "Die Buchung ist verschoben. Eine Bestätigung kommt per E-Mail.",
+    "notFound": "Dieser Link öffnet keine Buchung. Vielleicht ist er vertippt, oder ein neuerer hat ihn ersetzt."
+  },
+  "invoice": {
+    "title": "Rechnung",
+    "heading": "Rechnung {number}",
+    "open": "Noch offen: {balance}",
+    "pay": "{balance} mit Karte bezahlen",
+    "otherwise": "Diese Rechnung kann per Überweisung bezahlt werden, wie unten angegeben.",
+    "preparing": "Die Zahlungsseite wird vorbereitet. Das dauert einen Moment.",
+    "confirming": "Die Zahlung wird bestätigt. Diese Seite aktualisiert sich selbst.",
+    "paid": "Bezahlt. Auf dieser Rechnung ist nichts mehr offen.",
+    "failed": "Die Zahlungsseite konnte nicht geöffnet werden. In einem Moment kann es noch einmal versucht werden.",
+    "back": "Zurück zur Rechnung",
+    "region": "Die Rechnung",
+    "notFound": "Dieser Link öffnet keine Rechnung. Vielleicht ist er falsch abgetippt, oder er wurde durch einen neueren ersetzt."
+  },
+  "vouchers": {
+    "nothing": "Hier sind gerade keine Gutscheine erhältlich.",
+    "noEnd": "ohne Ablaufdatum",
+    "months": "{months} Monate gültig",
+    "order": "Kaufen: {name}",
+    "amount": "Betrag",
+    "buyerName": "Name der kaufenden Person",
+    "buyerEmail": "E-Mail der kaufenden Person",
+    "recipientName": "Name der beschenkten Person",
+    "recipientEmail": "E-Mail der beschenkten Person",
+    "message": "Nachricht auf dem Gutschein",
+    "sendOn": "Tag, an dem das Geschenk verschickt wird",
+    "sendOnHint": "Ohne Tag geht der Gutschein sofort an die kaufende Person.",
+    "coupon": "Rabattcode",
+    "withdrawal": "Ein online gekaufter Gutschein kann innerhalb von 14 Tagen nach dem Kauf zurückgegeben werden, solange er nicht eingelöst ist.",
+    "pay": "Weiter zur Zahlung",
+    "title": "Gutschein",
+    "preparing": "Die Zahlungsseite wird vorbereitet. Das dauert einen Moment.",
+    "confirming": "Die Zahlung wird bestätigt. Diese Seite aktualisiert sich selbst.",
+    "paid": "Bezahlt. Der Gutschein ist mit seinem PDF per E-Mail unterwegs.",
+    "paidGift": "Bezahlt. Der Gutschein geht am {day} per E-Mail an die beschenkte Person; die kaufende Person bekommt jetzt eine Nachricht.",
+    "failed": "Die Zahlungsseite konnte nicht geöffnet werden. In einem Moment kann es noch einmal versucht werden.",
+    "back": "Zurück zu den Gutscheinen",
+    "notFound": "Diese Seite zeigt keine Bestellung.",
+    "problems": {
+      "amount": "Dieser Betrag wird nicht angeboten.",
+      "sendOn": "Ein Geschenk braucht die E-Mail der beschenkten Person und einen Tag ab heute, innerhalb eines Jahres.",
+      "coupon": "Dieser Rabattcode ist nicht gültig.",
+      "couponExpired": "Dieser Rabattcode ist abgelaufen.",
+      "couponUsedUp": "Dieser Rabattcode ist aufgebraucht.",
+      "couponProduct": "Dieser Rabattcode gilt nicht für diesen Gutschein."
+    }
+  },
+  "portal": {
+    "signIn": {
+      "title": "Anmelden",
+      "intro": "Galerien, Rechnungen und Termine bei {studio}, nach der Anmeldung mit einem Link per E-Mail.",
+      "email": "E-Mail-Adresse",
+      "send": "Anmeldelink senden",
+      "sent": "Ist diese Adresse bei {studio} bekannt, ist ein Anmeldelink unterwegs. Er funktioniert einmal, 15 Minuten lang.",
+      "invalid": "Das ist keine E-Mail-Adresse."
+    },
+    "link": {
+      "title": "Anmelden bei {studio}",
+      "button": "Anmelden",
+      "used": "Dieser Link wurde schon verwendet. Auf der Anmeldeseite kann ein neuer angefordert werden.",
+      "expired": "Dieser Link ist abgelaufen. Auf der Anmeldeseite kann ein neuer angefordert werden.",
+      "none": "Dieser Link öffnet nichts.",
+      "ask": "Zur Anmeldeseite"
+    },
+    "home": {
+      "signedInAs": "Angemeldet als {email}",
+      "signOut": "Abmelden",
+      "galleries": "Galerien",
+      "noGalleries": "Noch keine Galerien.",
+      "photos": "{count, plural, one {# Foto} other {# Fotos}}",
+      "open": "offen",
+      "openUntil": "offen bis {day}",
+      "closed": "geschlossen",
+      "documents": "Rechnungen und Angebote",
+      "bookings": "Termine",
+      "none": "Noch keine.",
+      "kinds": {
+        "invoice": "Rechnung",
+        "quote": "Angebot",
+        "credit_note": "Korrekturrechnung"
+      },
+      "toPay": "{amount} offen",
+      "cancelled": "abgesagt",
+      "prints": "Abzüge",
+      "contracts": "Verträge",
+      "questionnaires": "Fragebögen",
+      "contractStates": {
+        "to-sign": "zu unterschreiben bis {day}",
+        "signed": "unterschrieben, das Studio folgt",
+        "executed": "von beiden unterschrieben",
+        "declined": "abgelehnt",
+        "closed": "geschlossen"
+      },
+      "questionnaireStates": {
+        "to-answer": "zu beantworten bis {day}",
+        "answered": "beantwortet",
+        "closed": "geschlossen"
+      }
+    },
+    "gallery": {
+      "until": "Offen bis {day}.",
+      "favourites": "{count, plural, one {# Favorit} other {# Favoriten}}",
+      "favouritesOf": "{count} von {max} Favoriten",
+      "onlyFavourites": "Nur Favoriten zeigen",
+      "all": "Alle Fotos zeigen",
+      "favourite": "Favorit",
+      "isFavourite": "♥ Favorit",
+      "downloadAll": "Alle herunterladen",
+      "download": "Herunterladen",
+      "submit": "Auswahl an {studio} schicken",
+      "submitted": "Eine Auswahl von {count, plural, one {# Foto} other {# Fotos}} wurde am {day} geschickt. Das Studio kann sie für Änderungen wieder öffnen.",
+      "problems": {
+        "nonePicked": "Zuerst mindestens ein Foto als Favorit markieren.",
+        "tooMany": "Höchstens {max} Fotos können ausgewählt werden."
+      },
+      "photo": "Foto {n} von {total}",
+      "photos": "Fotos",
+      "back": "Zurück zur Galerie",
+      "previous": "Voriges Foto",
+      "next": "Nächstes Foto",
+      "rating": "Bewertung",
+      "stars": "{n, plural, one {# Stern} other {# Sterne}}",
+      "guests": "Gäste",
+      "guestsIntro": "Auch jemand anderes kann schauen, mit eigener Auswahl: einfach die E-Mail-Adresse hinzufügen. Angemeldet wird auf dieser Seite mit genau dieser Adresse. Niemand bekommt eine E-Mail.",
+      "guestEmail": "E-Mail-Adresse des Gastes",
+      "addGuest": "Hinzufügen",
+      "tooManyGuests": "Zu dieser Galerie können keine weiteren Gäste hinzugefügt werden.",
+      "closed": "Diese Galerie ist seit {day} geschlossen. {studio} kann sie wieder öffnen.",
+      "closedNow": "Diese Galerie ist geschlossen. {studio} kann sie wieder öffnen.",
+      "notFound": "Diese Galerie gibt es hier nicht."
+    },
+    "zip": {
+      "building": "Das ZIP mit {count, plural, one {# Foto} other {# Fotos}} wird erstellt. Diese Seite aktualisiert sich von selbst.",
+      "ready": "Das ZIP mit {count, plural, one {# Foto} other {# Fotos}} ist fertig ({size}).",
+      "get": "ZIP herunterladen",
+      "failed": "Das ZIP konnte nicht erstellt werden: Ein Foto ließ sich nicht lesen. Es kann noch einmal versucht werden; klappt es wieder nicht, hilft das Studio.",
+      "none": "Es wird kein ZIP erstellt.",
+      "again": "ZIP erstellen"
+    },
+    "print": {
+      "order": "Abzug bestellen",
+      "title": "Abzug bestellen",
+      "product": "Abzug",
+      "quantity": "Wie viele (1 bis 20)",
+      "terms": "Der Versand kostet {shipping} pro Bestellung.",
+      "termsWithTax": "Der Versand kostet {shipping} pro Bestellung. {rate} Umsatzsteuer kommen an der Kasse dazu.",
+      "address": "Wohin",
+      "usOnly": "Abzüge gehen an Adressen in den Vereinigten Staaten.",
+      "name": "Name",
+      "addr1": "Straße und Hausnummer",
+      "addr2": "Wohnung, Stiege (optional)",
+      "city": "Stadt",
+      "state": "Bundesstaat (zwei Buchstaben, z. B. IL)",
+      "zip": "ZIP-Code",
+      "pay": "Weiter zur Zahlung",
+      "fieldProblem": "Bitte prüfen.",
+      "closed": "Abzüge dieser Galerie lassen sich gerade nicht bestellen."
+    },
+    "printOrder": {
+      "preparing": "Die Zahlungsseite wird vorbereitet. Das dauert einen Moment.",
+      "confirming": "Die Zahlung wird bestätigt. Diese Seite aktualisiert sich von selbst.",
+      "failed": "Die Zahlungsseite ließ sich nicht öffnen. Beim Foto kann es noch einmal versucht werden.",
+      "paid": "Bezahlt. Die Bestellung geht an das Labor. Diese Seite aktualisiert sich von selbst.",
+      "placed": "Das Labor hat die Bestellung.",
+      "accepted": "Das Labor fertigt die Abzüge.",
+      "shipped": "Verschickt.",
+      "problem": "Das Labor konnte die Bestellung nicht annehmen. Das Studio weiß Bescheid und meldet sich.",
+      "total": "Gesamt",
+      "shipTo": "An: {to}",
+      "prints": "{quantity} × {what}",
+      "shipping": "Versand",
+      "tax": "Umsatzsteuer",
+      "tracking": "Paket verfolgen: {carrier} {number}"
+    },
+    "contract": {
+      "toSign": "Der Vertrag steht unten. Er kann bis {day} unterschrieben werden.",
+      "states": {
+        "sign": "Der Vertrag steht unten.",
+        "signed": "Unterschrieben. Als Nächstes unterschreibt das Studio, dann kommt der unterschriebene Vertrag per E-Mail.",
+        "executed": "Von beiden unterschrieben. Der unterschriebene Vertrag wurde per E-Mail geschickt.",
+        "declined": "Abgelehnt. Das Studio weiß Bescheid.",
+        "closed": "Dieser Vertrag kann nicht mehr unterschrieben werden."
+      },
+      "sign": "Unterschreiben",
+      "typedName": "Vor- und Nachname",
+      "orDraw": "Oder die Unterschrift unten mit dem Finger oder der Maus zeichnen.",
+      "drawLabel": "Zeichenfeld für die Unterschrift",
+      "clear": "Zeichnung löschen",
+      "submit": "Vertrag unterschreiben",
+      "hash": "SHA-256 dieses Vertrags:",
+      "declineOpen": "Nicht unterschreiben?",
+      "reason": "Grund (optional)",
+      "decline": "Vertrag ablehnen",
+      "problems": {
+        "missing": "Ein vollständiger Name oder eine gezeichnete Unterschrift ist nötig.",
+        "tooLong": "Die Unterschrift ist zu lang. Bitte den Namen tippen.",
+        "unreadable": "Die Zeichnung ließ sich nicht lesen. Bitte neu zeichnen oder den Namen tippen.",
+        "consent": "Zum Unterschreiben bitte das Kästchen ankreuzen.",
+        "changed": "Der Vertrag hat sich geändert, seit die Seite geöffnet wurde. Bitte noch einmal lesen.",
+        "closed": "Dieser Vertrag kann nicht mehr unterschrieben werden."
+      }
+    },
+    "questionnaire": {
+      "openUntil": "Offen bis {day}.",
+      "states": {
+        "answered": "Beantwortet. Danke.",
+        "closed": "Dieser Fragebogen ist geschlossen."
+      },
+      "required": "Pflichtfeld",
+      "invalid": "Bitte diese Antwort prüfen.",
+      "fix": "Einige Antworten brauchen noch einen Blick. Alles Getippte bleibt erhalten.",
+      "yes": "Ja",
+      "no": "Nein",
+      "submit": "Antworten senden",
+      "missing": "Diese Frage braucht eine Antwort."
+    },
+    "unsubscribe": {
+      "title": "Abbestellen",
+      "text": "Die E-Mails abbestellen, die {studio} über Angebote schickt. E-Mails zu etwas Gebuchtem kommen weiterhin.",
+      "button": "Abbestellen",
+      "done": "Erledigt. {studio} schickt an diese Adresse keine E-Mails über Angebote mehr."
+    }
+  }
+}

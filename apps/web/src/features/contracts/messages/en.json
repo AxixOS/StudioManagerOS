@@ -1,0 +1,119 @@
+{
+  "page": {
+    "title": "Contracts",
+    "heading": "Contracts",
+    "intro": "Contracts and model releases your clients sign in their portal, and you countersign here.",
+    "templates": "Templates",
+    "questionnaires": "Questionnaires",
+    "none": "No contracts yet.",
+    "sent": "sent {day}"
+  },
+  "status": {
+    "draft": "Draft",
+    "sent": "Waiting for the client",
+    "signed": "Signed by the client: countersign it",
+    "executed": "Signed by both",
+    "declined": "Declined",
+    "expired": "Not signed in time"
+  },
+  "new": {
+    "client": "Client",
+    "template": "Template",
+    "choose": "Choose…",
+    "create": "Start a contract",
+    "noClients": "A contract is for a client. Add a client first.",
+    "noTemplates": "A contract starts from a template. Add one under Templates first."
+  },
+  "template": {
+    "name": "Name",
+    "locale": "Language",
+    "locales": {
+      "en": "English",
+      "de": "German"
+    },
+    "body": "Text",
+    "bodyHint": "A line starting with \"# \" is a heading; a blank line starts a new paragraph. Fields are written in brackets, such as [Client Name].",
+    "fields": "Fields you can use",
+    "save": "Save the template",
+    "saved": "Template saved."
+  },
+  "fields": {
+    "studio-name": "Studio name",
+    "studio-email": "Studio email",
+    "studio-phone": "Studio phone",
+    "studio-address": "Studio address",
+    "city-name": "City",
+    "state-country": "Country",
+    "client-name": "Client's name",
+    "client-email": "Client's email",
+    "client-phone": "Client's phone",
+    "session-date": "Session date",
+    "session-type": "Kind of session",
+    "session-location": "Session location",
+    "total-fee": "Total fee",
+    "retainer-amount": "Retainer",
+    "balance-amount": "Balance",
+    "final-due-date": "Balance due by",
+    "today": "Day of sending"
+  },
+  "templates": {
+    "title": "Contract templates",
+    "heading": "Templates",
+    "intro": "What your contracts start from. A contract keeps its own copy, so changing a template never changes one already sent.",
+    "draftWording": "The starter templates are a draft: their wording has not been checked by a lawyer yet. Check it, or have it checked, before a client signs one.",
+    "new": "New template",
+    "addStarters": "Add the starter templates",
+    "added": "The starter templates were added.",
+    "none": "No templates yet.",
+    "starter": "starter",
+    "archived": "archived",
+    "archive": "Archive",
+    "restore": "Bring back",
+    "archivedDone": "Template archived.",
+    "unknownFields": "Fields that do not exist: {fields}"
+  },
+  "editor": {
+    "title": "Title",
+    "values": "Fields",
+    "valuesIntro": "What the app knows fills each field. Type here to write something else.",
+    "known": "Filled with: {value}",
+    "nothingKnown": "Nothing is known: type it.",
+    "body": "Text",
+    "save": "Save",
+    "saved": "Saved.",
+    "problems": "Before it can be sent",
+    "problemMissing": "{field} has no value yet ({token}).",
+    "problemUnknown": "{token} is not a field. Correct it in the text.",
+    "problemEmpty": "The contract has no text."
+  },
+  "send": {
+    "open": "Send to sign",
+    "title": "Send this contract?",
+    "text": "The client gets a link to read and sign it in their portal. What it says cannot be changed after this.",
+    "contract": "Contract",
+    "to": "To",
+    "lastDay": "Can be signed until",
+    "approve": "Send it",
+    "done": "Sent. It waits for the client’s signature."
+  },
+  "detail": {
+    "until": "can be signed until {day}",
+    "declined": "The client declined this contract.",
+    "declinedBecause": "The client declined this contract: “{reason}”",
+    "download": "Download the signed PDF",
+    "pdfHash": "SHA-256 of the PDF:",
+    "printing": "The signed PDF is being made.",
+    "preview": "Preview, as the client will read it",
+    "sent": "The contract as sent"
+  },
+  "countersign": {
+    "heading": "Countersign for the studio",
+    "intro": "The client has signed. Your signature completes the contract, and the client gets the signed PDF by email.",
+    "name": "Your full name",
+    "signature": "Signature",
+    "signatureHint": "Type your name as your signature.",
+    "submit": "Countersign",
+    "needsConsent": "Please tick the box to sign.",
+    "done": "Countersigned. The signed contract is on its way to the client."
+  }
+}

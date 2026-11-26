@@ -1,0 +1,54 @@
+{
+  "page": {
+    "title": "Tasks",
+    "heading": "Tasks",
+    "intro": "What there is to do, by when, and for whom.",
+    "automations": "Automations"
+  },
+  "add": {
+    "title": "Task",
+    "due": "Due",
+    "assignee": "For",
+    "nobody": "Anybody",
+    "client": "Client",
+    "noClient": "No client",
+    "submit": "Add",
+    "done": "Task added."
+  },
+  "list": {
+    "open": "Open",
+    "done": "Finished",
+    "none": "Nothing to do.",
+    "due": "due {day}",
+    "automatic": "added by an automation",
+    "finish": "Done",
+    "reopen": "Open again",
+    "finishNamed": "Mark “{title}” done",
+    "reopenNamed": "Open “{title}” again"
+  },
+  "automation": {
+    "title": "Automations",
+    "heading": "Automations",
+    "intro": "When something happens, a task is added: once, and only for that kind of event.",
+    "name": "Name",
+    "trigger": "When",
+    "taskTitle": "Task to add",
+    "dueInDays": "Due in days",
+    "save": "Save the automation",
+    "saved": "Automation saved.",
+    "none": "No automations yet.",
+    "rule": "{trigger}: add “{title}”, due in {days, plural, one {# day} other {# days}}",
+    "on": "on",
+    "off": "off",
+    "switchOn": "Switch on",
+    "switchOff": "Switch off"
+  },
+  "triggers": {
+    "enquiry-received": "An enquiry arrives",
+    "booking-confirmed": "A booking is confirmed",
+    "contract-executed": "A contract is signed by both"
+  },
+  "client": {
+    "heading": "Tasks"
+  }
+}

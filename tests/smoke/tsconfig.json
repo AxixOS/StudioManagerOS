@@ -1,0 +1,7 @@
+{
+  "extends": "@studio/config/tsconfig/base.json",
+  "compilerOptions": {
+    // Some checks run inside the page (`page.evaluate`), where `document` and `window` exist.
+    "lib": ["ES2024", "dom", "dom.iterable"]
+  }
+}

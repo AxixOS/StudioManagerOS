@@ -1,0 +1,58 @@
+{
+  "create": {
+    "title": "Studio anlegen",
+    "heading": "Dein Studio anlegen",
+    "intro": "Ein paar Angaben, die wir nicht erraten können. Alles lässt sich später ändern, außer der Adresse.",
+    "yourName": "Dein Name",
+    "name": "Name des Studios",
+    "slug": "Adresse des Studios",
+    "slugHint": "Dein Adminbereich liegt dann unter /studio/{slug}",
+    "locale": "Sprache des Studios",
+    "timeZone": "Zeitzone",
+    "currency": "Währung",
+    "choose": "Bitte wählen",
+    "submit": "Studio anlegen"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "heading": "Willkommen bei {studio}",
+    "intro": "Hier beginnt dein Tag: dieser Monat auf einen Blick und die Einrichtung des Studios.",
+    "profile": {
+      "title": "Studio-Profil",
+      "body": "Name, Sprache, Zeitzone und Währung.",
+      "action": "Studio-Profil öffnen"
+    },
+    "team": {
+      "title": "Team",
+      "body": "Sieh, wer hier arbeitet, und lade Kolleg:innen ein.",
+      "action": "Team öffnen"
+    }
+  },
+  "profile": {
+    "title": "Studio-Profil",
+    "heading": "Studio-Profil",
+    "intro": "Diese Einstellungen gelten für das ganze Studio.",
+    "address": "Adresse des Studios",
+    "addressHint": "Die Adresse kann hier nicht geändert werden.",
+    "readOnly": "Nur Inhaber:innen können diese Einstellungen ändern.",
+    "saved": "Studio-Profil gespeichert."
+  },
+  "health": {
+    "intro": "Führe dein ganzes Studio von einem Ort aus. Studio-Websites, CRM und Kundenportal kommen Phase für Phase dazu.",
+    "signIn": "Anmelden",
+    "ready": "Alle Systeme bereit",
+    "attention": "Etwas braucht Aufmerksamkeit",
+    "environment": "Umgebung",
+    "sideEffects": "Nebenwirkungen",
+    "sandboxed": "In der Sandbox",
+    "live": "Live",
+    "database": "Datenbank",
+    "connected": "Verbunden",
+    "unreachable": "Nicht erreichbar",
+    "wrongEnvironment": "Abgelehnt: Die Datenbank gehört zu einer anderen Umgebung",
+    "schema": "Schema",
+    "upToDate": "Aktuell ({applied} von {expected} Migrationen angewendet)",
+    "outOfStep": "Nicht im Gleichschritt ({applied} von {expected} Migrationen angewendet)",
+    "unknown": "Unbekannt"
+  }
+}

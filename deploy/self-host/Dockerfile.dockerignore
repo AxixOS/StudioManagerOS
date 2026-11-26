@@ -1,0 +1,15 @@
+**/node_modules
+**/.next
+**/.turbo
+**/test-results
+**/playwright-report
+.git
+.local
+.env
+.env.*
+*.mkv
+*.mp4
+migration
+docs
+tools
+CLAUDE.md

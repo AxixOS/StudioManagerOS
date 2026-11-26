@@ -1,0 +1,65 @@
+{
+  "connect": {
+    "preparing": "Der Link zu Stripe wird vorbereitet …"
+  },
+  "page": {
+    "title": "Zahlungen",
+    "heading": "Zahlungen per Karte",
+    "intro": "Kund:innen bezahlen eine Rechnung per Karte über das eigene Stripe-Konto des Studios. Das Geld geht direkt an das Studio; die Plattform hält keinen Schlüssel des Studios und nimmt keine Gebühr.",
+    "link": "Zahlungen per Karte"
+  },
+  "account": {
+    "heading": "Das Stripe-Konto des Studios",
+    "intro": "Stripe fragt, wer das Studio ist und wohin Auszahlungen gehen. Das geschieht auf den Seiten von Stripe; die Plattform behält nur die Nummer des Kontos.",
+    "notConnected": "Noch nicht verbunden.",
+    "active": "Verbunden. Kund:innen können per Karte bezahlen.",
+    "pending": "Verbunden. Stripe prüft die Angaben; danach können Karten angenommen werden.",
+    "unfinished": "Verbunden, aber Stripe braucht noch {due, plural, one {eine Angabe} other {# Angaben}}, bevor Karten angenommen werden können.",
+    "failed": "Stripe war nicht erreichbar. Versuche es gleich noch einmal.",
+    "connect": "Stripe verbinden",
+    "continue": "Bei Stripe weitermachen",
+    "check": "Noch einmal prüfen",
+    "checking": "Stripe wird noch einmal gefragt …"
+  },
+  "receipts": {
+    "heading": "Zahlungsbestätigungen",
+    "intro": "Nach jeder Zahlung per Karte bekommt die Kundin oder der Kunde eine Bestätigung per E-Mail.",
+    "on": "Zahlungsbestätigungen sind an.",
+    "off": "Zahlungsbestätigungen sind aus.",
+    "start": "Zahlungsbestätigungen einschalten",
+    "stop": "Zahlungsbestätigungen ausschalten",
+    "stopped": "Zahlungsbestätigungen sind aus.",
+    "confirmTitle": "Zahlungsbestätigungen einschalten?",
+    "confirmText": "Ab jetzt bekommen alle, die per Karte zahlen, eine Bestätigung per E-Mail, ohne dass jedes Mal gefragt wird.",
+    "approve": "Freigeben & einschalten",
+    "started": "Zahlungsbestätigungen sind an."
+  },
+  "send": {
+    "open": "An die Kundin oder den Kunden senden",
+    "title": "Diese Rechnung senden?",
+    "text": "Die Kundin oder der Kunde bekommt eine E-Mail mit einem Link, um die Rechnung anzusehen und per Karte zu bezahlen. Ein früher gesendeter Link funktioniert dann nicht mehr.",
+    "to": "An",
+    "balance": "Noch offen",
+    "approve": "Freigeben & senden",
+    "done": "Die Rechnung ist unterwegs."
+  },
+  "refund": {
+    "open": "Erstatten",
+    "title": "Eine Kartenzahlung erstatten",
+    "text": "Das Geld geht auf die Karte zurück, von der es kam. Eine Rechnungskorrektur über denselben Betrag folgt, sobald Stripe bestätigt.",
+    "amount": "Betrag in {currency}",
+    "next": "Weiter",
+    "confirmTitle": "Dieses Geld zurückgeben?",
+    "confirmText": "Stripe bucht es auf die Karte der Kundin oder des Kunden zurück. Das lässt sich hier nicht rückgängig machen.",
+    "amountLabel": "Erstattung",
+    "approve": "Freigeben & erstatten",
+    "done": "Die Erstattung ist unterwegs.",
+    "list": "Erstattungen",
+    "status": {
+      "requested": "bei Stripe angefragt",
+      "pending": "unterwegs",
+      "succeeded": "zurückgegeben",
+      "failed": "fehlgeschlagen"
+    }
+  }
+}

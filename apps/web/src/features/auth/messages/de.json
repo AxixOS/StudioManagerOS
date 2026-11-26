@@ -1,0 +1,56 @@
+{
+  "signIn": {
+    "title": "Anmelden",
+    "heading": "Bei {product} anmelden",
+    "intro": "Gib deine E-Mail-Adresse ein, wir senden dir einen Link. Ein Passwort gibt es nicht.",
+    "email": "E-Mail-Adresse",
+    "submit": "Anmeldelink zusenden",
+    "sent": {
+      "heading": "Sieh in deinem Posteingang nach",
+      "body": "Wenn {email} E-Mails empfangen kann, ist ein Anmeldelink unterwegs. Er funktioniert einmal und läuft in {minutes} Minuten ab.",
+      "again": "Andere Adresse verwenden"
+    },
+    "passkey": {
+      "divider": "oder",
+      "button": "Mit Passkey anmelden",
+      "failed": "Die Anmeldung mit dem Passkey hat nicht funktioniert. Versuche es erneut oder nutze den E-Mail-Link."
+    },
+    "linkError": "Dieser Anmeldelink ist abgelaufen oder wurde bereits verwendet. Bitte fordere einen neuen an.",
+    "preview": {
+      "notice": "Dies ist eine Vorschau: Es werden keine E-Mails verschickt. Dein Anmeldelink wartet im Sandbox-Posteingang.",
+      "link": "Sandbox-Posteingang öffnen"
+    }
+  },
+  "start": {
+    "title": "Deine Studios",
+    "heading": "Studio auswählen",
+    "create": "Weiteres Studio anlegen"
+  },
+  "account": {
+    "title": "Konto",
+    "heading": "Dein Konto",
+    "signedInAs": "Angemeldet als {email}",
+    "back": "Zurück zu deinen Studios",
+    "name": {
+      "label": "Dein Name",
+      "saved": "Name gespeichert."
+    },
+    "passkeys": {
+      "heading": "Passkeys",
+      "intro": "Melde dich mit Fingerabdruck, Gesicht oder Geräte-PIN an statt mit einem E-Mail-Link.",
+      "none": "Noch keine Passkeys.",
+      "add": "Passkey hinzufügen",
+      "added": "Passkey hinzugefügt.",
+      "failed": "Der Passkey konnte nicht hinzugefügt werden.",
+      "addedOn": "Hinzugefügt am {date}",
+      "remove": "Entfernen",
+      "removeLabel": "Den am {date} hinzugefügten Passkey entfernen",
+      "removed": "Passkey entfernt.",
+      "confirm": {
+        "title": "Diesen Passkey entfernen?",
+        "description": "Das lässt sich nicht rückgängig machen. Du kannst dich weiterhin mit einem E-Mail-Link anmelden.",
+        "approve": "Passkey entfernen"
+      }
+    }
+  }
+}

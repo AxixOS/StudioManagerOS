@@ -1,0 +1,38 @@
+/**
+ * The pure rules about uploaded files. Safe to import from a browser bundle,
+ * like `@studio/core/site`: the upload form reads the same limits the command
+ * enforces.
+ */
+export {
+  ERASE_AGAIN_AFTER_HOURS,
+  erasedAfter,
+  FAILURES,
+  fileNameSchema,
+  GIVE_UP_UPLOAD_HOURS,
+  KEEP_REMOVED_DAYS,
+  MAX_PIXELS,
+  MAX_UPLOAD_BYTES,
+  MULTIPART_FROM_BYTES,
+  multipartSchema,
+  originalKey,
+  overdueAt,
+  PART_BYTES,
+  partCountFor,
+  partsAreComplete,
+  partSizeFor,
+  pictureOf,
+  PIPELINE_VERSION,
+  processedSchema,
+  UPLOAD_TYPES,
+  uploadSchema,
+  VARIANT_WIDTHS,
+  variantPath,
+  variantSchema,
+  widthsFor,
+  type Failure,
+  type Multipart,
+  type Processed,
+  type Upload,
+  type UploadType,
+  type Variant,
+} from './assets.ts';

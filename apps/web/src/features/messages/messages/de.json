@@ -1,0 +1,131 @@
+{
+  "page": {
+    "title": "Nachrichten",
+    "heading": "Nachrichten",
+    "intro": "Was Kundinnen und Kunden zurückgeschrieben haben, und die E-Mails, die das Studio von selbst schickt.",
+    "templates": "Vorlagen",
+    "sequences": "Abfolgen",
+    "domain": "Absender-Domain"
+  },
+  "inbox": {
+    "heading": "Posteingang",
+    "none": "Noch nichts eingegangen.",
+    "unfiled": "Keiner Kundin und keinem Kunden zugeordnet."
+  },
+  "templates": {
+    "title": "E-Mail-Vorlagen",
+    "heading": "E-Mail-Vorlagen",
+    "new": "Neue Vorlage",
+    "none": "Noch keine Vorlagen.",
+    "unknownFields": "Felder, die es nicht gibt: {fields}. Eine E-Mail aus dieser Vorlage geht nie hinaus."
+  },
+  "template": {
+    "name": "Name",
+    "locale": "Sprache",
+    "kind": "Art",
+    "subject": "Betreff",
+    "body": "Text",
+    "bodyHint": "Eine Leerzeile beginnt einen neuen Absatz. Felder stehen in eckigen Klammern.",
+    "fields": "Felder:",
+    "save": "Vorlage speichern",
+    "saved": "Vorlage gespeichert."
+  },
+  "locales": {
+    "en": "Englisch",
+    "de": "Deutsch"
+  },
+  "kinds": {
+    "service": "Zu einer Buchung (geht immer hinaus)",
+    "marketing": "Werbung (an bestehende Kundschaft, die nicht abbestellt hat)"
+  },
+  "sequences": {
+    "title": "Abfolgen",
+    "heading": "Abfolgen",
+    "intro": "E-Mails, die nach einer Buchung oder Anfrage von selbst hinausgehen, sobald du eine Abfolge einschaltest.",
+    "new": "Neue Abfolge",
+    "none": "Noch keine Abfolgen.",
+    "noTemplates": "Eine Abfolge schickt Vorlagen. Lege zuerst eine Vorlage an."
+  },
+  "sequence": {
+    "name": "Name",
+    "trigger": "Beginnt, wenn",
+    "step": "Schritt {number}: Vorlage",
+    "amount": "Wie viele",
+    "unit": "Einheit",
+    "anchor": "Wann",
+    "remove": "Entfernen",
+    "add": "Schritt hinzufügen",
+    "save": "Abfolge speichern",
+    "saved": "Abfolge gespeichert.",
+    "savedOff": "Abfolge gespeichert. Die Schritte haben sich geändert, daher ist sie aus, bis sie wieder eingeschaltet wird.",
+    "on": "Ein: Die E-Mails gehen hinaus.",
+    "off": "Aus: Nichts geht hinaus.",
+    "switchOn": "Einschalten",
+    "switchOff": "Ausschalten",
+    "switchedOff": "Ausgeschaltet."
+  },
+  "triggers": {
+    "booking-confirmed": "Eine Buchung bestätigt ist",
+    "enquiry-received": "Eine Anfrage eingeht"
+  },
+  "units": {
+    "minutes": "Minuten",
+    "hours": "Stunden",
+    "days": "Tage"
+  },
+  "anchors": {
+    "after-trigger": "nach dem Beginn",
+    "before-session": "vor dem Shooting",
+    "after-session": "nach dem Shooting"
+  },
+  "enable": {
+    "title": "Diese Abfolge einschalten?",
+    "text": "Ab jetzt geht jeder Schritt von selbst an alle hinaus, die sie aufnimmt. Werbung geht nur an bestehende Kundschaft, die nicht abbestellt hat.",
+    "sequence": "Abfolge",
+    "steps": "Schritte",
+    "marketing": "Davon Werbung",
+    "approve": "Einschalten",
+    "done": "Die Abfolge ist eingeschaltet."
+  },
+  "sends": {
+    "heading": "Gesendet und geplant",
+    "none": "Noch nichts gesendet."
+  },
+  "outcomes": {
+    "waiting": "wartet",
+    "sent": "gesendet",
+    "approval-withdrawn": "nicht gesendet: Die Abfolge wurde ausgeschaltet",
+    "booking-cancelled": "nicht gesendet: Die Buchung wurde abgesagt",
+    "not-a-client": "nicht gesendet: Werbung geht nur an bestehende Kundschaft",
+    "unsubscribed": "nicht gesendet: abbestellt",
+    "no-address": "nicht gesendet: keine E-Mail-Adresse",
+    "missing-field": "nicht gesendet: Ein Feld hatte keinen Wert",
+    "template-gone": "nicht gesendet: Die Vorlage wurde archiviert"
+  },
+  "domain": {
+    "title": "Absender-Domain",
+    "heading": "Absender-Domain",
+    "intro": "Die E-Mails des Studios von seiner eigenen Domain senden. Bis sie bestätigt ist, kommen sie von der Adresse der Plattform mit dem Namen des Studios.",
+    "label": "Domain",
+    "hint": "Zum Beispiel studio.example, ohne www.",
+    "add": "Domain hinzufügen",
+    "added": "Hinzugefügt. Die Einträge erscheinen gleich.",
+    "states": {
+      "requested": "Wartet auf den E-Mail-Anbieter für {domain}.",
+      "pending": "Trage diese Einträge bei deinem Domain-Anbieter ein und prüfe dann erneut: {domain}.",
+      "verified": "{domain} ist bestätigt: E-Mails kommen von dort.",
+      "failed": "{domain} ließ sich nicht bestätigen. Prüfe die Einträge."
+    },
+    "type": "Typ",
+    "name": "Name",
+    "value": "Wert",
+    "check": "Erneut prüfen",
+    "checking": "Angefragt. Lade gleich neu."
+  },
+  "thread": {
+    "heading": "E-Mails",
+    "none": "Noch keine E-Mails mit dieser Kundin oder diesem Kunden.",
+    "in": "Von der Kundin oder dem Kunden",
+    "out": "Vom Studio"
+  }
+}

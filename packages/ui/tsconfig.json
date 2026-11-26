@@ -1,0 +1,10 @@
+{
+  "extends": "@studio/config/tsconfig/base.json",
+  "compilerOptions": {
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "lib": ["dom", "dom.iterable", "ES2024"],
+    "types": [],
+    "jsx": "react-jsx"
+  }
+}

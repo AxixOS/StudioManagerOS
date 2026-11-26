@@ -1,0 +1,65 @@
+{
+  "page": {
+    "title": "Questionnaires",
+    "heading": "Questionnaires",
+    "intro": "Questions your clients answer in their portal before a session.",
+    "new": "New questionnaire",
+    "none": "No questionnaires yet.",
+    "questions": "{count, plural, one {# question} other {# questions}}"
+  },
+  "kinds": {
+    "short": "Short answer",
+    "long": "Long answer",
+    "choice": "One choice",
+    "choices": "Several choices",
+    "date": "A day",
+    "yes-no": "Yes or no"
+  },
+  "editor": {
+    "title": "Title",
+    "intro": "A few words for the client",
+    "introHint": "Shown above the questions.",
+    "question": "Question {number}",
+    "kind": "Kind of answer",
+    "help": "Help text (optional)",
+    "options": "Choices",
+    "optionsHint": "One per line.",
+    "required": "An answer is required",
+    "up": "Move up",
+    "down": "Move down",
+    "remove": "Remove",
+    "removed": "Question removed.",
+    "add": "Add a question",
+    "save": "Save the questionnaire",
+    "saved": "Questionnaire saved."
+  },
+  "send": {
+    "heading": "Send to a client",
+    "client": "Client",
+    "choose": "Choose…",
+    "noClients": "No client with an email address yet.",
+    "open": "Send",
+    "title": "Send this questionnaire?",
+    "text": "The client gets a link to answer it in their portal, and one reminder 3 days before it closes if they have not answered.",
+    "questionnaire": "Questionnaire",
+    "questions": "Questions",
+    "to": "To",
+    "lastDay": "Open until",
+    "approve": "Send it",
+    "done": "Sent."
+  },
+  "sent": {
+    "heading": "Sent",
+    "none": "Not sent to anybody yet.",
+    "waiting": "waiting for answers until {day}",
+    "answered": "answered on {day}",
+    "reminded": "reminded"
+  },
+  "answers": {
+    "title": "Answers",
+    "heading": "Answers",
+    "none": "No answer",
+    "yes": "Yes",
+    "no": "No"
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "chrome": {
+    "skipToContent": "Skip to content",
+    "menu": "Menu",
+    "languages": "Languages",
+    "breadcrumbs": "You are here",
+    "rights": "© {year} {name}",
+    "legal": "Legal"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "heading": "This page does not exist",
+    "body": "The address may be mistyped, or the page may have moved.",
+    "home": "To the homepage"
+  },
+  "prices": {
+    "service": "Service",
+    "price": "Price",
+    "from": "from {price}",
+    "onRequest": "Price on request"
+  },
+  "reviews": {
+    "rating": "{rating} out of 5 stars",
+    "google": "Google review",
+    "direct": "Sent to the studio"
+  },
+  "video": {
+    "play": "Play video: {title}",
+    "notice": "Playing loads the video from {provider}."
+  },
+  "post": {
+    "published": "Published on {date}"
+  },
+  "posts": {
+    "none": "No posts yet."
+  },
+  "consent": {
+    "label": "Cookie notice",
+    "text": "This website would like to measure how it is used, with Google Analytics. That sets cookies and sends data to Google. Nothing is measured without consent.",
+    "more": "More in the privacy policy",
+    "accept": "Accept",
+    "decline": "Decline",
+    "settings": "Cookie settings"
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Telephone",
+    "company": "Company",
+    "preferredDate": "Preferred date",
+    "message": "Message",
+    "note": "Anything else",
+    "optional": "(optional)",
+    "send": "Send",
+    "sendWaiting": "Join the waiting list",
+    "hidden": "Leave this field empty",
+    "problems": {
+      "heading": "Some fields need another look.",
+      "name_missing": "A name is needed.",
+      "name_too_long": "This name is too long.",
+      "email_invalid": "This does not look like an email address.",
+      "phone_too_long": "This number is too long.",
+      "company_too_long": "This name is too long.",
+      "message_too_long": "This message is too long.",
+      "date_invalid": "This is not a date."
+    }
+  },
+  "booking": {
+    "nothing": "Nothing can be booked online at the moment.",
+    "what": "Sessions",
+    "when": "Days with free times",
+    "time": "Free times",
+    "noDays": "No day is free in the coming weeks.",
+    "noTimes": "No time is free on this day any more.",
+    "taken": "This time has just been booked by somebody else. The free times are shown again.",
+    "minutes": "{minutes} minutes",
+    "terms": "Booking accepts the",
+    "termsLink": "terms",
+    "book": "Book"
+  },
+  "manage": {
+    "title": "Your booking",
+    "heading": "Booking",
+    "what": "What",
+    "when": "When",
+    "where": "Where",
+    "isCancelled": "Cancelled.",
+    "until": "It can be moved or cancelled here until {until}.",
+    "tooLate": "This booking can no longer be changed here. The studio can still help.",
+    "move": "Move to another time",
+    "moveButton": "Move",
+    "cancel": "Cancel the booking",
+    "ask": "Cancel this booking? The time becomes free for others.",
+    "confirmCancel": "Yes, cancel",
+    "keep": "Keep it",
+    "cancelledNow": "The booking is cancelled. A confirmation is on its way by email.",
+    "movedNow": "The booking has moved. A confirmation is on its way by email.",
+    "notFound": "This link opens no booking. It may be mistyped, or it was replaced by a newer one."
+  },
+  "invoice": {
+    "title": "Invoice",
+    "heading": "Invoice {number}",
+    "open": "Still open: {balance}",
+    "pay": "Pay {balance} by card",
+    "otherwise": "This invoice can be paid by bank transfer, as it says below.",
+    "preparing": "The payment page is being prepared. This takes a moment.",
+    "confirming": "The payment is being confirmed. This page updates by itself.",
+    "paid": "Paid. Nothing is open on this invoice.",
+    "failed": "The payment page could not be opened. It can be tried again in a moment.",
+    "back": "Back to the invoice",
+    "region": "The invoice",
+    "notFound": "This link opens no invoice. It may be mistyped, or it was replaced by a newer one."
+  },
+  "vouchers": {
+    "nothing": "No vouchers are on sale here at the moment.",
+    "noEnd": "no end date",
+    "months": "valid for {months} months",
+    "order": "Buy: {name}",
+    "amount": "Amount",
+    "buyerName": "Name of the buyer",
+    "buyerEmail": "Email of the buyer",
+    "recipientName": "Name of the recipient",
+    "recipientEmail": "Email of the recipient",
+    "message": "Message on the voucher",
+    "sendOn": "Day the gift is sent to the recipient",
+    "sendOnHint": "Without a day, the voucher goes to the buyer at once.",
+    "coupon": "Coupon code",
+    "withdrawal": "A voucher bought online may be returned within 14 days of the purchase while it is unused.",
+    "pay": "Continue to payment",
+    "title": "Voucher",
+    "preparing": "The payment page is being prepared. This takes a moment.",
+    "confirming": "The payment is being confirmed. This page updates by itself.",
+    "paid": "Paid. The voucher is on its way by email, with its PDF.",
+    "paidGift": "Paid. The voucher goes to the recipient by email on {day}; the buyer gets a note now.",
+    "failed": "The payment page could not be opened. It can be tried again in a moment.",
+    "back": "Back to the vouchers",
+    "notFound": "This page shows no order.",
+    "problems": {
+      "amount": "This amount is not offered.",
+      "sendOn": "A gift needs the recipient’s email and a day from today on, within a year.",
+      "coupon": "This coupon code is not valid.",
+      "couponExpired": "This coupon has expired.",
+      "couponUsedUp": "This coupon has been used up.",
+      "couponProduct": "This coupon does not apply to this voucher."
+    }
+  },
+  "portal": {
+    "signIn": {
+      "title": "Sign in",
+      "intro": "Galleries, invoices and bookings with {studio}, after signing in with a link sent by email.",
+      "email": "Email address",
+      "send": "Send a sign-in link",
+      "sent": "If {studio} knows this address, a sign-in link is on its way. It works once, for 15 minutes.",
+      "invalid": "This is not an email address."
+    },
+    "link": {
+      "title": "Sign in to {studio}",
+      "button": "Sign in",
+      "used": "This link has been used already. A new one can be sent from the sign-in page.",
+      "expired": "This link has run out. A new one can be sent from the sign-in page.",
+      "none": "This link does not open anything.",
+      "ask": "To the sign-in page"
+    },
+    "home": {
+      "signedInAs": "Signed in as {email}",
+      "signOut": "Sign out",
+      "galleries": "Galleries",
+      "noGalleries": "No galleries yet.",
+      "photos": "{count, plural, one {# photograph} other {# photographs}}",
+      "open": "open",
+      "openUntil": "open until {day}",
+      "closed": "closed",
+      "documents": "Invoices and quotes",
+      "bookings": "Bookings",
+      "none": "None yet.",
+      "kinds": {
+        "invoice": "Invoice",
+        "quote": "Quote",
+        "credit_note": "Credit note"
+      },
+      "toPay": "{amount} to pay",
+      "cancelled": "cancelled",
+      "prints": "Prints",
+      "contracts": "Contracts",
+      "questionnaires": "Questionnaires",
+      "contractStates": {
+        "to-sign": "to sign until {day}",
+        "signed": "signed, waiting for the studio",
+        "executed": "signed by both",
+        "declined": "declined",
+        "closed": "closed"
+      },
+      "questionnaireStates": {
+        "to-answer": "to answer until {day}",
+        "answered": "answered",
+        "closed": "closed"
+      }
+    },
+    "gallery": {
+      "until": "Open until {day}.",
+      "favourites": "{count, plural, one {# favourite} other {# favourites}}",
+      "favouritesOf": "{count} of {max} favourites",
+      "onlyFavourites": "Show only favourites",
+      "all": "Show all photographs",
+      "favourite": "Favourite",
+      "isFavourite": "♥ Favourite",
+      "downloadAll": "Download all",
+      "download": "Download",
+      "submit": "Send the selection to {studio}",
+      "submitted": "A selection of {count, plural, one {# photograph} other {# photographs}} was sent on {day}. The studio can open it again for changes.",
+      "problems": {
+        "nonePicked": "Mark at least one photograph as a favourite first.",
+        "tooMany": "At most {max} photographs can be chosen."
+      },
+      "photo": "Photograph {n} of {total}",
+      "photos": "Photographs",
+      "back": "Back to the gallery",
+      "previous": "Previous photograph",
+      "next": "Next photograph",
+      "rating": "Rating",
+      "stars": "{n, plural, one {# star} other {# stars}}",
+      "guests": "Guests",
+      "guestsIntro": "Someone else may look too, with picks of their own: add their email address. They sign in on this site with that address. Nobody is emailed.",
+      "guestEmail": "Their email address",
+      "addGuest": "Add",
+      "tooManyGuests": "No more guests can be added to this gallery.",
+      "closed": "This gallery closed on {day}. {studio} can open it again.",
+      "closedNow": "This gallery is closed. {studio} can open it again.",
+      "notFound": "This gallery is not here."
+    },
+    "zip": {
+      "building": "The ZIP of {count, plural, one {# photograph} other {# photographs}} is being made. This page updates by itself.",
+      "ready": "The ZIP of {count, plural, one {# photograph} other {# photographs}} is ready ({size}).",
+      "get": "Download the ZIP",
+      "failed": "The ZIP could not be made: a photograph could not be read. It can be tried again; if it fails again, the studio can help.",
+      "none": "No ZIP is being made.",
+      "again": "Make the ZIP"
+    },
+    "print": {
+      "order": "Order a print",
+      "title": "Order a print",
+      "product": "Print",
+      "quantity": "How many (1 to 20)",
+      "terms": "Shipping is {shipping} per order.",
+      "termsWithTax": "Shipping is {shipping} per order. Sales tax of {rate} is added at checkout.",
+      "address": "Where it goes",
+      "usOnly": "Prints are sent to addresses in the United States.",
+      "name": "Name",
+      "addr1": "Street and number",
+      "addr2": "Apartment, suite (optional)",
+      "city": "City",
+      "state": "State (two letters, e.g. IL)",
+      "zip": "ZIP code",
+      "pay": "Continue to payment",
+      "fieldProblem": "Please check this.",
+      "closed": "Prints of this gallery cannot be ordered right now."
+    },
+    "printOrder": {
+      "preparing": "The payment page is being prepared. This takes a moment.",
+      "confirming": "The payment is being confirmed. This page updates by itself.",
+      "failed": "The payment page could not be opened. It can be tried again from the photograph.",
+      "paid": "Paid. The order is on its way to the lab. This page updates by itself.",
+      "placed": "The lab has the order.",
+      "accepted": "The lab is making the prints.",
+      "shipped": "Shipped.",
+      "problem": "The lab could not take the order. The studio has been told and will be in touch.",
+      "total": "Total",
+      "shipTo": "To: {to}",
+      "prints": "{quantity} × {what}",
+      "shipping": "Shipping",
+      "tax": "Sales tax",
+      "tracking": "Track the parcel: {carrier} {number}"
+    },
+    "contract": {
+      "toSign": "Read the contract below. It can be signed until {day}.",
+      "states": {
+        "sign": "Read the contract below.",
+        "signed": "Signed. The studio signs next, and then the signed contract arrives by email.",
+        "executed": "Signed by both. The signed contract was sent by email.",
+        "declined": "Declined. The studio has been told.",
+        "closed": "This contract can no longer be signed."
+      },
+      "sign": "Sign",
+      "typedName": "Full name",
+      "orDraw": "Or draw the signature below with a finger or the mouse.",
+      "drawLabel": "Drawing pad for the signature",
+      "clear": "Clear the drawing",
+      "submit": "Sign the contract",
+      "hash": "SHA-256 of this contract:",
+      "declineOpen": "Not signing?",
+      "reason": "Reason (optional)",
+      "decline": "Decline the contract",
+      "problems": {
+        "missing": "A full name or a drawn signature is needed.",
+        "tooLong": "The signature is too long. Please type the name instead.",
+        "unreadable": "The drawing could not be read. Please draw again or type the name.",
+        "consent": "Please tick the box to sign.",
+        "changed": "The contract changed since this page was opened. Please read it again.",
+        "closed": "This contract can no longer be signed."
+      }
+    },
+    "questionnaire": {
+      "openUntil": "Open until {day}.",
+      "states": {
+        "answered": "Answered. Thank you.",
+        "closed": "This questionnaire is closed."
+      },
+      "required": "required",
+      "invalid": "Please check this answer.",
+      "fix": "Some answers need another look. Everything typed is kept.",
+      "yes": "Yes",
+      "no": "No",
+      "submit": "Send the answers",
+      "missing": "This question needs an answer."
+    },
+    "unsubscribe": {
+      "title": "Unsubscribe",
+      "text": "Stop the emails {studio} sends about its offers. Emails about a booking still arrive.",
+      "button": "Unsubscribe",
+      "done": "Done. {studio} sends no more emails about its offers to this address."
+    }
+  }
+}

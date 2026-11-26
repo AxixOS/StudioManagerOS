@@ -1,0 +1,23 @@
+packages:
+  - apps/*
+  - packages/*
+  - tests/*
+
+# Supply-chain guard: a version must be public for 3 days (in minutes) before it can be installed.
+# Compromised releases are usually pulled within hours.
+minimumReleaseAge: 4320
+
+# Install scripts are blocked unless a dependency is listed here.
+allowBuilds:
+  # unpack the Postgres binaries used by tests and local development (this machine, and CI on Linux)
+  '@embedded-postgres/windows-x64': true
+  '@embedded-postgres/linux-x64': true
+  # native bundler binary used by drizzle-kit and Vite
+  esbuild: true
+  # downloads the Inngest dev server, the local stand-in for the job system (ADR 0007)
+  inngest-cli: true
+  # Reviewed and refused: each ships prebuilt binaries or only prints a notice, so nothing needs to run.
+  '@parcel/watcher': false # next-intl's optional file watcher
+  '@swc/core': false # next-intl's optional compiler plugin host
+  protobufjs: false # reached through Inngest's tracing exporters
+  sharp: false # the image library; its prebuilt binaries arrive as their own packages

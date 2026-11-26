@@ -1,0 +1,57 @@
+{
+  "name": "@studio/jobs",
+  "version": "0.0.0",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./local": "./local/index.ts"
+  },
+  "scripts": {
+    "dev": "node local/dev.ts",
+    "start": "tsx src/server.ts",
+    "demo-studios": "tsx local/demo-studios.ts",
+    "migration:capture": "tsx local/migration/capture.ts",
+    "migration:check": "tsx local/migration/check.ts",
+    "migration:pack": "tsx local/migration/make-pack.ts",
+    "migration:load": "tsx local/migration/load-pack.ts",
+    "migration:faq": "tsx local/migration/faq-from-code.ts",
+    "migration:old-system": "tsx local/migration/old-system.ts",
+    "migration:example": "tsx local/migration/example-pack.ts",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.6",
+    "@studio/ai": "workspace:*",
+    "@studio/auth": "workspace:*",
+    "@studio/config": "workspace:*",
+    "@studio/core": "workspace:*",
+    "@studio/db": "workspace:*",
+    "@studio/documents": "workspace:*",
+    "@studio/email": "workspace:*",
+    "@studio/storage": "workspace:*",
+    "cheerio": "^1.2.0",
+    "hono": "^4.13.17",
+    "inngest": "^4.26.2",
+    "playwright-core": "^1.65.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "robots-parser": "^3.0.1",
+    "sharp": "^0.35.5",
+    "undici": "^7.30.2",
+    "yazl": "^3.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/yazl": "^3.3.1",
+    "inngest-cli": "^1.52.0",
+    "tsx": "^4.23.15",
+    "unpdf": "^2.2.1",
+    "vitest": "^5.1.0"
+  }
+}

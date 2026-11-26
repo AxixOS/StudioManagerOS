@@ -1,0 +1,168 @@
+{
+  "path": "/",
+  "locale": "de",
+  "title": "Lichtwerk Fotostudio",
+  "seoTitle": "Lichtwerk Fotostudio – Familienfotos in Beispielstadt",
+  "seoDescription": null,
+  "navOrder": 0,
+  "blocks": [
+    {
+      "type": "hero",
+      "id": "hero",
+      "heading": "Lichtwerk Fotostudio",
+      "text": "Wir fotografieren Familien, Neugeborene und Menschen im Beruf, mitten in Beispielstadt.",
+      "actions": []
+    },
+    {
+      "type": "rich-text",
+      "id": "text-1",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Unser Studio liegt im Dachgeschoss einer alten Druckerei, und das Licht ist dort den ganzen Tag weich."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "rich-text",
+      "id": "text-2",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Familienshooting"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eine Stunde im Studio oder im Park, für zwei bis acht Personen. Danach gibt es 20 bearbeitete Bilder zur Auswahl."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "rich-text",
+      "id": "text-3",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Neugeborenen-Shooting"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "In den ersten zwei Wochen, in aller Ruhe und im warmen Studio."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "rich-text",
+      "id": "text-4",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Business-Porträt"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Porträts für Website, Presse und Bewerbung."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Preise ansehen",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/preise"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " "
+              },
+              {
+                "type": "text",
+                "text": "Kontakt aufnehmen",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/kontakt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "reviews",
+      "id": "reviews-5",
+      "slot": "home-1",
+      "heading": "Was unsere Kunden sagen",
+      "count": 2,
+      "words": 22
+    }
+  ],
+  "problems": [],
+  "words": 75
+}

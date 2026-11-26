@@ -1,0 +1,11 @@
+# LF in the repository on every platform (this machine has core.autocrlf=true)
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+*.ico binary
+*.pdf binary
+*.woff2 binary

@@ -1,0 +1,128 @@
+{
+  "title": "Anfragen",
+  "heading": "Anfragen",
+  "intro": "Was über die Website von {studio} ankommt, und was per Telefon oder E-Mail kam.",
+  "views": {
+    "label": "Welche Anfragen",
+    "new": "Neu",
+    "contacted": "Kontaktiert",
+    "converted": "Kund:innen geworden",
+    "archived": "Archiviert",
+    "suspect": "Spamverdacht"
+  },
+  "empty": {
+    "new": "Keine neuen Anfragen. Wenn jemand über ein Formular auf der Website schreibt, landet es hier, und die Inhaber:innen bekommen eine E-Mail.",
+    "contacted": "Keine Anfragen, die auf Antwort warten.",
+    "converted": "Noch keine Anfrage ist Kund:in geworden.",
+    "archived": "Nichts archiviert.",
+    "suspect": "Nichts unter Spamverdacht."
+  },
+  "suspectNote": "Bei jeder dieser Anfragen trafen zwei Spamzeichen zusammen: eine Nummer, die österreichisch sein will und es nicht sein kann, und ein Link in der Nachricht. Niemand hat dazu eine E-Mail bekommen.",
+  "forms": {
+    "contact": "Kontaktformular",
+    "waiting": "Warteliste",
+    "manual": "Eingetragen",
+    "booking": "Online gebucht",
+    "assistant": "Von einem KI-Assistenten angefragt"
+  },
+  "onPage": "auf {page}",
+  "blocked": {
+    "link": "Gesperrte Adressen und Wörter",
+    "title": "Gesperrt",
+    "heading": "Gesperrte Adressen und Wörter",
+    "intro": "Ein Formular von einer Adresse, einer Domain oder mit einem Wort auf dieser Liste wird stillschweigend verworfen. Wer es schickt, sieht das übliche Dankeschön.",
+    "empty": "Nichts ist gesperrt.",
+    "kind": "Was gesperrt wird",
+    "kinds": {
+      "email": "Eine Adresse",
+      "domain": "Eine Domain und alles darunter",
+      "word": "Ein Wort in Name oder Nachricht"
+    },
+    "value": "Adresse, Domain oder Wort",
+    "add": "Sperren",
+    "added": "{value} ist gesperrt.",
+    "remove": "{value} entsperren",
+    "removed": "{value} ist nicht mehr gesperrt."
+  },
+  "detail": {
+    "back": "Alle Anfragen",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "company": "Firma",
+    "form": "Wie sie kam",
+    "page": "Seite",
+    "campaign": "Kampagnen-Tags",
+    "source": "Woher sie kam",
+    "noSource": "Nicht bekannt",
+    "received": "Eingegangen",
+    "preferredDate": "Wunschtermin",
+    "message": "Was geschrieben wurde",
+    "noMessage": "Keine Nachricht.",
+    "client": "Wurde zur Kund:in {name}",
+    "openClient": "Kund:in öffnen",
+    "suspect": "Bei dieser Anfrage trafen zwei Spamzeichen zusammen. Niemand hat dazu eine E-Mail bekommen.",
+    "requested": "Angefragter Termin"
+  },
+  "actions": {
+    "contacted": "Als kontaktiert markieren",
+    "archive": "Archivieren",
+    "reopen": "Zurück zu neu",
+    "notSpam": "Kein Spam",
+    "spam": "Als Spam markieren",
+    "convert": "Zur Kund:in machen",
+    "moved": "Verschoben nach „{view}“."
+  },
+  "convert": {
+    "title": "{name} zur Kund:in machen",
+    "description": "Die Anfrage bleibt bei der Kund:in. Es wird niemandem etwas geschickt.",
+    "company": "Firma",
+    "companyHint": "Leer lassen für eine Privatkund:in.",
+    "checking": "Wird geprüft …",
+    "newClient": "Neue Kund:in: {name}",
+    "knownClient": "Schon Kund:in: {name}",
+    "newCompany": "Neue Firma: {name}",
+    "knownCompany": "Mit der Firma {name} verbunden",
+    "noCompany": "Keine Firma",
+    "confirm": "Zur Kund:in machen",
+    "done": "{name} ist jetzt Kund:in."
+  },
+  "add": {
+    "open": "Anfrage eintragen",
+    "title": "Anfrage eintragen",
+    "description": "Eine, die per Telefon, E-Mail oder persönlich kam. Niemand wird darüber benachrichtigt.",
+    "name": "Name",
+    "email": "E-Mail",
+    "phone": "Telefon (optional)",
+    "company": "Firma (optional)",
+    "source": "Woher sie kam",
+    "message": "Was gefragt wurde (optional)",
+    "done": "Die Anfrage ist gespeichert."
+  },
+  "sources": {
+    "link": "Woher Anfragen kommen",
+    "title": "Quellen",
+    "heading": "Woher Anfragen kommen",
+    "intro": "Ein Kampagnen-Tag wie utm_source=Instagram in einer Seitenadresse setzt die Quelle einer Anfrage, wenn er eine dieser Quellen nennt. Umbenennen oder Entfernen ändert nichts an den Anfragen und Kund:innen, die sie tragen.",
+    "name": "Neue Quelle",
+    "add": "Hinzufügen",
+    "added": "{name} ist hinzugefügt.",
+    "rename": "{name} umbenennen",
+    "newName": "Neuer Name für {name}",
+    "renamed": "Umbenannt in {name}.",
+    "remove": "{name} entfernen",
+    "removed": "{name} wurde entfernt.",
+    "restored": "{name} ist zurück.",
+    "empty": "Noch keine Quellen."
+  },
+  "book": {
+    "open": "Angefragten Termin buchen",
+    "title": "Diesen Termin buchen?",
+    "text": "Die Kundin oder der Kunde bekommt eine Buchungsbestätigung per E-Mail. Der Termin wird vorher noch einmal geprüft: Er kann inzwischen vergeben sein.",
+    "who": "Für",
+    "type": "Termin",
+    "starts": "Beginn",
+    "minutes": "Minuten",
+    "approve": "Buchen",
+    "done": "Gebucht. Die Bestätigung ist unterwegs."
+  }
+}

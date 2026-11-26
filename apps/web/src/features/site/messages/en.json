@@ -1,0 +1,569 @@
+{
+  "title": "Website",
+  "heading": "Website",
+  "intro": "The public site of {studio}: its pages and how it looks.",
+  "tabs": {
+    "label": "Website",
+    "pages": "Pages and look",
+    "photographs": "Photographs",
+    "import": "Bring over a website",
+    "redirects": "Moved addresses",
+    "legal": "Legal",
+    "footer": "Footer"
+  },
+  "preview": {
+    "label": "Preview",
+    "banner": "This is a preview of drafts. Visitors do not see these pages yet.",
+    "leave": "Leave the preview"
+  },
+  "view": "View website",
+  "noHost": "This studio has no public address yet.",
+  "unchanged": "Nothing was changed.",
+  "noSite": {
+    "heading": "No site at this address",
+    "body": "There is no studio website here. Please check the address."
+  },
+  "pages": {
+    "heading": "Pages",
+    "intro": "A page is public only in the version that was published. Newer versions wait here until somebody publishes them.",
+    "none": "This site has no pages yet. They arrive with the site setup and the editor.",
+    "page": "Page",
+    "address": "Address",
+    "language": "Language",
+    "status": "Status",
+    "live": "Live",
+    "draft": "Draft",
+    "waiting": "Version {version} is not published",
+    "publish": "Publish",
+    "publishLabel": "Publish {page}",
+    "unpublish": "Take offline",
+    "unpublishLabel": "Take {page} offline",
+    "published": "{page} is live.",
+    "unpublished": "{page} is offline.",
+    "facts": {
+      "page": "Page",
+      "address": "Address",
+      "version": "Version",
+      "replaces": "Replaces",
+      "replacesVersion": "version {version}, which is live now",
+      "replacesNothing": "nothing: the page is not live yet",
+      "endsRedirect": "This address leads to",
+      "endsRedirectValue": "{to} today. The page takes its place.",
+      "redirects": "Led here from",
+      "redirectsValue": "{count, plural, one {# other address, which will end at “not found” too} other {# other addresses, which will end at “not found” too}}"
+    },
+    "confirmPublish": {
+      "title": "Publish this page?",
+      "description": "Every visitor sees this version at once. Nothing has been published yet.",
+      "approve": "Approve & publish"
+    },
+    "confirmUnpublish": {
+      "title": "Take this page offline?",
+      "description": "Visitors will get “not found” at this address. The page and its versions are kept.",
+      "approve": "Approve & take offline"
+    },
+    "edit": "Edit",
+    "editLabel": "Edit {page}",
+    "changes": "Changes in the editor",
+    "kinds": {
+      "page": "Page",
+      "landing": "Landing page",
+      "post": "Blog post"
+    },
+    "kindNotes": {
+      "page": "A page of your site. It can stand in the menu.",
+      "landing": "A page somebody arrives at from an advertisement or a link. It stands in no menu and shows none, so the one thing it asks for is the only way on.",
+      "post": "An entry of your blog. It carries the day it first went public and appears wherever a page lists your posts."
+    },
+    "new": {
+      "open": "New page",
+      "title": "Add a page",
+      "description": "The page starts as a draft with a name and nothing on it. Nobody outside sees it until you publish it.",
+      "kind": "What it is",
+      "name": "Name of the page",
+      "addressHint": "Lower-case words joined by hyphens, like /family-sessions. It follows the name until you type your own.",
+      "inMenu": "Show it in the menu of the site",
+      "submit": "Add and write it"
+    },
+    "move": {
+      "open": "Move",
+      "openLabel": "Give {page} another address",
+      "title": "Another address for “{page}”",
+      "description": "If the page was ever public, its old address will lead to the new one from then on. Nobody who kept a link ends at “not found”.",
+      "to": "New address",
+      "hint": "Lower-case words joined by hyphens, like /prices-2027.",
+      "continue": "Continue",
+      "moved": "{page} has its new address.",
+      "confirm": {
+        "title": "Move this page?",
+        "leaves": "The old address will lead to the new one for good. Nothing has moved yet.",
+        "leavesNothing": "This page never was public, so nobody can hold its old address and nothing has to lead on from it. Nothing has moved yet.",
+        "from": "From",
+        "to": "To",
+        "followers": "Also led along",
+        "followersValue": "{count, plural, one {# other address that leads to the old one} other {# other addresses that lead to the old one}}",
+        "approve": "Approve & move"
+      }
+    },
+    "scheduled": "Goes live {when}",
+    "schedule": {
+      "open": "Publish later",
+      "openLabel": "Plan when {page} goes live",
+      "title": "Publish “{page}” later",
+      "description": "Version {version} goes live by itself at the moment you choose. You approve it now; nobody has to be there then.",
+      "when": "Goes live on",
+      "hint": "Day and time on the studio’s clock ({timeZone}).",
+      "continue": "Continue",
+      "confirmTitle": "Publish this page later?",
+      "confirmDescription": "At that moment this version replaces what is live. Until then nothing changes, and you can call it off.",
+      "approve": "Approve for later",
+      "planned": "{page} will go live at the planned moment.",
+      "callOff": "Call off",
+      "callOffLabel": "Call off the planned publication of {page}",
+      "callOffTitle": "Call off this publication?",
+      "callOffDescription": "Version {version} was to go live {when}. Nothing goes live, and the page stays as it is.",
+      "callOffConfirm": "Call it off",
+      "calledOff": "Called off. {page} stays as it is.",
+      "notTheEditor": "Changes still waiting in the editor are not part of it. To include them, publish from the editor or hand them over first."
+    }
+  },
+  "look": {
+    "heading": "Look",
+    "intro": "Choose how pages are composed and how they are coloured. The two are separate, and every combination is checked for readable contrast.",
+    "layout": "Layout",
+    "palette": "Colours",
+    "apply": "Apply this look",
+    "applied": "The new look is live.",
+    "ownerOnly": "Only an owner of the studio can change the look.",
+    "layoutNames": {
+      "classic": "Classic",
+      "editorial": "Editorial"
+    },
+    "layoutNotes": {
+      "classic": "Clear and conventional: tidy rows that are easy to scan.",
+      "editorial": "Photographs run edge to edge, with type set large."
+    },
+    "paletteNames": {
+      "atelier": "Atelier",
+      "aurora": "Aurora",
+      "executive": "Executive",
+      "noir": "Noir",
+      "coastal": "Coastal",
+      "rosewood": "Rosewood",
+      "mono": "Mono",
+      "terracotta": "Terracotta",
+      "onyx": "Onyx"
+    },
+    "paletteNotes": {
+      "atelier": "Bone and ember: quiet and warm.",
+      "aurora": "Violet and pink: friendly and modern.",
+      "executive": "Navy and gold, serif headings.",
+      "noir": "Charcoal and emerald: bold and clean.",
+      "coastal": "Teal and amber: fresh and calm.",
+      "rosewood": "Rose and terracotta, serif headings.",
+      "mono": "Near-black on white: minimal.",
+      "terracotta": "Sienna on cream, serif headings.",
+      "onyx": "Deep slate and violet: the dark look."
+    },
+    "confirm": {
+      "title": "Change the look of the live site?",
+      "description": "Every page of the site changes at once. Nothing has changed yet.",
+      "site": "Website",
+      "now": "Now",
+      "next": "New",
+      "approve": "Approve & change"
+    }
+  },
+  "editor": {
+    "title": "Edit page",
+    "back": "All pages",
+    "untitled": "Page without a name",
+    "where": "{path} · {language}",
+    "pageHeading": "The page",
+    "pageFields": {
+      "title": "Name of the page",
+      "seoTitle": "Title in search results (optional)",
+      "seoDescription": "Description in search results (optional)"
+    },
+    "pageHints": {
+      "title": "Stands in the menu and in the browser’s tab.",
+      "seoTitle": "Leave it empty and the name of the page is used.",
+      "seoDescription": "One or two sentences. Leave it empty and a search engine picks a passage of the page itself."
+    },
+    "optional": "{label} (optional)",
+    "noChoice": "Please choose",
+    "noBlocks": "This page has no sections yet. Add the first one below.",
+    "unknownBlock": "Section of an unknown kind",
+    "unknownBlockHint": "This section cannot be edited here. It can be moved or removed.",
+    "removed": "“{name}” was removed.",
+    "add": {
+      "label": "Add a section",
+      "button": "Add"
+    },
+    "blocks": {
+      "hero": "Opening",
+      "rich-text": "Text",
+      "image-text": "Picture and text",
+      "services": "Services",
+      "price-list": "Price list",
+      "portfolio": "Gallery",
+      "reviews": "Reviews",
+      "trust-facts": "Facts and figures",
+      "faq": "Questions and answers",
+      "cta": "Call to action",
+      "video": "Video",
+      "posts": "Latest posts",
+      "form": "Form",
+      "booking": "Booking",
+      "voucher-shop": "Voucher shop"
+    },
+    "rows": {
+      "add": "Add to “{label}”",
+      "unnamed": "Row {number}",
+      "up": "Move “{name}” up",
+      "down": "Move “{name}” down",
+      "remove": "Remove “{name}”"
+    },
+    "fields": {
+      "eyebrow": "Small line above the heading",
+      "heading": "Heading",
+      "text": "Text",
+      "image": "Picture",
+      "actions": "Buttons",
+      "label": "Words on the button",
+      "href": "Leads to",
+      "body": "Text",
+      "imageSide": "The picture stands",
+      "action": "Button",
+      "secondaryAction": "Second button",
+      "intro": "Introduction",
+      "services": "Services",
+      "serviceTitle": "Name of the service",
+      "groups": "Groups",
+      "groupTitle": "Name of the group",
+      "prices": "Prices",
+      "name": "Name",
+      "description": "What is included",
+      "pricing": "Price",
+      "note": "Note below the list",
+      "images": "Photographs",
+      "reviews": "Reviews",
+      "quote": "What the client said",
+      "author": "Who said it",
+      "context": "When or for what",
+      "source": "Where it comes from",
+      "rating": "Stars",
+      "facts": "Facts",
+      "factValue": "Figure",
+      "factLabel": "What it counts",
+      "questions": "Questions",
+      "question": "Question",
+      "answer": "Answer",
+      "showFrom": "Show from",
+      "showUntil": "Show until",
+      "provider": "Where the video is",
+      "videoId": "Id of the video",
+      "videoTitle": "Name of the video",
+      "poster": "Picture before the video plays",
+      "limit": "How many posts",
+      "form": "What the form is for",
+      "asks": "What it asks besides name, email and message",
+      "thanks": "What a visitor reads once it is sent"
+    },
+    "hints": {
+      "eyebrow": "A few words, for example the place or the kind of work.",
+      "href": "A page of this site (/prices), a section of this page (#faq), or a whole address that starts with https://, mailto: or tel:.",
+      "quote": "In the client’s own words. A review is never written for somebody.",
+      "context": "For example: family session, 2026.",
+      "rating": "Only if the client gave a rating. Without one, no stars are shown.",
+      "factValue": "For example 12 or 400+.",
+      "showFrom": "First day it is shown. Leave both days empty to show it all year.",
+      "showUntil": "Last day it is shown.",
+      "videoId": "The letters and digits in the video’s address, not the whole address.",
+      "poster": "Shown until the visitor presses play. Nothing is loaded from the video host before.",
+      "note": "For example what the prices include, or how long they hold.",
+      "form": "An enquiry, or a place on a waiting list with the day the visitor would like.",
+      "thanks": "Shown in place of the form once it is sent. Every enquiry arrives under Leads, and the owners get an email."
+    },
+    "options": {
+      "imageSide-start": "on the left",
+      "imageSide-end": "on the right",
+      "source-direct": "Said or written to the studio",
+      "source-google": "A review on Google",
+      "rating-1": "1 star",
+      "rating-2": "2 stars",
+      "rating-3": "3 stars",
+      "rating-4": "4 stars",
+      "rating-5": "5 stars",
+      "provider-youtube": "YouTube",
+      "provider-vimeo": "Vimeo",
+      "limit-3": "3 posts",
+      "limit-6": "6 posts",
+      "limit-12": "12 posts",
+      "limit-24": "24 posts",
+      "form-contact": "An enquiry",
+      "form-waiting-list": "A place on the waiting list",
+      "asks-nothing-more": "Nothing more",
+      "asks-phone": "A telephone number",
+      "asks-phone-and-company": "A telephone number and a company"
+    },
+    "priceKinds": {
+      "fixed": "A fixed price",
+      "from": "A price “from”",
+      "on-request": "On request"
+    },
+    "price": {
+      "amount": "Amount in {currency}",
+      "amountHint": "Typed as you write money, for example 290 or 290,50."
+    },
+    "picture": {
+      "none": "No photograph chosen.",
+      "gone": "This photograph is no longer in the library. Please choose another.",
+      "choose": "Choose a photograph",
+      "change": "Choose another",
+      "remove": "Remove the picture",
+      "add": "Add photographs",
+      "alt": "What the picture shows",
+      "altHint": "For people who cannot see it, and for image search. A few plain words.",
+      "unnamed": "photograph without a description",
+      "count": "{label} ({count})"
+    },
+    "picker": {
+      "title": "Choose from your photographs",
+      "description": "These are the photographs of your library that are ready and have a description.",
+      "empty": "No photograph can be chosen yet. Upload photographs in the library and say what each one shows.",
+      "library": "Open the library",
+      "refresh": "Look again",
+      "add": "{count, plural, =0 {Add} one {Add # photograph} other {Add # photographs}}"
+    },
+    "format": {
+      "toolbar": "Formatting",
+      "bold": "Bold",
+      "italic": "Italic",
+      "heading": "Heading",
+      "subheading": "Smaller heading",
+      "bullets": "List with dots",
+      "numbers": "Numbered list",
+      "link": "Link",
+      "linkTo": "The marked words lead to",
+      "linkApply": "Set link",
+      "linkRemove": "Remove link"
+    },
+    "problems": {
+      "missing": "This is still missing.",
+      "too_long": "This is too long.",
+      "too_few": "At least one more is needed here.",
+      "too_many": "These are too many.",
+      "invalid": "This cannot stay as it is.",
+      "link_invalid": "A link leads to a page of this site (/prices), a section of this page (#faq), or an address that starts with https://, mailto: or tel:.",
+      "alt_missing": "Please say what the picture shows.",
+      "alt_too_long": "Please use at most 200 characters.",
+      "title_missing": "The page needs a name.",
+      "title_too_long": "Please use at most 80 characters.",
+      "hero_not_first": "An opening can only be the first section of a page.",
+      "block_id_repeated": "Two sections carry the same name. Remove one and add it again.",
+      "block_id_invalid": "This section’s name cannot be used. Remove it and add it again.",
+      "window_ends_before_it_starts": "The last day is before the first.",
+      "video_id_invalid": "This is not the id of a video on that host.",
+      "picture_ref_invalid": "This picture cannot be used. Please choose it again.",
+      "too_many_blocks": "A page holds at most 40 sections."
+    },
+    "status": {
+      "saved": "Saved",
+      "unsaved": "Not saved yet",
+      "saving": "Saving …",
+      "unreachable": "No connection. What you typed stays here and is saved once the connection is back.",
+      "conflict": "Changed somewhere else",
+      "refused": "Not saved: {reason}",
+      "retry": "Try again"
+    },
+    "conflict": {
+      "title": "This page was changed somewhere else",
+      "body": "Somebody saved this page while you were typing here, perhaps you in another window. Nothing was replaced. Only one of the two can stay: the other is given up.",
+      "mine": "Keep what I have here",
+      "theirs": "Take the other one"
+    },
+    "discard": {
+      "button": "Throw away changes",
+      "done": "The changes were thrown away. The page is its newest version again."
+    },
+    "publish": {
+      "button": "Publish …",
+      "handOver": "Ready for publishing",
+      "handedOver": "Version {version} is ready. An owner of the studio can publish it.",
+      "kept": "Nothing was published. The version is kept and can be published later.",
+      "missing": "{count, plural, one {One thing is} other {# things are}} still missing before this page can be published. Each is marked below."
+    },
+    "history": {
+      "button": "Versions",
+      "title": "Versions of this page",
+      "description": "A version is made whenever the page is published or handed over. Versions never change. Putting one back brings its content into the editor; it does not publish anything.",
+      "loading": "Reading the versions …",
+      "version": "Version {version}",
+      "line": "{title} · {when} · {by}",
+      "restore": "Put back",
+      "restoreLabel": "Put version {version} back into the editor",
+      "restored": "Version {version} is back in the editor. It is not published.",
+      "close": "Close"
+    },
+    "by": {
+      "you": "by you",
+      "colleague": "by a colleague",
+      "assistant": "by the assistant",
+      "system": "by the system"
+    },
+    "preview": {
+      "heading": "Preview",
+      "wide": "Show it wide",
+      "phone": "Show it as on a phone",
+      "open": "Open in a new tab",
+      "behind": "{count, plural, one {One thing is} other {# things are}} still missing, so the preview does not show what you are typing yet.",
+      "older": "{count, plural, one {One thing is} other {# things are}} still missing in the editor. This is the page in its newest version."
+    }
+  },
+  "redirects": {
+    "title": "Moved addresses",
+    "lead": "Addresses of your site that lead to another page: pages you moved, and the addresses of the website you had before.",
+    "heading": "Addresses that lead somewhere else",
+    "intro": "A visitor or a search engine that asks for one of these is sent on for good (a 301). An address where a page is public always shows that page.",
+    "none": "No address leads anywhere else yet.",
+    "from": "This address",
+    "to": "Leads to",
+    "why": "Why",
+    "reasons": {
+      "moved": "The page moved",
+      "added": "Added by hand",
+      "imported": "From a list"
+    },
+    "leadsNowhere": "No page is public there",
+    "remove": "Remove",
+    "removeLabel": "Remove the redirect from {from}",
+    "added": "The address leads to its page now.",
+    "removed": "The redirect is gone.",
+    "imported": "{count, plural, one {# address leads} other {# addresses lead}} to their pages now.",
+    "ownerOnly": "Only an owner of the studio can add or remove redirects.",
+    "add": {
+      "heading": "Make one address lead to a page",
+      "intro": "For an address of your old website, or one you printed or shared and that no page has any more.",
+      "from": "Old address",
+      "fromHint": "As it was: /galerie.html, or the whole address from your old website. Upper and lower case and a slash at the end make no difference.",
+      "to": "Page it should lead to",
+      "toHint": "A page of this site that is public, like /portfolio.",
+      "submit": "Continue"
+    },
+    "import": {
+      "heading": "Bring over a list",
+      "intro": "One old address and the page it should lead to per line. You see what the whole list would do before anything changes.",
+      "list": "Old address, then the page",
+      "hint": "For example: /galerie.html /portfolio. A space, a comma, a tab or an arrow may stand between the two.",
+      "submit": "Continue",
+      "refused": "{count, plural, one {One line stands} other {# lines stand}} in the way. Nothing was changed.",
+      "line": "Line {line}:"
+    },
+    "lineProblems": {
+      "two_addresses": "it has to hold exactly two addresses.",
+      "from_invalid": "the old address cannot be read.",
+      "to_invalid": "the page it leads to is not an address of a page, like /portfolio.",
+      "same_address": "the old address is the page’s own address already.",
+      "target_not_live": "no page is public where it leads."
+    },
+    "confirm": {
+      "addTitle": "Make this address lead to the page?",
+      "addDescription": "Everybody who asks for the address is sent on to the page for good. Nothing has changed yet.",
+      "addApprove": "Approve & redirect",
+      "replaces": "It leads to now",
+      "removeTitle": "Remove this redirect?",
+      "removeDescription": "The address will answer “not found” again, unless a page is there. Nothing has changed yet.",
+      "removeApprove": "Approve & remove",
+      "importTitle": "Bring over this list?",
+      "importDescription": "Every address on it is sent on to its page for good. Nothing has changed yet.",
+      "importApprove": "Approve & redirect",
+      "site": "Website",
+      "written": "Addresses that will lead to a page",
+      "changed": "Of those, lead somewhere else today",
+      "served": "Left alone: a page is public there",
+      "unchanged": "Lead there already",
+      "first": "The first one"
+    }
+  },
+  "legal": {
+    "title": "Legal",
+    "lead": "What your site says about who runs it. The imprint and the privacy policy are made from these facts, in each language your site has.",
+    "draftWording": "The wording of the imprint, the privacy policy and the booking terms is a draft (edition {edition}) and has not been checked by a lawyer yet. Do not rely on it before it has been. The booking terms are shown while something can be booked on your site.",
+    "optional": "{label} (optional)",
+    "fields": {
+      "businessName": "Name of the business",
+      "representative": "Owner or managing director",
+      "street": "Street and number",
+      "postcode": "Postcode",
+      "city": "Town",
+      "country": "Country",
+      "email": "Email",
+      "phone": "Telephone",
+      "vatId": "VAT number (UID)",
+      "registerNumber": "Company register number",
+      "registerCourt": "Register court",
+      "gisaNumber": "GISA number",
+      "trade": "Trade",
+      "tradeAuthority": "Trade authority",
+      "chamber": "Chamber",
+      "editorialLine": "What the website is about",
+      "analyticsId": "Google Analytics measurement ID"
+    },
+    "hints": {
+      "businessName": "As registered, for example “Lichtwerk Fotostudio e.U.”.",
+      "vatId": "Like ATU12345678.",
+      "registerNumber": "Only if the business is in the company register, together with its court.",
+      "trade": "The trade your licence is for, for example “Berufsfotograf”.",
+      "tradeAuthority": "The office that granted your trade licence.",
+      "editorialLine": "One sentence, for example “Information about the studio’s sessions and prices.”",
+      "analyticsId": "Like G-ABC123XYZ. Leave it empty if your site measures nothing."
+    },
+    "analyticsHeading": "Analytics",
+    "analyticsLead": "With an ID here, your site asks every visitor before it measures anything, and loads Google Analytics only after a yes.",
+    "continue": "Continue",
+    "confirm": {
+      "title": "Change what your site says about who runs it?",
+      "description": "The imprint, the privacy policy and the cookie notice change for every visitor at once.",
+      "none": "None: your site measures nothing",
+      "approve": "Approve & publish"
+    },
+    "saved": "Your legal pages are up to date."
+  },
+  "assistants": {
+    "heading": "AI assistants",
+    "intro": "An AI assistant a visitor uses (ChatGPT, Claude and others) can find the sessions on the booking page, their free times and the vouchers, and ask for a time. A time asked for arrives as an enquiry that you book. Assistants never see clients, invoices or anything else of the studio.",
+    "address": "The site’s address for assistants",
+    "on": "Assistants are answered.",
+    "off": "Assistants are not answered.",
+    "turnOff": "Stop answering assistants",
+    "turnOn": "Answer assistants",
+    "title": "Change this for the live site?",
+    "text": "This takes effect on the live site as soon as it is approved.",
+    "now": "From then on",
+    "approve": "Change it",
+    "done": "Changed.",
+    "values": {
+      "on": "Answered",
+      "off": "Not answered"
+    }
+  },
+  "footer": {
+    "title": "Footer",
+    "lead": "What the foot of every page says besides the legal links: your address, opening hours and the links you want there. Each language has its own.",
+    "languages": {
+      "de": "German",
+      "en": "English"
+    },
+    "field": "Footer in {language}",
+    "hint": "Leave it empty and the foot shows only the name and the legal links.",
+    "continue": "Save the {language} footer",
+    "confirm": {
+      "title": "Change the {language} footer?",
+      "description": "Every page in this language shows it at once.",
+      "words": "Words",
+      "approve": "Change the footer"
+    },
+    "saved": "The footer is changed."
+  }
+}

@@ -1,0 +1,2 @@
+ALTER TABLE "site_settings" ADD COLUMN "footer" jsonb;--> statement-breakpoint
+ALTER TABLE "site_settings" ADD CONSTRAINT "site_settings_footer_is_an_object" CHECK ("site_settings"."footer" is null or jsonb_typeof("site_settings"."footer") = 'object');

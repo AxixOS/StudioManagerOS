@@ -1,0 +1,14 @@
+# Prose is formatted by hand; Prettier would rewrite Matt's brief and every table.
+*.md
+
+# Generated
+pnpm-lock.yaml
+packages/db/migrations/
+.next/
+.turbo/
+test-results/
+playwright-report/
+next-env.d.ts
+
+# Generated: the public site's stylesheet (pnpm --filter @studio/web site-css)
+apps/web/src/features/site/site-css.generated.ts

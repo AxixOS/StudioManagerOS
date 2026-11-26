@@ -1,0 +1,105 @@
+{
+  "generatedAt": "2026-11-25",
+  "origin": "https://lichtwerk.example",
+  "note": "An invented old site (the Lichtwerk fixture), measured as a real one would be: the example a migration is tested with where no real studio may be.",
+  "counts": {
+    "total": 10,
+    "mustSurvive": 9,
+    "functional": 1,
+    "delete": 0,
+    "review": 0
+  },
+  "urls": [
+    {
+      "path": "/",
+      "status": 200,
+      "finalPath": "/",
+      "title": "Lichtwerk Fotostudio – Familienfotos in Beispielstadt",
+      "h1": "Lichtwerk Fotostudio",
+      "words": 164,
+      "disposition": "must-survive"
+    },
+    {
+      "path": "/leistungen/",
+      "status": 200,
+      "finalPath": "/leistungen/",
+      "title": "Leistungen – Lichtwerk Fotostudio",
+      "h1": "Leistungen",
+      "words": 90,
+      "disposition": "must-survive"
+    },
+    {
+      "path": "/preise/",
+      "status": 200,
+      "finalPath": "/preise/",
+      "title": "Preise – Lichtwerk Fotostudio",
+      "h1": "Preise",
+      "words": 97,
+      "disposition": "must-survive"
+    },
+    {
+      "path": "/ueber-uns/",
+      "status": 200,
+      "finalPath": "/ueber-uns/",
+      "title": "Über uns – Lichtwerk Fotostudio",
+      "h1": "Über uns",
+      "words": 85,
+      "disposition": "must-survive"
+    },
+    {
+      "path": "/kontakt/",
+      "status": 200,
+      "finalPath": "/kontakt/",
+      "title": "Kontakt – Lichtwerk Fotostudio",
+      "h1": "Kontakt",
+      "words": 65,
+      "disposition": "must-survive"
+    },
+    {
+      "path": "/impressum/",
+      "status": 200,
+      "finalPath": "/impressum/",
+      "title": "Impressum",
+      "h1": "Impressum",
+      "words": 54,
+      "disposition": "must-survive"
+    },
+    {
+      "path": "/blog/licht-im-studio",
+      "status": 200,
+      "finalPath": "/blog/licht-im-studio",
+      "title": "Licht im Studio | Lichtwerk",
+      "h1": "Licht im Studio",
+      "words": 320,
+      "disposition": "must-survive"
+    },
+    {
+      "path": "/blog/familienfotos-planen",
+      "status": 200,
+      "finalPath": "/blog/familienfotos-planen",
+      "title": "Familienfotos planen | Lichtwerk",
+      "h1": "Familienfotos planen",
+      "words": 280,
+      "disposition": "must-survive"
+    },
+    {
+      "path": "/blog/neugeborene-in-ruhe",
+      "status": 200,
+      "finalPath": "/blog/neugeborene-in-ruhe",
+      "title": "Neugeborene in Ruhe fotografieren | Lichtwerk",
+      "h1": "Neugeborene in Ruhe fotografieren",
+      "words": 350,
+      "disposition": "must-survive"
+    },
+    {
+      "path": "/warenkorb",
+      "status": 200,
+      "finalPath": "/warenkorb/",
+      "title": "Lichtwerk",
+      "h1": null,
+      "words": 12,
+      "disposition": "functional"
+    }
+  ],
+  "acceptance": "For every url with disposition \"must-survive\": the migrated site must return 200 at the same path, with a non-empty title and h1, and words >= 90% of the figure recorded here."
+}

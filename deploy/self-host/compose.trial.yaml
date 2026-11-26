@@ -1,0 +1,140 @@
+# StudioManagerOS on your own machine, to try it (ADR 0065):
+#
+#   docker compose -f deploy/self-host/compose.trial.yaml up --build
+#
+# Then open http://app.localhost:8080, ask for a sign-in link, and read it in
+# Mailpit at http://localhost:8025. Every value here is for trying only: the
+# stack runs as `development`, which the platform refuses to treat as production.
+name: studiomanageros-trial
+
+x-app: &app
+  restart: unless-stopped
+  build:
+    context: ../..
+    dockerfile: deploy/self-host/Dockerfile
+  image: studiomanageros:trial
+  environment: &app-env
+    APP_ENV: development
+    DEPLOYMENT: self-hosted
+    DATABASE_URL: postgres://app_user:trial-app-user@postgres:5432/studio
+    APP_URL: http://app.localhost:8080
+    SITES_DOMAIN: localhost
+    EMAIL_FROM: no-reply@app.localhost
+    MAILPIT_URL: http://mailpit:8025
+    INNGEST_BASE_URL: http://inngest:8288
+    INNGEST_EVENT_KEY: trial-event-key
+    INNGEST_SIGNING_KEY: dda40a8523d2cc3337830c5c4ec8e8c36c8faf50d67099ff150eef625cf01a41
+    JOBS_PUBLIC_URL: http://jobs:3010
+    STORAGE_ENDPOINT: http://files.localhost:8080
+    STORAGE_REGION: auto
+    STORAGE_ACCESS_KEY_ID: trial-store
+    STORAGE_SECRET_ACCESS_KEY: trial-store-secret-not-a-secret
+    STORAGE_BUCKET_ORIGINALS: originals-development
+    STORAGE_BUCKET_DERIVATIVES: derivatives-development
+    MEDIA_URL: http://files.localhost:8080/derivatives-development
+    AI_MODEL: stand-in
+
+services:
+  postgres:
+    image: postgres:18-bookworm
+    environment:
+      POSTGRES_PASSWORD: trial-postgres
+      MIGRATOR_PASSWORD: trial-migrator
+      APP_USER_PASSWORD: trial-app-user
+    volumes:
+      - ./postgres-init.sh:/docker-entrypoint-initdb.d/10-roles.sh:ro
+      - postgres:/var/lib/postgresql
+    healthcheck:
+      # Over TCP: the first start runs its setup on a server that refuses network connections.
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'postgres', '-d', 'studio']
+      interval: 2s
+      retries: 60
+
+  migrate:
+    <<: *app
+    command: ['migrate']
+    restart: 'no'
+    environment:
+      APP_ENV: development
+      DATABASE_MIGRATOR_URL: postgres://migrator:trial-migrator@postgres:5432/studio
+    depends_on:
+      postgres: { condition: service_healthy }
+
+  web:
+    <<: *app
+    command: ['web']
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      inngest: { condition: service_started }
+
+  jobs:
+    <<: *app
+    command: ['jobs']
+    environment:
+      <<: *app-env
+      JOBS_PORT: '3010'
+      JOBS_HOST: 0.0.0.0
+    # The Inngest server learns the functions from here when it starts: it waits for this.
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3010/healthz').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      interval: 2s
+      retries: 60
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  store:
+    <<: *app
+    command: ['store']
+    environment:
+      APP_ENV: development
+      STORE_PORT: '25439'
+      STORE_DATA_DIR: /data
+      STORE_ALLOWED_ORIGINS: http://app.localhost:8080
+      STORAGE_ACCESS_KEY_ID: trial-store
+      STORAGE_SECRET_ACCESS_KEY: trial-store-secret-not-a-secret
+    volumes:
+      - files:/data
+
+  inngest:
+    image: inngest/inngest:v1.52.0
+    restart: unless-stopped
+    command:
+      - inngest
+      - start
+      - --event-key
+      - trial-event-key
+      - --signing-key
+      - dda40a8523d2cc3337830c5c4ec8e8c36c8faf50d67099ff150eef625cf01a41
+      - --postgres-uri
+      - postgres://migrator:trial-migrator@postgres:5432/inngest
+      - --sdk-url
+      - http://jobs:3010/api/inngest
+    # Started after the jobs app answers, so its first sync finds every function: an event
+    # that arrives before a function is known starts nothing, and is not run later.
+    depends_on:
+      postgres: { condition: service_healthy }
+      jobs: { condition: service_healthy }
+
+  mailpit:
+    image: axllent/mailpit:v1.27
+    ports:
+      - '8025:8025'
+
+  caddy:
+    image: caddy:2.10
+    ports:
+      - '8080:8080'
+    volumes:
+      - ./Caddyfile.trial:/etc/caddy/Caddyfile:ro
+    networks:
+      default:
+        # The applications reach the files at the address a browser uses.
+        aliases: [files.localhost, app.localhost]
+
+volumes:
+  postgres:
+  files:

@@ -1,0 +1,81 @@
+{
+  "title": "Fotos",
+  "heading": "Fotos",
+  "intro": "Die Fotos, die {studio} auf der Website zeigt. Jedes bleibt so erhalten, wie es hochgeladen wurde, und bekommt die Größen, die ein Handy und ein großer Bildschirm brauchen.",
+  "upload": {
+    "heading": "Fotos hinzufügen",
+    "choose": "Fotos auswählen",
+    "hint": "JPEG, PNG oder WebP, je bis {megabytes} MB. Du kannst sie auch hierher ziehen.",
+    "list": "Uploads",
+    "waiting": "Wartet",
+    "sending": "Wird gesendet, {percent} %",
+    "uploaded": "Hochgeladen",
+    "failed": "Konnte nicht gesendet werden. Bitte versuche es erneut.",
+    "progress": "Upload von {name}"
+  },
+  "library": {
+    "heading": "Bibliothek",
+    "none": "Noch keine Fotos. Füge oben die ersten hinzu.",
+    "processing": "Die Größen werden erstellt …",
+    "refused": "Nicht angenommen",
+    "dimensions": "{width} × {height} px",
+    "descriptionOf": "Was {name} zeigt",
+    "descriptionHint": "Ein paar Worte für Menschen, die das Bild nicht sehen können. Ein Foto braucht sie, bevor es auf eine Seite kann.",
+    "placeholder": "Was ist zu sehen?",
+    "save": "Speichern",
+    "saved": "Beschreibung gespeichert.",
+    "select": "{name} auswählen",
+    "selected": "{count, plural, =0 {Nichts ausgewählt} one {# Foto ausgewählt} other {# Fotos ausgewählt}}",
+    "remove": "Entfernen",
+    "removeLabel": "{name} entfernen",
+    "removed": "{name} wurde entfernt.",
+    "restored": "{name} ist wieder in der Bibliothek.",
+    "inUse": "{name} wird auf {pages} gezeigt. Nimm es zuerst von der Seite.",
+    "more": "Ältere Fotos zeigen",
+    "suggested": "Vorschlag:",
+    "useSuggestion": "Diese Beschreibung übernehmen",
+    "useSuggestionLabel": "Die vorgeschlagene Beschreibung für {name} übernehmen"
+  },
+  "failures": {
+    "missing_file": "Die Datei ist nicht angekommen. Bitte lade sie erneut hoch.",
+    "size_mismatch": "Die Datei ist unvollständig angekommen. Bitte lade sie erneut hoch.",
+    "not_an_image": "Diese Datei ist kein Foto, oder sie ist beschädigt.",
+    "unsupported_format": "Diese Art von Bild wird nicht angenommen. Verwende JPEG, PNG oder WebP.",
+    "too_many_pixels": "Dieses Bild hat mehr Pixel, als verarbeitet werden können.",
+    "not_processed": "Beim Erstellen der Größen ist bei uns etwas schiefgegangen. Bitte lade die Datei erneut hoch."
+  },
+  "removed": {
+    "heading": "Kürzlich entfernt",
+    "intro": "Diese Fotos lassen sich noch zurückholen. Eine Woche nach dem Entfernen wird ein Foto endgültig gelöscht, mit allen Größen, die daraus erstellt wurden.",
+    "until": "Zurückholen möglich bis {date}",
+    "restore": "Zurückholen",
+    "restoreLabel": "{name} zurückholen",
+    "erase": "Jetzt löschen",
+    "eraseLabel": "{name} jetzt endgültig löschen",
+    "erasing": "{name} wird endgültig gelöscht.",
+    "kept": "Es wurde nichts gelöscht.",
+    "confirm": {
+      "title": "Dieses Foto endgültig löschen?",
+      "description": "Das Original und alle daraus erstellten Größen werden aus dem Speicher gelöscht. Das lässt sich nicht rückgängig machen.",
+      "approve": "Endgültig löschen"
+    },
+    "facts": {
+      "file": "Foto",
+      "removed": "Entfernt am",
+      "otherwise": "Sonst gelöscht am"
+    }
+  },
+  "add": {
+    "open": "Zu einer Galerie hinzufügen",
+    "heading": "Zu einer Galerie hinzufügen",
+    "intro": "Die Fotos kommen in einen neuen Entwurf der Seite. Auf der Website ändert sich nichts, bis dieser Entwurf veröffentlicht wird.",
+    "none": "Noch hat keine Seite eine Galerie.",
+    "choose": "Galerie",
+    "gallery": "{page} ({path}), {pictures, plural, one {# Bild} other {# Bilder}}",
+    "needsDescription": "Beschreibe zuerst jedes ausgewählte Foto.",
+    "submit": "Als Entwurf hinzufügen",
+    "done": "{count, plural, one {# Foto ist} other {# Fotos sind}} in einem neuen Entwurf von „{page}“.",
+    "publish": "Unter „Seiten und Aussehen“ veröffentlichen",
+    "doneInEditor": "{count, plural, one {# Foto ist} other {# Fotos sind}} zu den Änderungen gekommen, die im Editor von „{page}“ warten."
+  }
+}

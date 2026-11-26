@@ -1,0 +1,81 @@
+{
+  "page": {
+    "title": "Vouchers",
+    "heading": "Vouchers",
+    "intro": "What the studio sells as vouchers on its site, the coupons that take something off, and the vouchers sold. A voucher-shop block on a page offers what is on sale."
+  },
+  "product": {
+    "heading": "Voucher products",
+    "none": "No voucher products yet.",
+    "add": "Add a voucher product",
+    "addTitle": "A new voucher product",
+    "editTitle": "Change the voucher product",
+    "edit": "Change",
+    "remove": "Remove",
+    "removed": "The product is removed.",
+    "restored": "The product is back.",
+    "saved": "The voucher product is saved.",
+    "kind": "Kind",
+    "kinds": {
+      "value": "An amount",
+      "session": "A session"
+    },
+    "name": "Name",
+    "description": "Description (optional)",
+    "price": "Price in {currency}, with VAT",
+    "rate": "VAT rate",
+    "amounts": "Amounts in {currency}",
+    "amountsHint": "One amount per line. The buyer chooses one of them.",
+    "validity": "Valid for how many months (optional)",
+    "validityHint": "Leave it empty for no end date. A short limit, such as two years, may not hold under Austrian law (OGH 7 Ob 22/12d).",
+    "onSale": "On sale on the site",
+    "onSaleShort": "on sale",
+    "offSale": "not on sale",
+    "noEnd": "no end date",
+    "months": "valid for {months} months"
+  },
+  "coupon": {
+    "heading": "Coupons",
+    "none": "No coupons yet.",
+    "used": "used {uses} of {max}",
+    "until": "until {day}",
+    "code": "Code",
+    "kind": "Takes off",
+    "kinds": {
+      "percent": "A percentage",
+      "amount": "An amount in {currency}"
+    },
+    "value": "How much",
+    "maxUses": "How often it can be used (optional)",
+    "validUntil": "Valid until (optional)",
+    "add": "Add the coupon",
+    "added": "The coupon is added."
+  },
+  "sold": {
+    "heading": "Vouchers sold",
+    "none": "No vouchers sold yet.",
+    "left": "{left} left of {value}",
+    "states": {
+      "usable": "can be used",
+      "spent": "spent",
+      "voided": "given back",
+      "expired": "expired"
+    },
+    "refund": "Give the money back",
+    "refundTitle": "Give the buyer their money back?",
+    "refundText": "Stripe returns what was paid to the card it came from, and the voucher can no longer be used. This cannot be undone here.",
+    "code": "Voucher",
+    "approve": "Approve & give back",
+    "refunding": "The money is on its way back."
+  },
+  "redeem": {
+    "open": "Redeem a voucher",
+    "title": "Redeem a voucher",
+    "code": "Voucher code",
+    "check": "Check the code",
+    "spend": "Redeem it",
+    "left": "{left} left",
+    "notUsable": "It cannot be used.",
+    "done": "The voucher paid {amount}."
+  }
+}

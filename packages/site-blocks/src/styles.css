@@ -1,0 +1,166 @@
+/*
+ * The public site's stylesheet (ADR 0013). It names no colour of its own:
+ * every colour, the corner radius and the typefaces are custom properties that
+ * the page sets inline from the studio's look (`lookCss`), so the brand is
+ * painted with the first byte and one stylesheet serves every studio.
+ *
+ * The app imports this after Tailwind and points Tailwind at this package's
+ * source, which is where the class names are.
+ */
+@theme inline {
+  --color-ground: var(--site-ground);
+  --color-band: var(--site-band);
+  --color-card: var(--site-card);
+  --color-ink: var(--site-ink);
+  --color-heading: var(--site-heading);
+  --color-muted: var(--site-muted);
+  --color-line: var(--site-line);
+  --color-brand: var(--site-brand);
+  --color-brand-strong: var(--site-brand-strong);
+  --color-on-brand: var(--site-on-brand);
+  --color-accent: var(--site-accent);
+  --radius-site: var(--site-radius);
+  --font-heading: var(--site-font-heading);
+  --font-body: var(--site-font-body);
+}
+
+/*
+ * The layout is the second half of a look. Most of a block is the same in both;
+ * where the two differ, a class says so: `editorial:text-left`.
+ */
+@custom-variant editorial (&:where([data-layout='editorial'] *));
+@custom-variant classic (&:where([data-layout='classic'] *));
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--site-ground);
+    color: var(--site-ink);
+    font-family: var(--site-font-body);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    /*
+     * A word too long for its line breaks instead of pushing the page sideways.
+     * It matters on a phone, in German, and wherever a device's own typeface is
+     * wider than the one a page was looked at with.
+     */
+    overflow-wrap: anywhere;
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: var(--site-heading);
+    font-family: var(--site-font-heading);
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
+
+  /* One focus ring everywhere, in the studio's own colour, never removed. */
+  :focus-visible {
+    outline: 2px solid var(--site-brand);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* A link to a block scrolls it into view with some air above it. */
+  [data-block] {
+    scroll-margin-top: 1rem;
+  }
+}
+
+/*
+ * A gallery of photographs in columns, each at its own aspect ratio.
+ *
+ * The page says which column each photograph is in and how many rows tall it
+ * is (see parts/masonry.ts). A row is a fixed fraction of the gallery's own
+ * width, so the same numbers hold on every screen. There are four arrangements:
+ * a and b are the classic layout on a narrow and a wide screen, c and d the
+ * editorial one. Each photograph carries its place in all four.
+ */
+.site-gallery {
+  container-type: inline-size;
+}
+
+.site-gallery > ul {
+  --columns: 2;
+  --gap: var(--gap-a);
+  --row: calc(100cqw / var(--rows));
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  grid-auto-rows: var(--row);
+  /* Each photograph takes the first free place in its own column. */
+  grid-auto-flow: row dense;
+  column-gap: calc(var(--gap) * var(--row));
+}
+
+.site-gallery > ul > li {
+  grid-column: var(--col-a);
+  grid-row-end: span var(--span-a);
+  /* The space below a photograph is part of its rows. */
+  padding-bottom: calc(var(--gap) * var(--row));
+}
+
+.site-gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+[data-layout='editorial'] .site-gallery > ul {
+  --gap: var(--gap-c);
+}
+
+[data-layout='editorial'] .site-gallery > ul > li {
+  grid-column: var(--col-c);
+  grid-row-end: span var(--span-c);
+}
+
+@container (min-width: 44rem) {
+  .site-gallery > ul {
+    --columns: 3;
+    --gap: var(--gap-b);
+  }
+
+  .site-gallery > ul > li {
+    grid-column: var(--col-b);
+    grid-row-end: span var(--span-b);
+  }
+
+  [data-layout='editorial'] .site-gallery > ul {
+    --gap: var(--gap-d);
+  }
+
+  [data-layout='editorial'] .site-gallery > ul > li {
+    grid-column: var(--col-d);
+    grid-row-end: span var(--span-d);
+  }
+}
+
+/* Moving from page to page cross-fades in browsers that can; the others just load the page. */
+@view-transition {
+  navigation: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

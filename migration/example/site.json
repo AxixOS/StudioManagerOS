@@ -1,0 +1,92 @@
+{
+  "footer": {
+    "de": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 3
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Sichern Sie sich einen Gutschein im Wert von 50 € für Ihr nächstes Shooting."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Lichtwerk Fotostudio, Beispielstadt. "
+            },
+            {
+              "type": "text",
+              "text": "hallo@lichtwerk.example",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "mailto:hallo@lichtwerk.example"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Intern",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/intern/kalender"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": " · "
+            },
+            {
+              "type": "text",
+              "text": "Impressum",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/impressum"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": " · "
+            },
+            {
+              "type": "text",
+              "text": "Instagram",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://social.example/lichtwerk"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "analyticsId": null
+}

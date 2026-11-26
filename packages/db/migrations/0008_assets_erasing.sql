@@ -1,0 +1,2 @@
+ALTER TABLE "assets" ADD COLUMN "erasing_since" timestamp with time zone;--> statement-breakpoint
+ALTER TABLE "assets" ADD CONSTRAINT "assets_erasing_was_removed" CHECK ("assets"."erasing_since" is null or "assets"."deleted_at" is not null);

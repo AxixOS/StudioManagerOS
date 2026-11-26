@@ -1,0 +1,51 @@
+{
+  "title": "Leistungen & Preise",
+  "heading": "Leistungen & Preise",
+  "intro": "Was {studio} anbietet, mit einem Preis, wo du einen nennst. Das ist die eine Preisliste des Studios.",
+  "add": "Leistung hinzufügen",
+  "readOnly": "Nur Inhaber:innen und Teammitglieder können diese Liste ändern.",
+  "fromSite": {
+    "notice": "{count, plural, one {# Eintrag wurde von deiner alten Website gelesen und seitdem nicht geändert.} other {# Einträge wurden von deiner alten Website gelesen und seitdem nicht geändert.}} Namen und Preise stehen so da, wie deine Website sie nennt; es wurde nichts geschätzt. Wenn du einen Eintrag speicherst, gilt er als durchgesehen.",
+    "badge": "Von deiner Website"
+  },
+  "list": {
+    "heading": "Was du anbietest",
+    "none": "Auf der Liste steht noch nichts.",
+    "service": "Leistung",
+    "price": "Preis",
+    "noPrice": "Kein Preis genannt",
+    "from": "ab {price}",
+    "edit": "Bearbeiten",
+    "editLabel": "{service} bearbeiten",
+    "remove": "Entfernen",
+    "removeLabel": "{service} entfernen",
+    "removed": "{service} wurde von der Liste genommen.",
+    "restored": "{service} steht wieder auf der Liste."
+  },
+  "removed": {
+    "heading": "Von der Liste genommen",
+    "intro": "Diese Einträge sind aufbewahrt und können zurückgeholt werden.",
+    "restore": "Zurückholen",
+    "restoreLabel": "{service} zurückholen"
+  },
+  "form": {
+    "addTitle": "Leistung hinzufügen",
+    "editTitle": "Diese Leistung ändern",
+    "name": "Name",
+    "description": "Beschreibung",
+    "descriptionHint": "Freiwillig. Ein oder zwei Sätze.",
+    "priceKind": "Preis",
+    "kinds": {
+      "none": "Kein Preis genannt",
+      "fixed": "Ein fester Preis",
+      "from": "Ein niedrigster Preis („ab“)"
+    },
+    "amount": "Betrag in {currency}",
+    "amountHint": "Zum Beispiel 290 oder 290,50",
+    "saved": "{service} ist gespeichert."
+  },
+  "sources": {
+    "heading": "Woher Anfragen kommen",
+    "intro": "Eine erste Liste, um festzuhalten, woher eine Anfrage kam."
+  }
+}

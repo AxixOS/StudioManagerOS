@@ -1,0 +1,65 @@
+{
+  "connect": {
+    "preparing": "Preparing the link to Stripe…"
+  },
+  "page": {
+    "title": "Payments",
+    "heading": "Payments by card",
+    "intro": "Clients pay an invoice by card through the studio’s own Stripe account. The money goes straight to the studio; the platform holds no key of the studio’s and takes no fee.",
+    "link": "Payments by card"
+  },
+  "account": {
+    "heading": "The studio’s Stripe account",
+    "intro": "Stripe asks who the studio is and where payouts go. That happens on Stripe’s own pages; the platform keeps only the account’s number.",
+    "notConnected": "Not connected yet.",
+    "active": "Connected. Clients can pay by card.",
+    "pending": "Connected. Stripe is checking the details; cards can be taken once it is done.",
+    "unfinished": "Connected, but Stripe still needs {due, plural, one {one thing} other {# things}} before cards can be taken.",
+    "failed": "Stripe could not be reached. Try again in a moment.",
+    "connect": "Connect Stripe",
+    "continue": "Continue at Stripe",
+    "check": "Check again",
+    "checking": "Asking Stripe again…"
+  },
+  "receipts": {
+    "heading": "Receipts",
+    "intro": "After each payment by card, the client gets a receipt by email.",
+    "on": "Receipts are on.",
+    "off": "Receipts are off.",
+    "start": "Switch receipts on",
+    "stop": "Switch receipts off",
+    "stopped": "Receipts are off.",
+    "confirmTitle": "Switch receipts on?",
+    "confirmText": "From now on, every client who pays by card gets a receipt by email, without asking each time.",
+    "approve": "Approve & switch on",
+    "started": "Receipts are on."
+  },
+  "send": {
+    "open": "Send to the client",
+    "title": "Send this invoice?",
+    "text": "The client gets an email with a link to read the invoice and pay it by card. A link sent earlier stops working.",
+    "to": "To",
+    "balance": "Still open",
+    "approve": "Approve & send",
+    "done": "The invoice is on its way."
+  },
+  "refund": {
+    "open": "Refund",
+    "title": "Refund a card payment",
+    "text": "The money goes back to the card it came from. A credit note for the same amount follows once Stripe confirms.",
+    "amount": "Amount in {currency}",
+    "next": "Continue",
+    "confirmTitle": "Give this money back?",
+    "confirmText": "Stripe sends it back to the client’s card. This cannot be undone here.",
+    "amountLabel": "Refund",
+    "approve": "Approve & refund",
+    "done": "The refund is on its way.",
+    "list": "Refunds",
+    "status": {
+      "requested": "asked of Stripe",
+      "pending": "on its way",
+      "succeeded": "given back",
+      "failed": "failed"
+    }
+  }
+}

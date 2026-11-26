@@ -1,0 +1,78 @@
+{
+  "page": {
+    "title": "Abzüge",
+    "heading": "Abzüge",
+    "intro": "Kundinnen und Kunden bestellen Abzüge von Galeriefotos im Portal des Studios und zahlen zuerst; das eigene WHCC-Konto des Studios druckt sie und schickt sie in den Vereinigten Staaten direkt hin. Die Preise sind die des Studios.",
+    "notUsd": "WHCC druckt in den Vereinigten Staaten und wird in Dollar bezahlt. Dieses Studio arbeitet in {currency} und kann Abzüge erst verkaufen, wenn ein Labor in seiner Währung dazukommt."
+  },
+  "connect": {
+    "heading": "WHCC-Konto",
+    "none": "Noch kein WHCC-Konto verbunden.",
+    "connecting": "Wird verbunden: Der Schlüssel wird geprüft und der Katalog gelesen.",
+    "connected": "Verbunden. Der Katalog ist gelesen, und das Labor meldet, wo jede Bestellung steht.",
+    "refused": "WHCC hat diesen Schlüssel nicht angenommen. Prüfe ihn bei WHCC unter Connected Accounts und gib ihn neu ein.",
+    "unreachable": "WHCC war nicht erreichbar. Versuch es gleich noch einmal.",
+    "key": "API-Schlüssel",
+    "keyHint": "Aus WHCCs Connected Accounts. Er wird versiegelt aufbewahrt und nie wieder angezeigt.",
+    "connect": "Verbinden",
+    "again": "Mit neuem Schlüssel verbinden",
+    "saved": "Der Schlüssel ist gespeichert; das Konto wird verbunden."
+  },
+  "add": {
+    "noCatalogue": "Sobald das WHCC-Konto verbunden ist, erscheint hier sein Katalog.",
+    "product": "Abzug und Größe",
+    "name": "Name für Kundinnen und Kunden",
+    "price": "Preis in USD",
+    "add": "Diesen Abzug verkaufen",
+    "saved": "Der Abzug ist im Verkauf."
+  },
+  "list": {
+    "heading": "Abzüge im Verkauf",
+    "none": "Noch keine Abzüge im Verkauf.",
+    "lab": "WHCC verlangt {price}; das Doppelte wäre {suggested}",
+    "offSale": "nicht im Verkauf",
+    "price": "Preis in USD",
+    "save": "Speichern",
+    "saved": "Der Preis ist gespeichert.",
+    "remove": "Entfernen",
+    "removeNamed": "{name} entfernen",
+    "removed": "{name} ist nicht mehr im Verkauf."
+  },
+  "terms": {
+    "heading": "Versand und Steuer",
+    "shipping": "Versand pro Bestellung, in USD",
+    "tax": "Umsatzsteuer auf Abzüge, in %",
+    "taxHint": "0 für keine. Kommt auf Abzüge und Versand dazu und wird vor dem Zahlen gezeigt.",
+    "returnAddress": "Rücksendeadresse auf dem Etikett (optional, nur USA)",
+    "name": "Name",
+    "addr1": "Straße und Hausnummer",
+    "addr2": "Suite (optional)",
+    "city": "Stadt",
+    "state": "Bundesstaat",
+    "zip": "ZIP-Code",
+    "save": "Speichern",
+    "saved": "Die Bedingungen sind gespeichert."
+  },
+  "orders": {
+    "heading": "Bestellungen von Abzügen",
+    "none": "Noch keine Bestellungen.",
+    "tracking": "Verfolgen: {carrier} {number}",
+    "retry": "Erneut aufgeben",
+    "retryTitle": "Diese Bestellung erneut aufgeben?",
+    "retryText": "Dieselbe Bestellung geht noch einmal an WHCC, unter demselben Schlüssel, sodass sie nie doppelt aufgegeben wird. WHCC belastet dafür die Karte des Studios.",
+    "print": "Abzug",
+    "retryApprove": "Erneut aufgeben",
+    "retried": "Die Bestellung ist wieder unterwegs zu WHCC."
+  },
+  "status": {
+    "awaiting_payment": "wartet auf Zahlung",
+    "paid": "bezahlt, geht ans Labor",
+    "placing": "geht ans Labor",
+    "placed": "beim Labor",
+    "accepted": "wird gedruckt",
+    "rejected": "vom Labor abgelehnt",
+    "shipped": "verschickt",
+    "cancelled": "storniert",
+    "failed": "konnte nicht aufgegeben werden"
+  }
+}

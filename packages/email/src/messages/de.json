@@ -1,0 +1,180 @@
+{
+  "magicLink": {
+    "subject": "Bei {product} anmelden",
+    "preview": "Dein Anmeldelink für {product}",
+    "heading": "Bei {product} anmelden",
+    "body": "Mit dem Button unten meldest du dich an. Der Link funktioniert einmal und läuft in {minutes} Minuten ab.",
+    "button": "Anmelden",
+    "fallback": "Oder kopiere diese Adresse in deinen Browser:",
+    "ignore": "Wenn du das nicht angefordert hast, kannst du diese E-Mail ignorieren. Ohne den Link kann sich niemand anmelden."
+  },
+  "invitation": {
+    "subject": "Einladung zu {studio} auf {product}",
+    "preview": "{studio} auf {product} beitreten",
+    "heading": "{studio} beitreten",
+    "body": "{hasInviter, select, true {{inviter} hat dich eingeladen} other {Du bist eingeladen}}, bei {studio} auf {product} mitzuarbeiten, als {role, select, owner {Inhaber:in} staff {Teammitglied} other {Assistenz}}.",
+    "steps": "Öffne die Einladung, melde dich mit dieser Adresse an ({email}) und nimm sie an.",
+    "button": "Einladung ansehen",
+    "fallback": "Oder kopiere diese Adresse in deinen Browser:",
+    "expires": "Die Einladung ist bis {date} gültig.",
+    "ignore": "Wenn du {studio} nicht kennst, kannst du diese E-Mail ignorieren."
+  },
+  "lead": {
+    "subject": "Neue Anfrage von {name}",
+    "preview": "{name} hat {studio} geschrieben",
+    "heading": "Neue Anfrage",
+    "body": "{name} hat {studio} am {date} {form, select, waiting {für die Warteliste} manual {} assistant {über einen KI-Assistenten und fragt nach einem Termin} other {über das Kontaktformular}} geschrieben{hasPage, select, true { (Seite {page})} other {}}.",
+    "button": "Anfrage öffnen",
+    "fallback": "Oder kopiere diese Adresse in deinen Browser:",
+    "privacy": "Was geschrieben wurde, findest du im Studio, nicht in dieser E-Mail."
+  },
+  "booking": {
+    "where": "Ort: {where}",
+    "until": "Bis {until} kannst du den Termin selbst ändern oder absagen. Danach melde dich bitte bei {studio}.",
+    "change": "Ändern kannst du ihn über den Link in deiner Bestätigung, bis {until}.",
+    "tooLate": "Möchtest du den Termin jetzt noch ändern oder absagen, melde dich bitte bei {studio}.",
+    "fallback": "Oder kopiere diese Adresse in deinen Browser:"
+  },
+  "bookingConfirmed": {
+    "subject": "Gebucht: {type} am {when}",
+    "preview": "Deine Buchung bei {studio}",
+    "heading": "Dein Termin ist bestätigt",
+    "body": "{type} bei {studio}, am {when}.",
+    "button": "Ändern oder absagen"
+  },
+  "bookingReminder": {
+    "subject": "Morgen: {type} bei {studio}",
+    "preview": "Bis morgen",
+    "heading": "Bis morgen",
+    "body": "{type} bei {studio}, am {when}.",
+    "button": "Ändern oder absagen"
+  },
+  "bookingMoved": {
+    "subject": "Verschoben: {type} auf {when}",
+    "preview": "Dein Termin bei {studio} wurde verschoben",
+    "heading": "Dein Termin wurde verschoben",
+    "body": "{type} bei {studio} ist jetzt am {when}.",
+    "button": "Ändern oder absagen"
+  },
+  "bookingCancelled": {
+    "subject": "Abgesagt: {type} am {when}",
+    "preview": "Dein Termin bei {studio} ist abgesagt",
+    "heading": "Dein Termin ist abgesagt",
+    "body": "{type} bei {studio}, am {when}, ist abgesagt.",
+    "button": "Neu buchen"
+  },
+  "bookingOwner": {
+    "subject": "Neue Buchung: {client}, {type}",
+    "preview": "{client} hat {type} gebucht",
+    "heading": "Neue Buchung",
+    "body": "{client} hat {type} für {when} gebucht.",
+    "button": "Kalender öffnen"
+  },
+  "invoiceReminder": {
+    "subject": "Erinnerung: Rechnung {number} von {studio} ist am {due} fällig",
+    "subjectOverdue": "Überfällig: Rechnung {number} von {studio}",
+    "preview": "{balance} noch offen auf Rechnung {number}",
+    "heading": "Eine Erinnerung an Rechnung {number}",
+    "body": "Rechnung {number} von {studio} ist am {due} fällig. Offen sind noch {balance}.",
+    "bodyOverdue": "Rechnung {number} von {studio} war am {due} fällig. Offen sind noch {balance}.",
+    "payTo": "Bezahlen kannst du auf dieses Konto:",
+    "reference": "Verwendungszweck: {number}",
+    "paidAlready": "Hast du inzwischen bezahlt, ist diese E-Mail erledigt."
+  },
+  "invoiceSent": {
+    "subject": "Rechnung {number} von {studio}",
+    "preview": "{balance} zu zahlen auf Rechnung {number}",
+    "heading": "Rechnung {number}",
+    "body": "Hallo {client}, hier ist Rechnung {number} von {studio} über {total}.",
+    "open": "Offen sind noch {balance}.",
+    "openUntil": "Offen sind noch {balance}, fällig am {due}.",
+    "button": "Rechnung ansehen und bezahlen",
+    "fallback": "Oder kopiere diese Adresse in deinen Browser:"
+  },
+  "paymentReceipt": {
+    "subject": "Zahlung erhalten: Rechnung {number}",
+    "preview": "{amount} erhalten für Rechnung {number}",
+    "heading": "Danke für deine Zahlung",
+    "body": "{studio} hat am {day} {amount} per Karte erhalten, für Rechnung {number}.",
+    "settled": "Auf dieser Rechnung ist nichts mehr offen.",
+    "stillOpen": "Auf dieser Rechnung sind noch {balance} offen."
+  },
+  "voucherBuyer": {
+    "subject": "Dein Gutschein von {studio}",
+    "preview": "{product}: dein Gutschein ist angehängt",
+    "heading": "Dein Gutschein",
+    "body": "Danke, {buyer}. Dein Gutschein von {studio} für {product} ist als PDF angehängt, zum Ausdrucken oder Weitergeben.",
+    "code": "Gutscheincode:",
+    "closing": "Nenne den Code bei der Buchung oder in deiner Anfrage."
+  },
+  "voucherGift": {
+    "subject": "Ein Gutschein für dich von {buyer}",
+    "preview": "{buyer} schenkt dir einen Gutschein von {studio}",
+    "heading": "Ein Gutschein für dich",
+    "body": "{buyer} schenkt dir einen Gutschein von {studio}: {product}. Er ist als PDF angehängt.",
+    "code": "Gutscheincode:",
+    "closing": "Nenne den Code bei der Buchung oder in deiner Anfrage."
+  },
+  "voucherPlanned": {
+    "subject": "Dein Geschenkgutschein von {studio} ist unterwegs",
+    "preview": "{recipient} bekommt ihn am {day}",
+    "heading": "Dein Geschenk ist bereit",
+    "body": "Danke, {buyer}. {recipient} bekommt den Gutschein für {product} von {studio} am {day} per E-Mail, mit dem PDF.",
+    "code": "Gutscheincode:",
+    "closing": "Die Zahlung findest du auf deiner Kartenabrechnung als Zahlung an {studio}."
+  },
+  "portalLink": {
+    "askedSubject": "Dein Anmeldelink für {studio}",
+    "askedPreview": "Melde dich an und sieh, was {studio} für dich hat",
+    "askedHeading": "Anmelden bei {studio}",
+    "askedBody": "Mit dem Knopf unten siehst du deine Galerien, Rechnungen und Termine bei {studio}.",
+    "askedButton": "Anmelden",
+    "gallerySubject": "Deine Fotos von {studio}: {gallery}",
+    "galleryPreview": "{gallery} ist bereit",
+    "galleryHeading": "{gallery}",
+    "galleryBody": "{studio} hat deine Fotos für dich online gestellt.{hasDay, select, true { Du kannst sie bis {day} ansehen.} other {}}",
+    "galleryButton": "Galerie öffnen",
+    "reminderSubject": "{gallery} schließt am {day}",
+    "reminderPreview": "Deine Fotos von {studio} sind bis {day} online",
+    "reminderHeading": "{gallery} schließt bald",
+    "reminderBody": "Deine Fotos von {studio} kannst du bis {day} ansehen und herunterladen. Danach schließt die Galerie.",
+    "reminderButton": "Galerie öffnen",
+    "contractSubject": "{studio} schickt dir einen Vertrag zum Unterschreiben: {title}",
+    "contractPreview": "Lies und unterschreibe {title} bis {day}",
+    "contractHeading": "{title}",
+    "contractBody": "{studio} hat dir einen Vertrag zum Lesen und Unterschreiben geschickt. Du kannst ihn bis {day} unterschreiben.",
+    "contractButton": "Lesen und unterschreiben",
+    "questionnaireSubject": "Ein paar Fragen von {studio}: {title}",
+    "questionnairePreview": "Beantworte {title} bis {day}",
+    "questionnaireHeading": "{title}",
+    "questionnaireBody": "{studio} möchte vor deinem Shooting ein paar Dinge wissen. Du kannst bis {day} antworten.",
+    "questionnaireButton": "Fragen beantworten",
+    "questionnaireReminderSubject": "{title}: offen bis {day}",
+    "questionnaireReminderPreview": "{studio} wartet noch auf deine Antworten",
+    "questionnaireReminderHeading": "{title} schließt bald",
+    "questionnaireReminderBody": "{studio} wartet noch auf deine Antworten. Du kannst bis {day} antworten.",
+    "questionnaireReminderButton": "Fragen beantworten",
+    "fallback": "Oder kopiere diese Adresse in deinen Browser:",
+    "once": "Der Link funktioniert einmal, {unit, select, minutes {{minutes} Minuten} other {{days} Tage}} lang. Danach kannst du auf der Anmeldeseite einen neuen anfordern.",
+    "ignore": "Wenn du das nicht angefordert hast, kannst du diese E-Mail ignorieren. Ohne den Link kann sich niemand anmelden."
+  },
+  "selection": {
+    "subject": "{count, plural, one {# Foto} other {# Fotos}} aus {gallery} ausgewählt",
+    "preview": "{who} hat eine Auswahl geschickt",
+    "heading": "Eine Auswahl aus {gallery}",
+    "body": "{who} hat {count, plural, one {# Foto} other {# Fotos}} aus {gallery} ausgewählt und die Auswahl an {studio} geschickt.",
+    "button": "Galerie öffnen",
+    "fallback": "Oder kopiere diese Adresse in deinen Browser:"
+  },
+  "contractExecuted": {
+    "subject": "Dein unterschriebener Vertrag: {title}",
+    "preview": "{title}, unterschrieben von dir und {studio}",
+    "heading": "{title} ist unterschrieben",
+    "body": "Hallo {client}, du und {studio} habt {title} unterschrieben. Der unterschriebene Vertrag ist als PDF angehängt, mit dem Protokoll, wer wann unterschrieben hat.",
+    "hash": "Der SHA-256 des Unterschriebenen: {hash}"
+  },
+  "studioMessage": {
+    "why": "Du bekommst diese E-Mail als Kundin oder Kunde von {studio}.",
+    "unsubscribe": "Diese E-Mails abbestellen"
+  }
+}

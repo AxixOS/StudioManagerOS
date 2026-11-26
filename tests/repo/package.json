@@ -1,0 +1,18 @@
+{
+  "name": "@studio/repo-checks",
+  "version": "0.0.0",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@studio/config": "workspace:*",
+    "@studio/core": "workspace:*",
+    "@types/node": "^26.6.6",
+    "vitest": "^5.1.0"
+  }
+}

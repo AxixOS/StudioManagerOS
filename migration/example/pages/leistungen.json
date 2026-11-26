@@ -1,0 +1,117 @@
+{
+  "path": "/leistungen",
+  "locale": "de",
+  "title": "Leistungen",
+  "seoTitle": "Leistungen – Lichtwerk Fotostudio",
+  "seoDescription": null,
+  "navOrder": 1,
+  "blocks": [
+    {
+      "type": "hero",
+      "id": "hero",
+      "heading": "Leistungen",
+      "actions": []
+    },
+    {
+      "type": "rich-text",
+      "id": "text-1",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Familienshooting"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eine Stunde im Studio oder im Park, für zwei bis acht Personen."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "rich-text",
+      "id": "text-2",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Neugeborenen-Shooting"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "In den ersten zwei Wochen, in aller Ruhe und im warmen Studio."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "rich-text",
+      "id": "text-3",
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Business-Porträt"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Porträts für Website, Presse und Bewerbung."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Pakete werden geladen…"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "problems": [],
+  "words": 37
+}

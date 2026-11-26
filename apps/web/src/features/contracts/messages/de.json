@@ -1,0 +1,119 @@
+{
+  "page": {
+    "title": "Verträge",
+    "heading": "Verträge",
+    "intro": "Verträge und Modelfreigaben, die deine Kundinnen und Kunden in ihrem Portal unterschreiben und du hier gegenzeichnest.",
+    "templates": "Vorlagen",
+    "questionnaires": "Fragebögen",
+    "none": "Noch keine Verträge.",
+    "sent": "versendet am {day}"
+  },
+  "status": {
+    "draft": "Entwurf",
+    "sent": "Wartet auf die Kundin oder den Kunden",
+    "signed": "Von der Kundin oder dem Kunden unterschrieben: gegenzeichnen",
+    "executed": "Von beiden unterschrieben",
+    "declined": "Abgelehnt",
+    "expired": "Nicht rechtzeitig unterschrieben"
+  },
+  "new": {
+    "client": "Kundin oder Kunde",
+    "template": "Vorlage",
+    "choose": "Auswählen …",
+    "create": "Vertrag beginnen",
+    "noClients": "Ein Vertrag ist für eine Kundin oder einen Kunden. Lege zuerst jemanden an.",
+    "noTemplates": "Ein Vertrag beginnt mit einer Vorlage. Lege zuerst unter Vorlagen eine an."
+  },
+  "template": {
+    "name": "Name",
+    "locale": "Sprache",
+    "locales": {
+      "en": "Englisch",
+      "de": "Deutsch"
+    },
+    "body": "Text",
+    "bodyHint": "Eine Zeile, die mit „# “ beginnt, ist eine Überschrift; eine Leerzeile beginnt einen neuen Absatz. Felder stehen in eckigen Klammern, etwa [Client Name].",
+    "fields": "Verfügbare Felder",
+    "save": "Vorlage speichern",
+    "saved": "Vorlage gespeichert."
+  },
+  "fields": {
+    "studio-name": "Name des Studios",
+    "studio-email": "E-Mail des Studios",
+    "studio-phone": "Telefon des Studios",
+    "studio-address": "Adresse des Studios",
+    "city-name": "Ort",
+    "state-country": "Land",
+    "client-name": "Name der Kundin oder des Kunden",
+    "client-email": "E-Mail der Kundin oder des Kunden",
+    "client-phone": "Telefon der Kundin oder des Kunden",
+    "session-date": "Tag des Shootings",
+    "session-type": "Art des Shootings",
+    "session-location": "Ort des Shootings",
+    "total-fee": "Honorar",
+    "retainer-amount": "Anzahlung",
+    "balance-amount": "Restbetrag",
+    "final-due-date": "Restbetrag fällig bis",
+    "today": "Tag des Versands"
+  },
+  "templates": {
+    "title": "Vertragsvorlagen",
+    "heading": "Vorlagen",
+    "intro": "Womit deine Verträge beginnen. Ein Vertrag behält seine eigene Kopie: Eine geänderte Vorlage ändert keinen bereits versendeten Vertrag.",
+    "draftWording": "Die Startvorlagen sind ein Entwurf: Der Wortlaut ist noch nicht anwaltlich geprüft. Prüfe ihn oder lass ihn prüfen, bevor jemand unterschreibt.",
+    "new": "Neue Vorlage",
+    "addStarters": "Startvorlagen hinzufügen",
+    "added": "Die Startvorlagen wurden hinzugefügt.",
+    "none": "Noch keine Vorlagen.",
+    "starter": "Startvorlage",
+    "archived": "archiviert",
+    "archive": "Archivieren",
+    "restore": "Zurückholen",
+    "archivedDone": "Vorlage archiviert.",
+    "unknownFields": "Felder, die es nicht gibt: {fields}"
+  },
+  "editor": {
+    "title": "Titel",
+    "values": "Felder",
+    "valuesIntro": "Was die App weiß, füllt jedes Feld. Tippe hier, um etwas anderes einzusetzen.",
+    "known": "Gefüllt mit: {value}",
+    "nothingKnown": "Nichts bekannt: bitte eintippen.",
+    "body": "Text",
+    "save": "Speichern",
+    "saved": "Gespeichert.",
+    "problems": "Bevor er versendet werden kann",
+    "problemMissing": "{field} hat noch keinen Wert ({token}).",
+    "problemUnknown": "{token} ist kein Feld. Bitte im Text korrigieren.",
+    "problemEmpty": "Der Vertrag hat keinen Text."
+  },
+  "send": {
+    "open": "Zum Unterschreiben senden",
+    "title": "Diesen Vertrag senden?",
+    "text": "Die Kundin oder der Kunde bekommt einen Link, um ihn im Portal zu lesen und zu unterschreiben. Danach kann sein Inhalt nicht mehr geändert werden.",
+    "contract": "Vertrag",
+    "to": "An",
+    "lastDay": "Unterschreiben bis",
+    "approve": "Senden",
+    "done": "Versendet. Er wartet auf die Unterschrift."
+  },
+  "detail": {
+    "until": "kann bis {day} unterschrieben werden",
+    "declined": "Die Kundin oder der Kunde hat diesen Vertrag abgelehnt.",
+    "declinedBecause": "Die Kundin oder der Kunde hat diesen Vertrag abgelehnt: „{reason}“",
+    "download": "Unterschriebenes PDF herunterladen",
+    "pdfHash": "SHA-256 des PDFs:",
+    "printing": "Das unterschriebene PDF wird erstellt.",
+    "preview": "Vorschau, so wie die Kundin oder der Kunde ihn liest",
+    "sent": "Der Vertrag, wie er versendet wurde"
+  },
+  "countersign": {
+    "heading": "Für das Studio gegenzeichnen",
+    "intro": "Die Kundin oder der Kunde hat unterschrieben. Deine Unterschrift schließt den Vertrag ab, und das unterschriebene PDF geht per E-Mail hinaus.",
+    "name": "Dein vollständiger Name",
+    "signature": "Unterschrift",
+    "signatureHint": "Tippe deinen Namen als Unterschrift.",
+    "submit": "Gegenzeichnen",
+    "needsConsent": "Zum Unterschreiben bitte das Kästchen ankreuzen.",
+    "done": "Gegengezeichnet. Der unterschriebene Vertrag ist unterwegs."
+  }
+}

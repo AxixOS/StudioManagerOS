@@ -1,0 +1,18 @@
+# The trial stack's front door (ADR 0065): everything on *.localhost:8080, plain HTTP.
+# The admin, the files, and every studio's site by its own host name.
+{
+	auto_https off
+	admin off
+}
+
+http://app.localhost:8080 {
+	reverse_proxy web:3000
+}
+
+http://files.localhost:8080 {
+	reverse_proxy store:25439
+}
+
+http://*.localhost:8080 {
+	reverse_proxy web:3000
+}

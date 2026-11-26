@@ -1,0 +1,569 @@
+{
+  "title": "Website",
+  "heading": "Website",
+  "intro": "Die öffentliche Website von {studio}: ihre Seiten und ihr Aussehen.",
+  "tabs": {
+    "label": "Website",
+    "pages": "Seiten und Aussehen",
+    "photographs": "Fotos",
+    "import": "Website übernehmen",
+    "redirects": "Umgezogene Adressen",
+    "legal": "Rechtliches",
+    "footer": "Fußzeile"
+  },
+  "preview": {
+    "label": "Vorschau",
+    "banner": "Das ist eine Vorschau auf Entwürfe. Besucher sehen diese Seiten noch nicht.",
+    "leave": "Vorschau verlassen"
+  },
+  "view": "Website ansehen",
+  "noHost": "Dieses Studio hat noch keine öffentliche Adresse.",
+  "unchanged": "Es wurde nichts geändert.",
+  "noSite": {
+    "heading": "Unter dieser Adresse gibt es keine Website",
+    "body": "Hier ist keine Studio-Website zu finden. Vielleicht stimmt die Adresse nicht."
+  },
+  "pages": {
+    "heading": "Seiten",
+    "intro": "Öffentlich ist eine Seite nur in der Version, die veröffentlicht wurde. Neuere Versionen warten hier, bis jemand sie veröffentlicht.",
+    "none": "Diese Website hat noch keine Seiten. Die ersten kommen mit der Einrichtung und dem Editor.",
+    "page": "Seite",
+    "address": "Adresse",
+    "language": "Sprache",
+    "status": "Status",
+    "live": "Online",
+    "draft": "Entwurf",
+    "waiting": "Version {version} ist nicht veröffentlicht",
+    "publish": "Veröffentlichen",
+    "publishLabel": "{page} veröffentlichen",
+    "unpublish": "Offline nehmen",
+    "unpublishLabel": "{page} offline nehmen",
+    "published": "{page} ist online.",
+    "unpublished": "{page} ist offline.",
+    "facts": {
+      "page": "Seite",
+      "address": "Adresse",
+      "version": "Version",
+      "replaces": "Ersetzt",
+      "replacesVersion": "Version {version}, die jetzt online ist",
+      "replacesNothing": "nichts: Die Seite ist noch nicht online",
+      "endsRedirect": "Diese Adresse führt",
+      "endsRedirectValue": "heute zu {to}. Die Seite tritt an ihre Stelle.",
+      "redirects": "Hierher führen",
+      "redirectsValue": "{count, plural, one {# weitere Adresse, die dann auch bei „nicht gefunden“ endet} other {# weitere Adressen, die dann auch bei „nicht gefunden“ enden}}"
+    },
+    "confirmPublish": {
+      "title": "Diese Seite veröffentlichen?",
+      "description": "Alle Besucher sehen diese Version sofort. Bisher wurde nichts veröffentlicht.",
+      "approve": "Freigeben & veröffentlichen"
+    },
+    "confirmUnpublish": {
+      "title": "Diese Seite offline nehmen?",
+      "description": "Besucher erhalten unter dieser Adresse „nicht gefunden“. Die Seite und ihre Versionen bleiben erhalten.",
+      "approve": "Freigeben & offline nehmen"
+    },
+    "edit": "Bearbeiten",
+    "editLabel": "{page} bearbeiten",
+    "changes": "Änderungen im Editor",
+    "kinds": {
+      "page": "Seite",
+      "landing": "Landingpage",
+      "post": "Blogbeitrag"
+    },
+    "kindNotes": {
+      "page": "Eine Seite deiner Website, die im Menü stehen kann.",
+      "landing": "Eine Seite, auf der jemand von einer Anzeige oder einem Link aus ankommt. Eine Landingpage steht in keinem Menü und zeigt keines, damit das Eine, worum sie bittet, der einzige Weg weiter ist.",
+      "post": "Ein Eintrag deines Blogs. Er trägt den Tag, an dem er zum ersten Mal öffentlich war, und erscheint überall, wo eine Seite deine Beiträge auflistet."
+    },
+    "new": {
+      "open": "Neue Seite",
+      "title": "Seite hinzufügen",
+      "description": "Die Seite beginnt als Entwurf mit einem Namen und sonst nichts. Außerhalb sieht sie niemand, bis du sie veröffentlichst.",
+      "kind": "Was sie ist",
+      "name": "Name der Seite",
+      "addressHint": "Kleingeschriebene Wörter mit Bindestrichen, wie /familien-shootings. Die Adresse folgt dem Namen, bis du eine eigene tippst.",
+      "inMenu": "Im Menü der Website zeigen",
+      "submit": "Hinzufügen und schreiben"
+    },
+    "move": {
+      "open": "Umziehen",
+      "openLabel": "{page} eine andere Adresse geben",
+      "title": "Eine andere Adresse für „{page}“",
+      "description": "War die Seite jemals öffentlich, führt die alte Adresse von da an zur neuen. Wer einen Link aufgehoben hat, landet nicht bei „nicht gefunden“.",
+      "to": "Neue Adresse",
+      "hint": "Kleingeschriebene Wörter mit Bindestrichen, wie /preise-2027.",
+      "continue": "Weiter",
+      "moved": "{page} hat die neue Adresse.",
+      "confirm": {
+        "title": "Diese Seite umziehen?",
+        "leaves": "Die alte Adresse führt dauerhaft zur neuen. Noch ist nichts umgezogen.",
+        "leavesNothing": "Diese Seite war nie öffentlich. Niemand kann die alte Adresse haben, und nichts muss von dort weiterführen. Noch ist nichts umgezogen.",
+        "from": "Von",
+        "to": "Nach",
+        "followers": "Zieht mit",
+        "followersValue": "{count, plural, one {# weitere Adresse, die zur alten führt} other {# weitere Adressen, die zur alten führen}}",
+        "approve": "Freigeben & umziehen"
+      }
+    },
+    "scheduled": "Geht {when} online",
+    "schedule": {
+      "open": "Später veröffentlichen",
+      "openLabel": "Planen, wann {page} online geht",
+      "title": "„{page}“ später veröffentlichen",
+      "description": "Version {version} geht zum gewählten Zeitpunkt von selbst online. Du gibst sie jetzt frei; dann muss niemand da sein.",
+      "when": "Geht online am",
+      "hint": "Tag und Uhrzeit nach der Uhr des Studios ({timeZone}).",
+      "continue": "Weiter",
+      "confirmTitle": "Diese Seite später veröffentlichen?",
+      "confirmDescription": "Zu diesem Zeitpunkt ersetzt diese Version, was jetzt online ist. Bis dahin ändert sich nichts, und du kannst es absagen.",
+      "approve": "Für später freigeben",
+      "planned": "{page} geht zum geplanten Zeitpunkt online.",
+      "callOff": "Absagen",
+      "callOffLabel": "Die geplante Veröffentlichung von {page} absagen",
+      "callOffTitle": "Diese Veröffentlichung absagen?",
+      "callOffDescription": "Version {version} sollte {when} online gehen. Nichts geht online, und die Seite bleibt, wie sie ist.",
+      "callOffConfirm": "Absagen",
+      "calledOff": "Abgesagt. {page} bleibt, wie sie ist.",
+      "notTheEditor": "Änderungen, die noch im Editor warten, gehören nicht dazu. Damit sie dabei sind, veröffentliche im Editor oder übergib sie zuerst."
+    }
+  },
+  "look": {
+    "heading": "Aussehen",
+    "intro": "Wähle, wie Seiten aufgebaut und wie sie eingefärbt sind. Beides ist getrennt, und jede Kombination ist auf lesbaren Kontrast geprüft.",
+    "layout": "Aufbau",
+    "palette": "Farben",
+    "apply": "Dieses Aussehen anwenden",
+    "applied": "Das neue Aussehen ist online.",
+    "ownerOnly": "Nur eine Inhaberin oder ein Inhaber des Studios kann das Aussehen ändern.",
+    "layoutNames": {
+      "classic": "Klassisch",
+      "editorial": "Editorial"
+    },
+    "layoutNotes": {
+      "classic": "Klar und vertraut: ordentliche Reihen, leicht zu überblicken.",
+      "editorial": "Fotografien von Rand zu Rand, große Schrift."
+    },
+    "paletteNames": {
+      "atelier": "Atelier",
+      "aurora": "Aurora",
+      "executive": "Executive",
+      "noir": "Noir",
+      "coastal": "Coastal",
+      "rosewood": "Rosewood",
+      "mono": "Mono",
+      "terracotta": "Terracotta",
+      "onyx": "Onyx"
+    },
+    "paletteNotes": {
+      "atelier": "Bein und Glut: ruhig und warm.",
+      "aurora": "Violett und Pink: freundlich und modern.",
+      "executive": "Marine und Gold, Überschriften mit Serifen.",
+      "noir": "Anthrazit und Smaragd: kräftig und klar.",
+      "coastal": "Petrol und Bernstein: frisch und ruhig.",
+      "rosewood": "Rosé und Terrakotta, Überschriften mit Serifen.",
+      "mono": "Fast Schwarz auf Weiß: minimal.",
+      "terracotta": "Siena auf Creme, Überschriften mit Serifen.",
+      "onyx": "Tiefes Schiefer und Violett: das dunkle Aussehen."
+    },
+    "confirm": {
+      "title": "Das Aussehen der Website ändern?",
+      "description": "Alle Seiten der Website ändern sich sofort. Bisher wurde nichts geändert.",
+      "site": "Website",
+      "now": "Jetzt",
+      "next": "Neu",
+      "approve": "Freigeben & ändern"
+    }
+  },
+  "editor": {
+    "title": "Seite bearbeiten",
+    "back": "Alle Seiten",
+    "untitled": "Seite ohne Namen",
+    "where": "{path} · {language}",
+    "pageHeading": "Die Seite",
+    "pageFields": {
+      "title": "Name der Seite",
+      "seoTitle": "Titel in Suchergebnissen (freiwillig)",
+      "seoDescription": "Beschreibung in Suchergebnissen (freiwillig)"
+    },
+    "pageHints": {
+      "title": "Steht im Menü und im Tab des Browsers.",
+      "seoTitle": "Bleibt das Feld leer, wird der Name der Seite verwendet.",
+      "seoDescription": "Ein bis zwei Sätze. Bleibt das Feld leer, wählt eine Suchmaschine selbst eine Stelle der Seite."
+    },
+    "optional": "{label} (freiwillig)",
+    "noChoice": "Bitte wählen",
+    "noBlocks": "Diese Seite hat noch keine Abschnitte. Füge unten den ersten hinzu.",
+    "unknownBlock": "Abschnitt einer unbekannten Art",
+    "unknownBlockHint": "Dieser Abschnitt lässt sich hier nicht bearbeiten. Du kannst ihn verschieben oder entfernen.",
+    "removed": "„{name}“ wurde entfernt.",
+    "add": {
+      "label": "Abschnitt hinzufügen",
+      "button": "Hinzufügen"
+    },
+    "blocks": {
+      "hero": "Einstieg",
+      "rich-text": "Text",
+      "image-text": "Bild und Text",
+      "services": "Leistungen",
+      "price-list": "Preisliste",
+      "portfolio": "Galerie",
+      "reviews": "Bewertungen",
+      "trust-facts": "Zahlen und Fakten",
+      "faq": "Fragen und Antworten",
+      "cta": "Aufruf",
+      "video": "Video",
+      "posts": "Neueste Beiträge",
+      "form": "Formular",
+      "booking": "Buchung",
+      "voucher-shop": "Gutscheinshop"
+    },
+    "rows": {
+      "add": "Zu „{label}“ hinzufügen",
+      "unnamed": "Zeile {number}",
+      "up": "„{name}“ nach oben",
+      "down": "„{name}“ nach unten",
+      "remove": "„{name}“ entfernen"
+    },
+    "fields": {
+      "eyebrow": "Kleine Zeile über der Überschrift",
+      "heading": "Überschrift",
+      "text": "Text",
+      "image": "Bild",
+      "actions": "Schaltflächen",
+      "label": "Worte auf der Schaltfläche",
+      "href": "Führt zu",
+      "body": "Text",
+      "imageSide": "Das Bild steht",
+      "action": "Schaltfläche",
+      "secondaryAction": "Zweite Schaltfläche",
+      "intro": "Einleitung",
+      "services": "Leistungen",
+      "serviceTitle": "Name der Leistung",
+      "groups": "Gruppen",
+      "groupTitle": "Name der Gruppe",
+      "prices": "Preise",
+      "name": "Name",
+      "description": "Was enthalten ist",
+      "pricing": "Preis",
+      "note": "Hinweis unter der Liste",
+      "images": "Fotos",
+      "reviews": "Bewertungen",
+      "quote": "Was die Kundin oder der Kunde gesagt hat",
+      "author": "Wer es gesagt hat",
+      "context": "Wann oder wofür",
+      "source": "Woher es stammt",
+      "rating": "Sterne",
+      "facts": "Fakten",
+      "factValue": "Zahl",
+      "factLabel": "Was sie zählt",
+      "questions": "Fragen",
+      "question": "Frage",
+      "answer": "Antwort",
+      "showFrom": "Zeigen ab",
+      "showUntil": "Zeigen bis",
+      "provider": "Wo das Video liegt",
+      "videoId": "Kennung des Videos",
+      "videoTitle": "Name des Videos",
+      "poster": "Bild, bevor das Video läuft",
+      "limit": "Wie viele Beiträge",
+      "form": "Wofür das Formular ist",
+      "asks": "Was es außer Name, E-Mail und Nachricht fragt",
+      "thanks": "Was nach dem Absenden zu lesen ist"
+    },
+    "hints": {
+      "eyebrow": "Wenige Worte, zum Beispiel der Ort oder die Art der Arbeit.",
+      "href": "Eine Seite dieser Website (/preise), ein Abschnitt dieser Seite (#faq) oder eine ganze Adresse, die mit https://, mailto: oder tel: beginnt.",
+      "quote": "In den eigenen Worten der Person. Eine Bewertung wird nie für jemanden geschrieben.",
+      "context": "Zum Beispiel: Familienshooting, 2026.",
+      "rating": "Nur, wenn die Person eine Bewertung vergeben hat. Ohne sie werden keine Sterne gezeigt.",
+      "factValue": "Zum Beispiel 12 oder 400+.",
+      "showFrom": "Erster Tag, an dem er zu sehen ist. Lass beide Tage leer, dann ist er das ganze Jahr zu sehen.",
+      "showUntil": "Letzter Tag, an dem er zu sehen ist.",
+      "videoId": "Die Buchstaben und Ziffern in der Adresse des Videos, nicht die ganze Adresse.",
+      "poster": "Zu sehen, bis jemand auf Abspielen drückt. Vorher wird nichts vom Video-Anbieter geladen.",
+      "note": "Zum Beispiel, was die Preise enthalten oder wie lange sie gelten.",
+      "form": "Eine Anfrage, oder ein Platz auf der Warteliste mit dem gewünschten Tag.",
+      "thanks": "Steht nach dem Absenden an der Stelle des Formulars. Jede Anfrage landet unter Anfragen, und die Inhaber:innen bekommen eine E-Mail."
+    },
+    "options": {
+      "imageSide-start": "links",
+      "imageSide-end": "rechts",
+      "source-direct": "Dem Studio gesagt oder geschrieben",
+      "source-google": "Eine Bewertung bei Google",
+      "rating-1": "1 Stern",
+      "rating-2": "2 Sterne",
+      "rating-3": "3 Sterne",
+      "rating-4": "4 Sterne",
+      "rating-5": "5 Sterne",
+      "provider-youtube": "YouTube",
+      "provider-vimeo": "Vimeo",
+      "limit-3": "3 Beiträge",
+      "limit-6": "6 Beiträge",
+      "limit-12": "12 Beiträge",
+      "limit-24": "24 Beiträge",
+      "form-contact": "Eine Anfrage",
+      "form-waiting-list": "Ein Platz auf der Warteliste",
+      "asks-nothing-more": "Nichts weiter",
+      "asks-phone": "Eine Telefonnummer",
+      "asks-phone-and-company": "Eine Telefonnummer und eine Firma"
+    },
+    "priceKinds": {
+      "fixed": "Ein fester Preis",
+      "from": "Ein Preis „ab“",
+      "on-request": "Auf Anfrage"
+    },
+    "price": {
+      "amount": "Betrag in {currency}",
+      "amountHint": "So getippt, wie du Geld schreibst, zum Beispiel 290 oder 290,50."
+    },
+    "picture": {
+      "none": "Kein Foto gewählt.",
+      "gone": "Dieses Foto ist nicht mehr in der Bibliothek. Bitte wähle ein anderes.",
+      "choose": "Foto wählen",
+      "change": "Anderes wählen",
+      "remove": "Bild entfernen",
+      "add": "Fotos hinzufügen",
+      "alt": "Was das Bild zeigt",
+      "altHint": "Für Menschen, die es nicht sehen können, und für die Bildersuche. Wenige einfache Worte.",
+      "unnamed": "Foto ohne Beschreibung",
+      "count": "{label} ({count})"
+    },
+    "picker": {
+      "title": "Aus deinen Fotos wählen",
+      "description": "Das sind die Fotos deiner Bibliothek, die fertig sind und eine Beschreibung haben.",
+      "empty": "Noch lässt sich kein Foto wählen. Lade Fotos in die Bibliothek und sag zu jedem, was es zeigt.",
+      "library": "Bibliothek öffnen",
+      "refresh": "Noch einmal nachsehen",
+      "add": "{count, plural, =0 {Hinzufügen} one {# Foto hinzufügen} other {# Fotos hinzufügen}}"
+    },
+    "format": {
+      "toolbar": "Formatierung",
+      "bold": "Fett",
+      "italic": "Kursiv",
+      "heading": "Überschrift",
+      "subheading": "Kleinere Überschrift",
+      "bullets": "Liste mit Punkten",
+      "numbers": "Nummerierte Liste",
+      "link": "Link",
+      "linkTo": "Die markierten Worte führen zu",
+      "linkApply": "Link setzen",
+      "linkRemove": "Link entfernen"
+    },
+    "problems": {
+      "missing": "Das fehlt noch.",
+      "too_long": "Das ist zu lang.",
+      "too_few": "Hier braucht es mindestens einen Eintrag mehr.",
+      "too_many": "Das sind zu viele.",
+      "invalid": "Das kann so nicht bleiben.",
+      "link_invalid": "Ein Link führt zu einer Seite dieser Website (/preise), zu einem Abschnitt dieser Seite (#faq) oder zu einer Adresse, die mit https://, mailto: oder tel: beginnt.",
+      "alt_missing": "Bitte sag, was das Bild zeigt.",
+      "alt_too_long": "Bitte verwende höchstens 200 Zeichen.",
+      "title_missing": "Die Seite braucht einen Namen.",
+      "title_too_long": "Bitte verwende höchstens 80 Zeichen.",
+      "hero_not_first": "Ein Einstieg kann nur der erste Abschnitt einer Seite sein.",
+      "block_id_repeated": "Zwei Abschnitte tragen denselben Namen. Entferne einen und füge ihn neu hinzu.",
+      "block_id_invalid": "Der Name dieses Abschnitts lässt sich nicht verwenden. Entferne ihn und füge ihn neu hinzu.",
+      "window_ends_before_it_starts": "Der letzte Tag liegt vor dem ersten.",
+      "video_id_invalid": "Das ist keine Kennung eines Videos bei diesem Anbieter.",
+      "picture_ref_invalid": "Dieses Bild lässt sich nicht verwenden. Bitte wähle es noch einmal.",
+      "too_many_blocks": "Eine Seite fasst höchstens 40 Abschnitte."
+    },
+    "status": {
+      "saved": "Gespeichert",
+      "unsaved": "Noch nicht gespeichert",
+      "saving": "Wird gespeichert …",
+      "unreachable": "Keine Verbindung. Was du getippt hast, bleibt hier und wird gespeichert, sobald die Verbindung wieder da ist.",
+      "conflict": "Woanders geändert",
+      "refused": "Nicht gespeichert: {reason}",
+      "retry": "Noch einmal versuchen"
+    },
+    "conflict": {
+      "title": "Diese Seite wurde woanders geändert",
+      "body": "Jemand hat diese Seite gespeichert, während du hier getippt hast, vielleicht du selbst in einem anderen Fenster. Nichts wurde ersetzt. Nur eine der beiden Fassungen kann bleiben: Die andere wird aufgegeben.",
+      "mine": "Behalten, was hier steht",
+      "theirs": "Die andere nehmen"
+    },
+    "discard": {
+      "button": "Änderungen verwerfen",
+      "done": "Die Änderungen wurden verworfen. Die Seite ist wieder in der neuesten Version."
+    },
+    "publish": {
+      "button": "Veröffentlichen …",
+      "handOver": "Bereit zum Veröffentlichen",
+      "handedOver": "Version {version} ist bereit. Eine Inhaberin oder ein Inhaber des Studios kann sie veröffentlichen.",
+      "kept": "Nichts wurde veröffentlicht. Die Version bleibt erhalten und kann später veröffentlicht werden.",
+      "missing": "{count, plural, one {Eine Sache fehlt} other {# Dinge fehlen}} noch, bevor diese Seite veröffentlicht werden kann. Jede ist unten markiert."
+    },
+    "history": {
+      "button": "Versionen",
+      "title": "Versionen dieser Seite",
+      "description": "Eine Version entsteht, wenn die Seite veröffentlicht oder übergeben wird. Versionen ändern sich nie. Zurückholen bringt den Inhalt in den Editor und veröffentlicht nichts.",
+      "loading": "Die Versionen werden gelesen …",
+      "version": "Version {version}",
+      "line": "{title} · {when} · {by}",
+      "restore": "Zurückholen",
+      "restoreLabel": "Version {version} in den Editor zurückholen",
+      "restored": "Version {version} ist wieder im Editor. Veröffentlicht ist sie nicht.",
+      "close": "Schließen"
+    },
+    "by": {
+      "you": "von dir",
+      "colleague": "von einer Kollegin oder einem Kollegen",
+      "assistant": "vom Assistenten",
+      "system": "vom System"
+    },
+    "preview": {
+      "heading": "Vorschau",
+      "wide": "Breit zeigen",
+      "phone": "Wie auf einem Handy zeigen",
+      "open": "In neuem Tab öffnen",
+      "behind": "{count, plural, one {Eine Sache fehlt} other {# Dinge fehlen}} noch, daher zeigt die Vorschau noch nicht, was du gerade tippst.",
+      "older": "{count, plural, one {Eine Sache fehlt} other {# Dinge fehlen}} noch im Editor. Das ist die Seite in der neuesten Version."
+    }
+  },
+  "redirects": {
+    "title": "Umgezogene Adressen",
+    "lead": "Adressen deiner Website, die zu einer anderen Seite führen: Seiten, die du umgezogen hast, und die Adressen der Website, die du vorher hattest.",
+    "heading": "Adressen, die woandershin führen",
+    "intro": "Wer eine davon aufruft, ob Mensch oder Suchmaschine, wird dauerhaft weitergeleitet (ein 301). Wo eine Seite öffentlich ist, wird immer diese Seite gezeigt.",
+    "none": "Noch führt keine Adresse woandershin.",
+    "from": "Diese Adresse",
+    "to": "Führt zu",
+    "why": "Warum",
+    "reasons": {
+      "moved": "Die Seite ist umgezogen",
+      "added": "Von Hand hinzugefügt",
+      "imported": "Aus einer Liste"
+    },
+    "leadsNowhere": "Dort ist keine Seite öffentlich",
+    "remove": "Entfernen",
+    "removeLabel": "Die Weiterleitung von {from} entfernen",
+    "added": "Die Adresse führt jetzt zur Seite.",
+    "removed": "Die Weiterleitung ist entfernt.",
+    "imported": "{count, plural, one {# Adresse führt} other {# Adressen führen}} jetzt zu den Seiten.",
+    "ownerOnly": "Nur eine Inhaberin oder ein Inhaber des Studios kann Weiterleitungen hinzufügen oder entfernen.",
+    "add": {
+      "heading": "Eine Adresse zu einer Seite führen",
+      "intro": "Für eine Adresse deiner alten Website, oder eine, die du gedruckt oder geteilt hast und die keine Seite mehr hat.",
+      "from": "Alte Adresse",
+      "fromHint": "So, wie sie war: /galerie.html, oder die ganze Adresse von deiner alten Website. Groß- und Kleinschreibung und ein Schrägstrich am Ende machen keinen Unterschied.",
+      "to": "Seite, zu der sie führen soll",
+      "toHint": "Eine Seite dieser Website, die öffentlich ist, wie /portfolio.",
+      "submit": "Weiter"
+    },
+    "import": {
+      "heading": "Eine Liste übernehmen",
+      "intro": "Pro Zeile eine alte Adresse und die Seite, zu der sie führen soll. Du siehst, was die ganze Liste bewirken würde, bevor sich etwas ändert.",
+      "list": "Alte Adresse, dann die Seite",
+      "hint": "Zum Beispiel: /galerie.html /portfolio. Zwischen den beiden darf ein Leerzeichen, ein Komma, ein Tabulator oder ein Pfeil stehen.",
+      "submit": "Weiter",
+      "refused": "{count, plural, one {Eine Zeile steht} other {# Zeilen stehen}} im Weg. Nichts wurde geändert.",
+      "line": "Zeile {line}:"
+    },
+    "lineProblems": {
+      "two_addresses": "Die Zeile muss genau zwei Adressen enthalten.",
+      "from_invalid": "Die alte Adresse lässt sich nicht lesen.",
+      "to_invalid": "Das Ziel ist keine Adresse einer Seite, wie /portfolio.",
+      "same_address": "Die alte Adresse ist schon die Adresse der Seite selbst.",
+      "target_not_live": "Am Ziel ist keine Seite öffentlich."
+    },
+    "confirm": {
+      "addTitle": "Diese Adresse zur Seite führen?",
+      "addDescription": "Wer die Adresse aufruft, wird dauerhaft zur Seite weitergeleitet. Noch hat sich nichts geändert.",
+      "addApprove": "Freigeben & weiterleiten",
+      "replaces": "Führt jetzt zu",
+      "removeTitle": "Diese Weiterleitung entfernen?",
+      "removeDescription": "Die Adresse antwortet wieder mit „nicht gefunden“, außer dort ist eine Seite. Noch hat sich nichts geändert.",
+      "removeApprove": "Freigeben & entfernen",
+      "importTitle": "Diese Liste übernehmen?",
+      "importDescription": "Jede Adresse darauf wird dauerhaft zu ihrer Seite weitergeleitet. Noch hat sich nichts geändert.",
+      "importApprove": "Freigeben & weiterleiten",
+      "site": "Website",
+      "written": "Adressen, die zu einer Seite führen werden",
+      "changed": "Davon führen heute woandershin",
+      "served": "Unberührt: dort ist eine Seite öffentlich",
+      "unchanged": "Führen schon dorthin",
+      "first": "Die erste"
+    }
+  },
+  "legal": {
+    "title": "Rechtliches",
+    "lead": "Was deine Website darüber sagt, wer sie betreibt. Impressum und Datenschutzerklärung entstehen aus diesen Angaben, in jeder Sprache deiner Website.",
+    "draftWording": "Der Wortlaut von Impressum, Datenschutzerklärung und AGB ist ein Entwurf (Fassung {edition}) und wurde noch nicht rechtlich geprüft. Verlass dich nicht darauf, bevor das geschehen ist. Die AGB erscheinen, solange auf deiner Website etwas buchbar ist.",
+    "optional": "{label} (optional)",
+    "fields": {
+      "businessName": "Name des Unternehmens",
+      "representative": "Inhaber/in oder Geschäftsführung",
+      "street": "Straße und Hausnummer",
+      "postcode": "Postleitzahl",
+      "city": "Ort",
+      "country": "Land",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "vatId": "UID-Nummer",
+      "registerNumber": "Firmenbuchnummer",
+      "registerCourt": "Firmenbuchgericht",
+      "gisaNumber": "GISA-Zahl",
+      "trade": "Gewerbe",
+      "tradeAuthority": "Gewerbebehörde",
+      "chamber": "Kammer",
+      "editorialLine": "Worum es auf der Website geht",
+      "analyticsId": "Google-Analytics-Mess-ID"
+    },
+    "hints": {
+      "businessName": "Wie eingetragen, zum Beispiel „Lichtwerk Fotostudio e.U.“.",
+      "vatId": "Zum Beispiel ATU12345678.",
+      "registerNumber": "Nur wenn das Unternehmen im Firmenbuch steht, zusammen mit dem Gericht.",
+      "trade": "Das Gewerbe deiner Berechtigung, zum Beispiel „Berufsfotograf“.",
+      "tradeAuthority": "Die Behörde, die deine Gewerbeberechtigung ausgestellt hat.",
+      "editorialLine": "Ein Satz, zum Beispiel „Information über die Shootings und Preise des Studios.“",
+      "analyticsId": "Zum Beispiel G-ABC123XYZ. Leer lassen, wenn deine Website nichts misst."
+    },
+    "analyticsHeading": "Analyse",
+    "analyticsLead": "Mit einer ID hier fragt deine Website alle Besucherinnen und Besucher, bevor sie etwas misst, und lädt Google Analytics erst nach einem Ja.",
+    "continue": "Weiter",
+    "confirm": {
+      "title": "Ändern, was deine Website darüber sagt, wer sie betreibt?",
+      "description": "Impressum, Datenschutzerklärung und Cookie-Hinweis ändern sich sofort für alle Besucher.",
+      "none": "Keine: deine Website misst nichts",
+      "approve": "Freigeben & veröffentlichen"
+    },
+    "saved": "Deine rechtlichen Seiten sind aktuell."
+  },
+  "assistants": {
+    "heading": "KI-Assistenten",
+    "intro": "Ein KI-Assistent, den Besucher:innen nutzen (ChatGPT, Claude und andere), kann die Termine der Buchungsseite, ihre freien Zeiten und die Gutscheine finden und um einen Termin bitten. Ein angefragter Termin kommt als Anfrage an, die du buchst. Assistenten sehen nie Kund:innen, Rechnungen oder sonst etwas vom Studio.",
+    "address": "Die Adresse der Website für Assistenten",
+    "on": "Assistenten bekommen Antwort.",
+    "off": "Assistenten bekommen keine Antwort.",
+    "turnOff": "Assistenten nicht mehr antworten",
+    "turnOn": "Assistenten antworten",
+    "title": "Für die Live-Website ändern?",
+    "text": "Das gilt auf der Live-Website, sobald es freigegeben ist.",
+    "now": "Ab dann",
+    "approve": "Ändern",
+    "done": "Geändert.",
+    "values": {
+      "on": "Bekommen Antwort",
+      "off": "Bekommen keine Antwort"
+    }
+  },
+  "footer": {
+    "title": "Fußzeile",
+    "lead": "Was unten auf jeder Seite steht, neben den rechtlichen Links: deine Adresse, Öffnungszeiten und die Links, die du dort haben willst. Jede Sprache hat ihre eigene.",
+    "languages": {
+      "de": "Deutsch",
+      "en": "Englisch"
+    },
+    "field": "Fußzeile auf {language}",
+    "hint": "Bleibt sie leer, steht unten nur der Name mit den rechtlichen Links.",
+    "continue": "Fußzeile auf {language} speichern",
+    "confirm": {
+      "title": "Fußzeile auf {language} ändern?",
+      "description": "Jede Seite in dieser Sprache zeigt sie sofort.",
+      "words": "Wörter",
+      "approve": "Fußzeile ändern"
+    },
+    "saved": "Die Fußzeile ist geändert."
+  }
+}

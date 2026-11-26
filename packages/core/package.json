@@ -1,0 +1,51 @@
+{
+  "name": "@studio/core",
+  "version": "0.0.0",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./kernel": "./src/kernel/index.ts",
+    "./auth": "./src/auth/index.ts",
+    "./slug": "./src/studios/domain/slug.ts",
+    "./settings": "./src/studios/domain/settings.ts",
+    "./site": "./src/site/domain/index.ts",
+    "./media": "./src/media/domain/index.ts",
+    "./onboarding": "./src/onboarding/domain/index.ts",
+    "./ai": "./src/ai/domain/budget.ts",
+    "./money": "./src/money/domain/index.ts",
+    "./leads": "./src/leads/domain/index.ts",
+    "./booking": "./src/booking/domain/index.ts",
+    "./invoicing": "./src/invoicing/domain/index.ts",
+    "./payments": "./src/payments/domain/index.ts",
+    "./vouchers": "./src/vouchers/domain/index.ts",
+    "./galleries": "./src/galleries/domain/index.ts",
+    "./portal": "./src/portal/domain/index.ts",
+    "./prints": "./src/prints/domain/index.ts",
+    "./assistant": "./src/assistant/domain/index.ts",
+    "./mcp": "./src/mcp/domain/index.ts",
+    "./messages": "./src/messages/domain/index.ts",
+    "./clients": "./src/clients/domain/index.ts",
+    "./contracts": "./src/contracts/domain/index.ts",
+    "./questionnaires": "./src/questionnaires/domain/index.ts",
+    "./migration": "./src/migration/domain/index.ts",
+    "./reports": "./src/reports/domain/index.ts",
+    "./writing": "./src/writing/domain/index.ts",
+    "./testing": "./src/testing/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@studio/config": "workspace:*",
+    "@studio/db": "workspace:*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "vitest": "^5.1.0"
+  }
+}

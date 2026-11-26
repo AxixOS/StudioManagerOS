@@ -1,0 +1,128 @@
+{
+  "title": "Enquiries",
+  "heading": "Enquiries",
+  "intro": "What reaches {studio} through its website, and what came by telephone or email.",
+  "views": {
+    "label": "Which enquiries",
+    "new": "New",
+    "contacted": "Contacted",
+    "converted": "Became clients",
+    "archived": "Archived",
+    "suspect": "Suspected spam"
+  },
+  "empty": {
+    "new": "No new enquiries. When somebody writes through a form on the website, it arrives here and the owners get an email.",
+    "contacted": "No enquiries waiting for an answer.",
+    "converted": "No enquiry has become a client yet.",
+    "archived": "Nothing archived.",
+    "suspect": "Nothing suspected of spam."
+  },
+  "suspectNote": "Two signs of spam met in each of these: a number that claims to be Austrian and cannot be, and a link in the message. Nobody was emailed about them.",
+  "forms": {
+    "contact": "Contact form",
+    "waiting": "Waiting list",
+    "manual": "Typed in",
+    "booking": "Booked online",
+    "assistant": "Asked by an AI assistant"
+  },
+  "onPage": "on {page}",
+  "blocked": {
+    "link": "Blocked addresses and words",
+    "title": "Blocked",
+    "heading": "Blocked addresses and words",
+    "intro": "A form from an address, a domain or with a word on this list is dropped without a word. The sender sees the usual thank-you.",
+    "empty": "Nothing is blocked.",
+    "kind": "What to block",
+    "kinds": {
+      "email": "An address",
+      "domain": "A domain and everything under it",
+      "word": "A word in a name or message"
+    },
+    "value": "Address, domain or word",
+    "add": "Block",
+    "added": "{value} is blocked.",
+    "remove": "Unblock {value}",
+    "removed": "{value} is no longer blocked."
+  },
+  "detail": {
+    "back": "All enquiries",
+    "email": "Email",
+    "phone": "Telephone",
+    "company": "Company",
+    "form": "How it came",
+    "page": "Page",
+    "campaign": "Campaign tags",
+    "source": "Where it came from",
+    "noSource": "Not known",
+    "received": "Received",
+    "preferredDate": "Preferred date",
+    "message": "What they wrote",
+    "noMessage": "No message.",
+    "client": "Became the client {name}",
+    "openClient": "Open the client",
+    "suspect": "Two signs of spam met in this enquiry. Nobody was emailed about it.",
+    "requested": "Time asked for"
+  },
+  "actions": {
+    "contacted": "Mark as contacted",
+    "archive": "Archive",
+    "reopen": "Back to new",
+    "notSpam": "Not spam",
+    "spam": "Mark as spam",
+    "convert": "Make a client",
+    "moved": "Moved to “{view}”."
+  },
+  "convert": {
+    "title": "Make {name} a client",
+    "description": "The enquiry stays with the client. Nothing is sent to anybody.",
+    "company": "Company",
+    "companyHint": "Leave it empty for a private client.",
+    "checking": "Checking …",
+    "newClient": "A new client: {name}",
+    "knownClient": "Already a client: {name}",
+    "newCompany": "A new company: {name}",
+    "knownCompany": "Linked to the company {name}",
+    "noCompany": "No company",
+    "confirm": "Make a client",
+    "done": "{name} is a client now."
+  },
+  "add": {
+    "open": "Type in an enquiry",
+    "title": "Type in an enquiry",
+    "description": "One that came by telephone, by email or in person. Nobody is told about it.",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Telephone (optional)",
+    "company": "Company (optional)",
+    "source": "Where it came from",
+    "message": "What they asked (optional)",
+    "done": "The enquiry is saved."
+  },
+  "sources": {
+    "link": "Where enquiries come from",
+    "title": "Sources",
+    "heading": "Where enquiries come from",
+    "intro": "A campaign tag such as utm_source=Instagram in a page address sets an enquiry’s source when it names one of these. Renaming or removing a source leaves the enquiries and clients that carry it as they are.",
+    "name": "New source",
+    "add": "Add",
+    "added": "{name} is added.",
+    "rename": "Rename {name}",
+    "newName": "New name for {name}",
+    "renamed": "Renamed to {name}.",
+    "remove": "Remove {name}",
+    "removed": "{name} was removed.",
+    "restored": "{name} is back.",
+    "empty": "No sources yet."
+  },
+  "book": {
+    "open": "Book the time asked for",
+    "title": "Book this time?",
+    "text": "The client gets a booking confirmation by email. The time is checked again first: it may have been taken since.",
+    "who": "For",
+    "type": "Session",
+    "starts": "Starts",
+    "minutes": "Minutes",
+    "approve": "Book it",
+    "done": "Booked. The confirmation is on its way."
+  }
+}

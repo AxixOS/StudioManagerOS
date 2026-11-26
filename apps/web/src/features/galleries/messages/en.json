@@ -1,0 +1,82 @@
+{
+  "page": {
+    "title": "Galleries",
+    "heading": "Galleries",
+    "intro": "Photographs for a client: uploaded here, sent by email with a link into the studio’s portal, and open for 90 days unless a day is chosen. Each person who looks keeps their own favourites.",
+    "none": "No galleries yet.",
+    "photos": "{count, plural, one {# photograph} other {# photographs}}",
+    "until": "open until {day}",
+    "selections": "{count, plural, one {# selection sent} other {# selections sent}}",
+    "back": "All galleries"
+  },
+  "state": {
+    "draft": "not sent yet",
+    "open": "open",
+    "closed": "closed"
+  },
+  "new": {
+    "client": "Client",
+    "choose": "Choose a client",
+    "title": "Title",
+    "create": "Make the gallery",
+    "noClients": "A gallery is made for a client. Add a client first."
+  },
+  "photos": {
+    "heading": "Photographs",
+    "none": "No photographs yet.",
+    "processing": "Being prepared",
+    "failed": "Could not be read",
+    "remove": "Remove",
+    "removeNamed": "Remove {name}",
+    "removed": "{name} is out of the gallery.",
+    "favourites": "{count, plural, one {a favourite of # person} other {a favourite of # people}}"
+  },
+  "viewers": {
+    "heading": "Who may look",
+    "none": "Nobody yet. Sending the gallery adds the client.",
+    "client": "the client",
+    "guest": "a guest of the studio",
+    "guestOfClient": "a guest the client added",
+    "notSent": "emailed with the next send",
+    "signsInThemselves": "signs in with their own address",
+    "sent": "emailed {day}",
+    "favourites": "{count, plural, =0 {no favourites yet} one {# favourite} other {# favourites}}",
+    "submitted": "sent a selection of {count} on {day}",
+    "reopen": "Open the selection again",
+    "reopened": "The selection can be changed again.",
+    "remove": "Stop sharing",
+    "removeNamed": "Stop sharing with {email}",
+    "removed": "They can no longer look at the gallery.",
+    "guestEmail": "A guest’s email address",
+    "guestHint": "They are emailed with the next send, with their own link.",
+    "add": "Add the guest",
+    "added": "The guest is added."
+  },
+  "settings": {
+    "heading": "Settings",
+    "title": "Title",
+    "lastDay": "Last day it is open",
+    "lastDayHint": "Empty: 90 days from the first send.",
+    "watermark": "Show the photographs with the studio’s name across them (proofs)",
+    "downloads": "Downloads",
+    "noDownloads": "Proofs with a watermark cannot be downloaded.",
+    "original": "The original files",
+    "web": "A web size (2400 pixels, JPEG)",
+    "none": "No downloads",
+    "selecting": "The client may send a selection of favourites",
+    "max": "The most photographs a selection may hold (optional)",
+    "save": "Save the settings",
+    "saved": "The settings are saved."
+  },
+  "send": {
+    "open": "Send the gallery",
+    "title": "Send the gallery?",
+    "text": "Everyone named here gets an email with a link into the portal, which works once for seven days. A guest added later is emailed with the next send.",
+    "gallery": "Gallery",
+    "photos": "Photographs",
+    "to": "To",
+    "until": "Open until",
+    "approve": "Send",
+    "done": "The gallery is on its way."
+  }
+}

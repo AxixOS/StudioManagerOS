@@ -1,0 +1,71 @@
+{
+  "title": "Team",
+  "heading": "Team",
+  "intro": "The people who work for {studio}.",
+  "list": {
+    "heading": "Members",
+    "name": "Name",
+    "email": "Email",
+    "role": "Role",
+    "you": "you",
+    "noName": "No name yet"
+  },
+  "invitations": {
+    "heading": "Open invitations",
+    "none": "No open invitations.",
+    "status": "Status",
+    "sent": "Sent",
+    "sending": "On its way",
+    "expired": "Expired",
+    "validUntil": "Valid until {date}",
+    "withdraw": "Withdraw",
+    "withdrawLabel": "Withdraw the invitation for {email}",
+    "withdrawn": "Invitation for {email} withdrawn.",
+    "restored": "The invitation for {email} is open again."
+  },
+  "invite": {
+    "open": "Invite a colleague",
+    "heading": "Invite a colleague",
+    "intro": "They get an email with a link. You'll see exactly what is sent before it goes.",
+    "email": "Email address",
+    "role": "Role",
+    "submit": "Continue",
+    "sent": "Invitation sent to {email}.",
+    "dismissed": "Nothing was sent.",
+    "confirm": {
+      "title": "Send this invitation?",
+      "description": "Nothing has been sent yet. This is exactly what will go out.",
+      "approve": "Approve & send",
+      "recipient": "To",
+      "role": "Role",
+      "studio": "Studio",
+      "validDays": "Valid for",
+      "days": "{days} days"
+    }
+  },
+  "join": {
+    "title": "Invitation",
+    "heading": "Join {studio}",
+    "body": "You've been invited to work with {studio} as {role}.",
+    "signedInAs": "You're signed in as {email}.",
+    "yourName": "Your name",
+    "accept": "Accept invitation",
+    "unavailable": {
+      "heading": "This invitation isn't available",
+      "body": "It may have expired or been withdrawn, or it was sent to a different address than {email}."
+    }
+  },
+  "sandbox": {
+    "title": "Sandbox outbox",
+    "heading": "Sandbox outbox",
+    "intro": "Emails this studio would have sent. This environment captures them instead of sending, so nothing here reached a real inbox.",
+    "none": "Nothing has been captured yet.",
+    "to": "To",
+    "subject": "Subject",
+    "captured": "Captured",
+    "platformHeading": "Sandbox inbox",
+    "platformIntro": "Sign-in emails this preview captured instead of sending. Nothing here reached a real inbox.",
+    "again": "Check again",
+    "back": "Back to sign in"
+  }
+}
